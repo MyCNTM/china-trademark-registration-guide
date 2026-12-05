@@ -17,15 +17,15 @@ This is MY CNTM's combined service price, not the amount of the government fee a
 
 The ten-item allowance applies separately to each class. Unused places in one class do not offset extra items in another. Separate word and logo applications are separate filings.
 
-## What affects the final quote?
+## How is the filing total calculated?
 
-Confirm the mark, applicant and Chinese goods specification before paying. A broad English description may need to be replaced by several acceptable Chinese items. The classification tool estimates the package for one mark; the written quote confirms the actual scope.
+Confirm the mark, applicant and Chinese goods specification before paying. A broad English description may need to be replaced by several acceptable Chinese items. The classification tool estimates the package for one mark; the registration order shows the total for the marks, classes and items you select.
 
-Refusal responses, reviews, oppositions, invalidations, corrections and other additional proceedings are quoted separately. Special document or priority requirements should also be confirmed for the particular case. A filing fee does not buy a guaranteed registration.
+Responses to correction notices are included in the registration fee. Refusal reviews, oppositions and invalidation proceedings can be ordered separately at their published fixed prices. Special document or priority requirements should also be confirmed for the particular case. A filing fee does not buy a guaranteed registration.
 
 ## Payment and next steps
 
-We first review the search result and proposed specification with you. After approval of the written quote, use the payment options and instructions in your portal order. Bank or intermediary charges may depend on the payment route; follow the current invoice instructions.
+We first review the search result and proposed specification with you. Once you confirm the scope and order total, use the payment options and instructions in your portal order. Bank or intermediary charges may depend on the payment route; follow the current invoice instructions.
 
 ## Comparing a Madrid designation
 
