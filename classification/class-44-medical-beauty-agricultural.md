@@ -1,4 +1,4 @@
-# Class 44 — 医疗园艺 / Medical, beauty and agricultural
+# Class 44 — Medical, beauty and agricultural / 医疗园艺
 
 [← Class 43](class-43-restaurant-hotel.md) · [All 45 classes](README.md) · [Class 45 →](class-45-personal-legal.md) · [Search in Class 44](search.md?class=44)
 

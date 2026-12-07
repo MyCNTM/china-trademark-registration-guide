@@ -1,4 +1,4 @@
-# Class 39 — 运输贮藏 / Transportation and storage
+# Class 39 — Transportation and storage / 运输贮藏
 
 [← Class 38](class-38-communication.md) · [All 45 classes](README.md) · [Class 40 →](class-40-material-treatment.md) · [Search in Class 39](search.md?class=39)
 

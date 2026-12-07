@@ -1,4 +1,4 @@
-# Class 37 — 建筑修理 / Construction and repair
+# Class 37 — Construction and repair / 建筑修理
 
 [← Class 36](class-36-insurance-financial.md) · [All 45 classes](README.md) · [Class 38 →](class-38-communication.md) · [Search in Class 37](search.md?class=37)
 

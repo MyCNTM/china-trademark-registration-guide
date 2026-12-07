@@ -1,4 +1,4 @@
-# Class 16 — 办公用品 / Paper goods and printed matter
+# Class 16 — Paper goods and printed matter / 办公用品
 
 [← Class 15](class-15-musical-instruments.md) · [All 45 classes](README.md) · [Class 17 →](class-17-rubber-goods.md) · [Search in Class 16](search.md?class=16)
 

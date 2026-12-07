@@ -1,4 +1,4 @@
-# Class 26 — 钮扣拉链 / Fancy goods
+# Class 26 — Fancy goods / 钮扣拉链
 
 [← Class 25](class-25-clothing.md) · [All 45 classes](README.md) · [Class 27 →](class-27-floor-coverings.md) · [Search in Class 26](search.md?class=26)
 

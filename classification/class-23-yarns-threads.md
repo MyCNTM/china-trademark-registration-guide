@@ -1,4 +1,4 @@
-# Class 23 — 纱线丝 / Yarns and threads
+# Class 23 — Yarns and threads / 纱线丝
 
 [← Class 22](class-22-cordage-fibers.md) · [All 45 classes](README.md) · [Class 24 →](class-24-fabrics.md) · [Search in Class 23](search.md?class=23)
 

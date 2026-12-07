@@ -1,4 +1,4 @@
-# Class 08 — 手工器械 / Hand tools
+# Class 08 — Hand tools / 手工器械
 
 [← Class 07](class-07-machinery.md) · [All 45 classes](README.md) · [Class 09 →](class-09-electrical-scientific.md) · [Search in Class 08](search.md?class=08)
 

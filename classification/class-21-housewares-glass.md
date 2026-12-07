@@ -1,4 +1,4 @@
-# Class 21 — 厨房洁具 / Housewares and glass
+# Class 21 — Housewares and glass / 厨房洁具
 
 [← Class 20](class-20-furniture.md) · [All 45 classes](README.md) · [Class 22 →](class-22-cordage-fibers.md) · [Search in Class 21](search.md?class=21)
 

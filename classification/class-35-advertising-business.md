@@ -1,4 +1,4 @@
-# Class 35 — 广告销售 / Advertising and business
+# Class 35 — Advertising and business / 广告销售
 
 [← Class 34](class-34-smokers-articles.md) · [All 45 classes](README.md) · [Class 36 →](class-36-insurance-financial.md) · [Search in Class 35](search.md?class=35)
 

@@ -1,4 +1,4 @@
-# Class 36 — 金融物管 / Insurance and financial
+# Class 36 — Insurance and financial / 金融物管
 
 [← Class 35](class-35-advertising-business.md) · [All 45 classes](README.md) · [Class 37 →](class-37-construction-repair.md) · [Search in Class 36](search.md?class=36)
 

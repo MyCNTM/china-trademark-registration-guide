@@ -1,4 +1,4 @@
-# Class 11 — 灯具空调 / Environmental control apparatus
+# Class 11 — Environmental control apparatus / 灯具空调
 
 [← Class 10](class-10-medical.md) · [All 45 classes](README.md) · [Class 12 →](class-12-vehicles.md) · [Search in Class 11](search.md?class=11)
 

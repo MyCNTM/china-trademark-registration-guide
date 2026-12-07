@@ -1,4 +1,4 @@
-# Class 38 — 通讯服务 / Communication services
+# Class 38 — Communication services / 通讯服务
 
 [← Class 37](class-37-construction-repair.md) · [All 45 classes](README.md) · [Class 39 →](class-39-transportation-storage.md) · [Search in Class 38](search.md?class=38)
 

@@ -1,4 +1,4 @@
-# Class 28 — 健身器材 / Toys and sporting goods
+# Class 28 — Toys and sporting goods / 健身器材
 
 [← Class 27](class-27-floor-coverings.md) · [All 45 classes](README.md) · [Class 29 →](class-29-meats-processed-foods.md) · [Search in Class 28](search.md?class=28)
 

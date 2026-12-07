@@ -1,4 +1,4 @@
-# Class 03 — 日化用品 / Cosmetics and cleaning preparations
+# Class 03 — Cosmetics and cleaning preparations / 日化用品
 
 [← Class 02](class-02-paints.md) · [All 45 classes](README.md) · [Class 04 →](class-04-lubricants-fuels.md) · [Search in Class 03](search.md?class=03)
 

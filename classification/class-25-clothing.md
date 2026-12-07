@@ -1,4 +1,4 @@
-# Class 25 — 服装鞋帽 / Clothing
+# Class 25 — Clothing / 服装鞋帽
 
 [← Class 24](class-24-fabrics.md) · [All 45 classes](README.md) · [Class 26 →](class-26-fancy-goods.md) · [Search in Class 25](search.md?class=25)
 

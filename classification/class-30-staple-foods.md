@@ -1,4 +1,4 @@
-# Class 30 — 方便食品 / Staple foods
+# Class 30 — Staple foods / 方便食品
 
 [← Class 29](class-29-meats-processed-foods.md) · [All 45 classes](README.md) · [Class 31 →](class-31-agricultural.md) · [Search in Class 30](search.md?class=30)
 

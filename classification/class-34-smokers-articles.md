@@ -1,4 +1,4 @@
-# Class 34 — 烟草烟具 / Smokers' articles
+# Class 34 — Smokers' articles / 烟草烟具
 
 [← Class 33](class-33-wines-spirits.md) · [All 45 classes](README.md) · [Class 35 →](class-35-advertising-business.md) · [Search in Class 34](search.md?class=34)
 

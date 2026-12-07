@@ -1,4 +1,4 @@
-# Class 42 — 设计研究 / Computer and software services
+# Class 42 — Computer and software services / 设计研究
 
 [← Class 41](class-41-education-entertainment.md) · [All 45 classes](README.md) · [Class 43 →](class-43-restaurant-hotel.md) · [Search in Class 42](search.md?class=42)
 

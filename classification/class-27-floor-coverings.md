@@ -1,4 +1,4 @@
-# Class 27 — 地毯席垫 / Floor coverings
+# Class 27 — Floor coverings / 地毯席垫
 
 [← Class 26](class-26-fancy-goods.md) · [All 45 classes](README.md) · [Class 28 →](class-28-toys-sporting-goods.md) · [Search in Class 27](search.md?class=27)
 

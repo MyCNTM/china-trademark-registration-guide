@@ -1,4 +1,4 @@
-# Class 43 — 餐饮住宿 / Restaurant and hotel services
+# Class 43 — Restaurant and hotel services / 餐饮住宿
 
 [← Class 42](class-42-computer-software.md) · [All 45 classes](README.md) · [Class 44 →](class-44-medical-beauty-agricultural.md) · [Search in Class 43](search.md?class=43)
 

@@ -1,4 +1,4 @@
-# Class 09 — 科学仪器 / Electrical and scientific apparatus
+# Class 09 — Electrical and scientific apparatus / 科学仪器
 
 [← Class 08](class-08-hand-tools.md) · [All 45 classes](README.md) · [Class 10 →](class-10-medical.md) · [Search in Class 09](search.md?class=09)
 

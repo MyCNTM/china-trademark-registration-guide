@@ -1,4 +1,4 @@
-# Class 01 — 化学原料 / Chemicals
+# Class 01 — Chemicals / 化学原料
 
 [All 45 classes](README.md) · [Class 02 →](class-02-paints.md) · [Search in Class 01](search.md?class=01)
 

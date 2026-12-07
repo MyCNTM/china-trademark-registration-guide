@@ -1,4 +1,4 @@
-# Class 15 — 乐器 / Musical instruments
+# Class 15 — Musical instruments / 乐器
 
 [← Class 14](class-14-jewelry.md) · [All 45 classes](README.md) · [Class 16 →](class-16-paper-goods-printed-matter.md) · [Search in Class 15](search.md?class=15)
 

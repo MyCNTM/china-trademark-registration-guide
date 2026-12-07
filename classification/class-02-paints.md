@@ -1,4 +1,4 @@
-# Class 02 — 颜料油漆 / Paints
+# Class 02 — Paints / 颜料油漆
 
 [← Class 01](class-01-chemicals.md) · [All 45 classes](README.md) · [Class 03 →](class-03-cosmetics-cleaning.md) · [Search in Class 02](search.md?class=02)
 

@@ -1,4 +1,4 @@
-# Class 32 — 啤酒饮料 / Light beverages
+# Class 32 — Light beverages / 啤酒饮料
 
 [← Class 31](class-31-agricultural.md) · [All 45 classes](README.md) · [Class 33 →](class-33-wines-spirits.md) · [Search in Class 32](search.md?class=32)
 

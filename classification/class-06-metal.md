@@ -1,4 +1,4 @@
-# Class 06 — 金属材料 / Metal products
+# Class 06 — Metal products / 金属材料
 
 [← Class 05](class-05-pharmaceuticals.md) · [All 45 classes](README.md) · [Class 07 →](class-07-machinery.md) · [Search in Class 06](search.md?class=06)
 

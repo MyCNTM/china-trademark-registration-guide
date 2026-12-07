@@ -1,4 +1,4 @@
-# Class 10 — 医疗器械 / Medical apparatus
+# Class 10 — Medical apparatus / 医疗器械
 
 [← Class 09](class-09-electrical-scientific.md) · [All 45 classes](README.md) · [Class 11 →](class-11-environmental-control.md) · [Search in Class 10](search.md?class=10)
 

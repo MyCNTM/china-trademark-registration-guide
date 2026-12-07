@@ -1,4 +1,4 @@
-# Class 19 — 建筑材料 / Non-metallic building materials
+# Class 19 — Non-metallic building materials / 建筑材料
 
 [← Class 18](class-18-leather-goods.md) · [All 45 classes](README.md) · [Class 20 →](class-20-furniture.md) · [Search in Class 19](search.md?class=19)
 

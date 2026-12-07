@@ -1,4 +1,4 @@
-# Class 20 — 家具 / Furniture
+# Class 20 — Furniture / 家具
 
 [← Class 19](class-19-non-metallic-building-materials.md) · [All 45 classes](README.md) · [Class 21 →](class-21-housewares-glass.md) · [Search in Class 20](search.md?class=20)
 

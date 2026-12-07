@@ -1,4 +1,4 @@
-# Class 31 — 饲料种籽 / Agricultural products
+# Class 31 — Agricultural products / 饲料种籽
 
 [← Class 30](class-30-staple-foods.md) · [All 45 classes](README.md) · [Class 32 →](class-32-light-beverages.md) · [Search in Class 31](search.md?class=31)
 

@@ -1,4 +1,4 @@
-# Class 29 — 食品 / Meats and processed foods
+# Class 29 — Meats and processed foods / 食品
 
 [← Class 28](class-28-toys-sporting-goods.md) · [All 45 classes](README.md) · [Class 30 →](class-30-staple-foods.md) · [Search in Class 29](search.md?class=29)
 

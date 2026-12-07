@@ -1,4 +1,4 @@
-# Class 22 — 绳网袋篷 / Cordage and fibers
+# Class 22 — Cordage and fibers / 绳网袋篷
 
 [← Class 21](class-21-housewares-glass.md) · [All 45 classes](README.md) · [Class 23 →](class-23-yarns-threads.md) · [Search in Class 22](search.md?class=22)
 

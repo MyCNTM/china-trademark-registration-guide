@@ -1,4 +1,4 @@
-# Class 13 — 军火烟火 / Firearms
+# Class 13 — Firearms / 军火烟火
 
 [← Class 12](class-12-vehicles.md) · [All 45 classes](README.md) · [Class 14 →](class-14-jewelry.md) · [Search in Class 13](search.md?class=13)
 

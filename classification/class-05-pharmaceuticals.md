@@ -1,4 +1,4 @@
-# Class 05 — 医药 / Pharmaceuticals
+# Class 05 — Pharmaceuticals / 医药
 
 [← Class 04](class-04-lubricants-fuels.md) · [All 45 classes](README.md) · [Class 06 →](class-06-metal.md) · [Search in Class 05](search.md?class=05)
 

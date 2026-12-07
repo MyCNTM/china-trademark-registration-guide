@@ -1,4 +1,4 @@
-# Class 33 — 酒 / Wines and spirits
+# Class 33 — Wines and spirits / 酒
 
 [← Class 32](class-32-light-beverages.md) · [All 45 classes](README.md) · [Class 34 →](class-34-smokers-articles.md) · [Search in Class 33](search.md?class=33)
 

@@ -1,4 +1,4 @@
-# Class 40 — 材料加工 / Material treatment
+# Class 40 — Material treatment / 材料加工
 
 [← Class 39](class-39-transportation-storage.md) · [All 45 classes](README.md) · [Class 41 →](class-41-education-entertainment.md) · [Search in Class 40](search.md?class=40)
 

@@ -1,4 +1,4 @@
-# Class 18 — 皮革皮具 / Leather goods
+# Class 18 — Leather goods / 皮革皮具
 
 [← Class 17](class-17-rubber-goods.md) · [All 45 classes](README.md) · [Class 19 →](class-19-non-metallic-building-materials.md) · [Search in Class 18](search.md?class=18)
 

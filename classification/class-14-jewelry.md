@@ -1,4 +1,4 @@
-# Class 14 — 珠宝钟表 / Jewelry
+# Class 14 — Jewelry / 珠宝钟表
 
 [← Class 13](class-13-firearms.md) · [All 45 classes](README.md) · [Class 15 →](class-15-musical-instruments.md) · [Search in Class 14](search.md?class=14)
 

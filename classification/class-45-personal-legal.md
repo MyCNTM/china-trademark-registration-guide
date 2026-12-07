@@ -1,4 +1,4 @@
-# Class 45 — 社会法律 / Personal and legal services
+# Class 45 — Personal and legal services / 社会法律
 
 [← Class 44](class-44-medical-beauty-agricultural.md) · [All 45 classes](README.md) · [Search in Class 45](search.md?class=45)
 

@@ -1,4 +1,4 @@
-# Class 12 — 运输工具 / Vehicles
+# Class 12 — Vehicles / 运输工具
 
 [← Class 11](class-11-environmental-control.md) · [All 45 classes](README.md) · [Class 13 →](class-13-firearms.md) · [Search in Class 12](search.md?class=12)
 

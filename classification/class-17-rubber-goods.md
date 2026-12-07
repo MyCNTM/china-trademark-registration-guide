@@ -1,4 +1,4 @@
-# Class 17 — 橡胶制品 / Rubber goods
+# Class 17 — Rubber goods / 橡胶制品
 
 [← Class 16](class-16-paper-goods-printed-matter.md) · [All 45 classes](README.md) · [Class 18 →](class-18-leather-goods.md) · [Search in Class 17](search.md?class=17)
 

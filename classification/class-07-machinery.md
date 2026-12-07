@@ -1,4 +1,4 @@
-# Class 07 — 机械设备 / Machinery
+# Class 07 — Machinery / 机械设备
 
 [← Class 06](class-06-metal.md) · [All 45 classes](README.md) · [Class 08 →](class-08-hand-tools.md) · [Search in Class 07](search.md?class=07)
 

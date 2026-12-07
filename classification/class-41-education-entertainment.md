@@ -1,4 +1,4 @@
-# Class 41 — 教育娱乐 / Education and entertainment
+# Class 41 — Education and entertainment / 教育娱乐
 
 [← Class 40](class-40-material-treatment.md) · [All 45 classes](README.md) · [Class 42 →](class-42-computer-software.md) · [Search in Class 41](search.md?class=41)
 

@@ -1,4 +1,4 @@
-# Class 04 — 燃料油脂 / Lubricants and fuels
+# Class 04 — Lubricants and fuels / 燃料油脂
 
 [← Class 03](class-03-cosmetics-cleaning.md) · [All 45 classes](README.md) · [Class 05 →](class-05-pharmaceuticals.md) · [Search in Class 04](search.md?class=04)
 

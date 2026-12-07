@@ -1,4 +1,4 @@
-# Class 24 — 布料床单 / Fabrics
+# Class 24 — Fabrics / 布料床单
 
 [← Class 23](class-23-yarns-threads.md) · [All 45 classes](README.md) · [Class 25 →](class-25-clothing.md) · [Search in Class 24](search.md?class=24)
 
