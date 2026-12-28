@@ -1,6 +1,6 @@
 # How long does China trademark registration take?
 
-*Reviewed 18 November 2026.*
+*Statutory references reviewed 27 December 2026.*
 
 For a straightforward direct application, we currently use **around 9–12 months** as a planning estimate. This is not a guaranteed completion date: examination queries, refusal, opposition and procedural delays can extend the process.
 
@@ -18,9 +18,9 @@ An application receipt confirms filing; it does not mean registration has been g
 
 ## Statutory periods are not a total turnaround promise
 
-Article 28 of the [2019 Trademark Law](https://www.cnipa.gov.cn/art/2019/7/30/art_95_28179.html) provides a nine-month examination period. Article 33 provides a three-month opposition period. These are separate procedural rules, not a promise that every application will finish within a fixed total number of months.
+Under the [revised Trademark Law](https://www.cnipa.gov.cn/art/2026/6/26/art_95_206942.html), effective **1 January 2027**, Article 32 provides nine months for examination and Article 36 allows two months from preliminary publication for opposition. These periods do not guarantee a registration date.
 
-The [2026 revision](https://www.cnipa.gov.cn/art/2026/6/26/art_95_206942.html) takes effect on **1 January 2027** and provides a two-month opposition period in Article 36. Check the law and any applicable transition arrangements for the particular publication; do not assume that every pending case switches automatically to the new period.
+The [earlier law](https://www.cnipa.gov.cn/art/2019/7/30/art_95_28179.html) provided the same examination period and a three-month opposition period under Articles 28 and 33. For a case spanning the change, check the publication notice and applicable transition rules before calculating the deadline.
 
 ## What usually creates extra work?
 

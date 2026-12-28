@@ -1,6 +1,6 @@
 # What if someone has already filed your brand in China?
 
-*Reviewed 18 November 2026.*
+*Statutory references reviewed 27 December 2026.*
 
 An earlier application needs investigation. It is not automatically a bad-faith filing merely because you used the name abroad first. Start with the mark, applicant, dates, status and exact goods, then assess the available evidence and deadlines.
 
@@ -18,7 +18,7 @@ Keep dated brand materials, invoices, correspondence with manufacturers or distr
 | Commercial resolution is realistic | Negotiated transfer | Verify ownership, terms and transfer formalities |
 | Your own application has been refused | Refusal review or other response | Do not miss its independent response deadline |
 
-Article 49 of the [2019 Trademark Law](https://www.cnipa.gov.cn/art/2019/7/30/art_95_28179.html) addresses cancellation for three consecutive years of non-use without proper reason. A cancellation action does not transfer the mark to you, and success is not guaranteed.
+Article 57 of the [revised Trademark Law](https://www.cnipa.gov.cn/art/2026/6/26/art_95_206942.html), effective **1 January 2027**, covers three consecutive years of non-use without proper reason. Under the [earlier law](https://www.cnipa.gov.cn/art/2019/7/30/art_95_28179.html), see Article 49. Revised Article 49 concerns voluntary cancellation by the owner. Revocation for non-use does not transfer the mark to you or guarantee your own registration.
 
 For opposition periods around the 2027 law change, consult the [timeline guide](01-how-long-does-china-trademark-registration-take.md) and verify the arrangements applicable to the individual case.
 
