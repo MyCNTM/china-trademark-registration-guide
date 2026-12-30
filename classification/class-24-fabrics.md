@@ -1,12 +1,12 @@
-# Class 24 — Fabrics / 布料床单
+# Class 24 — 布料床单 / Textiles and bed linen
 
 [← Class 23](class-23-yarns-threads.md) · [All 45 classes](README.md) · [Class 25 →](class-25-clothing.md) · [Search in Class 24](search.md?class=24)
 
-> **Nice Classification, Class 24** — 10 similar groups (类似群) and **378 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 24** — 10 similar groups (类似群) and **379 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
-| **布料床单** | **Fabrics** |
+| **布料床单** | **Textiles and bed linen** |
 
 **Class heading (中文)**
 
@@ -28,7 +28,7 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 | 2404 | 毡及毡制品 | 6 |
 | 2405 | 毛巾，浴巾，手帕 | 45 |
 | 2406 | 床上用品 | 84 |
-| 2407 | 室内遮盖物 | 56 |
+| 2407 | 室内遮盖物 | 57 |
 | 2409 | 特殊用布 | 2 |
 | 2410 | 旗 | 11 |
 | 2411 | 寿衣 | 1 |
@@ -36,6 +36,8 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 ## Goods and services (中英对照)
 
 ### 2401 — 纺织品，布料
+
+[Browse group 2401 and check cross-search notes](https://china-trademark.net/classification/2401.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -63,7 +65,7 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 | 22 | 印花丝织品 | printed silk fabrics |  |
 | 23 | 毛织品 | woollen cloth | 240064 |
 | 24 | 亚麻织品 | linen fabrics |  |
-| 25 | 数码印花用纺织面料 | digital printing textile fabrics |  |
+| 25 | 数码印花用纺织面料 | textile fabrics for digital printing |  |
 | 26 | 衬料（纺织品） | linings [textile] | 240039 |
 | 27 | 半合成纤维织物 | semi-synthetic fiber fabrics |  |
 | 28 | 粗斜纹布 | fustian | 240054 |
@@ -76,12 +78,12 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 | 35 | 人造丝织品 | rayon fabric | 240084 |
 | 36 | 纺织的弹性布料 | elastic fabric for textiles |  |
 | 37 | 纱罗织物 | leno gauze fabric |  |
-| 38 | 弹性纺织织物 | elastic woven fabrics | 240046 |
+| 38 | 弹性纺织织物 | elastic textile fabrics | 240046 |
 | 39 | 机织物 | woven fabric |  |
 | 40 | 台球呢（台面呢） | billiard cloth (tabletop cloth) |  |
 | 41 | 夏布罗纹 | ramie rib fabric | C240008 |
 | 42 | 亚麻织物 | linen fabric |  |
-| 43 | 手工绢丝织物 | handmade silk fabric |  |
+| 43 | 手工绢丝织物 | handwoven spun silk fabrics |  |
 | 44 | 黄麻织品 | jute fabric | 240063 |
 | 45 | 硬（麻）布 | buckram | 240010 |
 | 46 | 麻布 | hemp cloth | 240018 |
@@ -91,38 +93,38 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 | 50 | 白布 | calico | 240095 |
 | 51 | 绉布（织物） | crepe [fabric] | 240035 |
 | 52 | 法兰绒（织物） | flannel [fabric] | 240050 |
-| 53 | 精纺织物 | finely woven fabrics |  |
+| 53 | 精纺织物 | fabrics of finely spun yarn |  |
 | 54 | 毛巾布 | towel cloth | C240003 |
 | 55 | 马毛与绒布混织物（粗麻布） | haircloth [sackcloth] | 240058 |
 | 56 | 聚酯纤维织物 | polyester fabrics | 240140 |
 | 57 | 毛棉混纺织物 | wool-cotton blended fabric |  |
 | 58 | 麻棉混合织物 | cotton-linen blend fabric |  |
-| 59 | 麻绒 | fleece | C240011 |
+| 59 | 麻绒 | soft hemp fabric | C240011 |
 | 60 | 麻皮布 | hessian cloth | C240009 |
 | 61 | 编织织物 | knitted fabric | 240092 |
 | 62 | 纱布（布） | gauze [cloth] | 240056 |
 | 63 | 亚麻布 | linen cloth | 240067 |
-| 64 | 单丝筛绢 | single-filament sieve cloth | C240007 |
+| 64 | 单丝筛绢 | monofilament screening fabric | C240007 |
 | 65 | 毛料布 | woollen cloth | 240064 |
 | 66 | 合成纤维织物 | synthetic fiber fabrics |  |
-| 67 | 蓖麻绢纺 | castor bean rayon | C240010 |
+| 67 | 蓖麻绢纺 | fabric of spun eri silk | C240010 |
 | 68 | 仿兽皮织物 | fabric imitating animal skins | 240003 |
-| 69 | 起绒布 | velvet fabric |  |
+| 69 | 起绒布 | raised fabrics |  |
 | 70 | 挂毯和刺绣用粗帆布 | canvas for tapestry or embroidery | 240015 |
 | 71 | 薄纱 | tulle | 240089 |
 | 72 | 衬布 | interlining | C240005 |
-| 73 | 化纤织物 | chemical fiber fabrics |  |
+| 73 | 化纤织物 | man-made fibre fabrics |  |
 | 74 | 丝绸（布料） | silk [cloth] | 240088 |
 | 75 | 印花用丝织品 | silk fabrics for printing patterns | 240060 |
-| 76 | 服装针织面料 | clothing knitted fabrics |  |
+| 76 | 服装针织面料 | knitted fabrics for clothing |  |
 | 77 | 毛线编织织物 | knitted fabric made from wool |  |
-| 78 | 精纺丝织品 | high-quality silk fabrics |  |
+| 78 | 精纺丝织品 | finely spun silk fabrics |  |
 | 79 | 以丝为主的混纺织物 | blended fabric mainly made of silk |  |
 | 80 | 以麻纤维为主的混纺织物 | blended fabric mainly made of hemp fiber |  |
 | 81 | 麻纱织物 | mousseline fabric |  |
 | 82 | 窄幅机织物 | narrow-width woven fabrics |  |
-| 83 | 弹性纱混合织物 | elastic yarn mixed fabric |  |
-| 84 | 再生纤维纱线制织物 | fabrics made from recycled fiber yarns |  |
+| 83 | 弹性纱混合织物 | blended fabrics incorporating elastic yarn |  |
+| 84 | 再生纤维纱线制织物 | fabrics made from regenerated fibre yarns |  |
 | 85 | 毛绒面料 | plush fabric |  |
 | 86 | 内衣用纺织织物 | textile fabrics for underwear |  |
 | 87 | 羊毛纱织物 | woolen yarn fabrics |  |
@@ -134,13 +136,13 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 | 93 | 粗纺毛织物 | coarse woolen fabrics |  |
 | 94 | 平纹细布 | muslin fabric | 240127 |
 | 95 | 混合纤维织物 | mixed-fiber fabrics |  |
-| 96 | 化学纤维为主的混纺织物 | blended fabric mainly made of chemical fibers |  |
+| 96 | 化学纤维为主的混纺织物 | blended fabrics predominantly of man-made fibres |  |
 | 97 | 金属纤维面料 | metal fiber fabric |  |
-| 98 | 纺织用纸纱织物 | textile-use paper yarn fabrics |  |
+| 98 | 纺织用纸纱织物 | fabrics of paper yarn for textile use |  |
 | 99 | 榻榻米垫边饰用布 | fabric trim for the edge of a tatami mat |  |
 | 100 | 裁缝用按规格裁切布 | tailor's fabric cut to specification |  |
-| 101 | 服装用纺织品衬料 | clothing textile linings |  |
-| 102 | 以棉为主的混纺织物 | blend of fabrics mainly made from cotton |  |
+| 101 | 服装用纺织品衬料 | textile linings for clothing |  |
+| 102 | 以棉为主的混纺织物 | blended fabrics predominantly of cotton |  |
 | 103 | 麻丝混合织物 | hemp and silk blend fabric |  |
 | 104 | 筛布 | bolting cloth | 240009 |
 | 105 | 麻毛混合织物 | hemp-wool blended fabric |  |
@@ -152,7 +154,7 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 | 111 | 丝棉混纺织物 | silk-cotton blended fabric |  |
 | 112 | 茅草纤维织物 | esparto fabric | 240090 |
 | 113 | 干酪布 | cheesecloth | 240053 |
-| 114 | 缎子 | damask | 240037 |
+| 114 | 缎子 | satin | 240037 |
 | 115 | 鞋用织物 | fabric for footwear | 240021 |
 | 116 | 纺织织物 | textile material | 240012 |
 | 117 | 布 | cloth | 240013 |
@@ -160,7 +162,7 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 | 119 | 服装用弹性织物 | elastic fabrics for clothing |  |
 | 120 | 牛津布 | oxford cloth | C240001 |
 | 121 | 舍味呢（布料） | cheviots [cloth] | 240023 |
-| 122 | 静电植绒布 | electrostatic flocking fabric | C240012 |
+| 122 | 静电植绒布 | electrostatically flocked fabrics | C240012 |
 | 123 | 内衣用织物 | lingerie fabric | 240038 |
 | 124 | 牛仔布 | denim |  |
 | 125 | 轻薄织物（布料） | zephyr [cloth] | 240094 |
@@ -168,23 +170,25 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 | 127 | 网眼编织织物 | net-weave fabric |  |
 | 128 | 灯芯绒织物 | corduroy fabric |  |
 | 129 | 抓绒织物 | fleece fabrics |  |
-| 130 | 化纤纱编织织物 | chemical fiber yarn woven fabric |  |
+| 130 | 化纤纱编织织物 | fabrics woven from man-made fibre yarns |  |
 | 131 | 苎麻织品 | ramie fabric | 240083 |
-| 132 | 蚊帐织布 | mosquito net weaving | C240004 |
+| 132 | 蚊帐织布 | woven fabrics for mosquito nets | C240004 |
 | 133 | 棉纱编织织物 | cotton yarn woven fabric |  |
 | 134 | 帆布 | canvas | C240002 |
 
 ### 2402 — 特殊用织物
 
+[Browse group 2402 and check cross-search notes](https://china-trademark.net/classification/2402.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 油布 | tarpaulin |  |
+| 1 | 油布 | oilcloth |  |
 | 2 | 布棚 | trellis [cloth] | 240016 |
 | 3 | 纺织用玻璃纤维织物 | fibreglass fabrics for textile use | 240104 |
 | 4 | 涂胶防水布 | waterproof tarpaulin with glue coating |  |
-| 5 | 条形码用纺织品制标签 | barcode-based labels made from textiles |  |
+| 5 | 条形码用纺织品制标签 | textile labels for barcodes |  |
 | 6 | 标识衣物用纺织品制标签 | labels made from textiles for marking clothing |  |
-| 7 | 热黏合纤维布 | thermal bonded fiber cloth |  |
+| 7 | 热黏合纤维布 | thermally bonded fibre fabrics |  |
 | 8 | 塑料材料（织物代用品） | plastic material [substitute for fabrics] | 240081 |
 | 9 | 热黏合织物 | adhesive fabric for application by heat | 240001 |
 | 10 | 树脂布 | resin cloth | C240020 |
@@ -211,23 +215,27 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 
 ### 2403 — 纺织品壁挂
 
+[Browse group 2403 and check cross-search notes](https://china-trademark.net/classification/2403.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 丝织美术品 | silk artworks | C240026 |
-| 2 | 织锦人像 | embroidered portrait | C240022 |
-| 3 | 纺织品制墙上挂毯 | wall hangings of textile | 240103 |
-| 4 | 剪绢画 | silk-cut painting | C240024 |
-| 5 | 丝织、交织图画 | silk weaving and interlaced paintings | C240021 |
-| 6 | 手绣、机绣图画 | hand-embroidered and machine-embroidered paintings | C240025 |
+| 2 | 织锦人像 | brocade portraits | C240022 |
+| 3 | 纺织品制墙上挂毯 | wall tapestries of textile | 240103 |
+| 4 | 剪绢画 | pictures made of cut silk | C240024 |
+| 5 | 丝织、交织图画 | woven silk pictures and pictures of interwoven fabrics | C240021 |
+| 6 | 手绣、机绣图画 | hand- and machine-embroidered pictures | C240025 |
 | 7 | 纺织品挂毯 | textile tapestries |  |
 | 8 | 纺织品制壁挂 | wall hangings of textile | 240103 |
 | 9 | 丝绒绢画 | velvet silk painting | C240023 |
 
 ### 2404 — 毡及毡制品
 
+[Browse group 2404 and check cross-search notes](https://china-trademark.net/classification/2404.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 造纸毛毯 | paper-making blankets | C240027 |
+| 1 | 造纸毛毯 | papermaking felts | C240027 |
 | 2 | 纺织品制印刷机垫 | printers' blankets of textile | 240106 |
 | 3 | 无纺毡 | non-woven felt |  |
 | 4 | 毡 | felt | 240027 |
@@ -236,11 +244,13 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 
 ### 2405 — 毛巾，浴巾，手帕
 
+[Browse group 2405 and check cross-search notes](https://china-trademark.net/classification/2405.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 厨房用纺织品毛巾 | kitchen textiles and towels |  |
+| 1 | 厨房用纺织品毛巾 | kitchen towels of textile |  |
 | 2 | 擦手毛巾 | towel for drying hands |  |
-| 3 | 纺织品制干发毛巾 | dry hair towels made from textiles |  |
+| 3 | 纺织品制干发毛巾 | textile towels for drying hair |  |
 | 4 | 擦玻璃布（毛巾） | glass cloths [towels] | 240048 |
 | 5 | 瑜伽毯 | yoga blankets | 240136 |
 | 6 | 瑜伽毛巾 | yoga towels | 240137 |
@@ -249,27 +259,27 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 | 9 | 擦澡手套 | bathing gloves |  |
 | 10 | 塑料制毛巾 | plastic towels |  |
 | 11 | 塑料手巾 | plastic hand towels |  |
-| 12 | 洗碗巾 | tea towels | 240130 |
+| 12 | 洗碗巾 | dish towels | 240130 |
 | 13 | 用来擦干碗碟的毛巾 | tea towels for drying dishes |  |
 | 14 | 纺织材料制成的毛巾 | towels made from textile materials |  |
 | 15 | 毛巾 | towel |  |
 | 16 | 浴巾 | bath towels | C240029 |
-| 17 | 厚绒毛巾 | thick flannel towel |  |
-| 18 | 干发用包头巾 | headscarf for drying hair |  |
+| 17 | 厚绒毛巾 | thick pile towels |  |
+| 18 | 干发用包头巾 | hair-drying towel wraps |  |
 | 19 | 卸妆布巾 | makeup removal cloth |  |
 | 20 | 卸妆用布 | cloths for removing make-up | 240101 |
-| 21 | 手套式搓澡巾 | glove-style bath sponge |  |
+| 21 | 手套式搓澡巾 | exfoliating bath mitts |  |
 | 22 | 纺织品毛巾 | towels of textile | 240072 |
 | 23 | 擦干碟子用毛巾 | towel for drying dishes |  |
-| 24 | 厨房用纺织品制毛巾 | kitchen-use textile products, such as towels |  |
+| 24 | 厨房用纺织品制毛巾 | textile kitchen towels |  |
 | 25 | 棉制毛巾 | cotton towels |  |
 | 26 | 浴室亚麻布 | bathroom linen |  |
-| 27 | 打高尔夫球用毛巾 | towel for playing golf |  |
+| 27 | 打高尔夫球用毛巾 | golf towels |  |
 | 28 | 海滨浴场用毛巾 | towels for beach bathing |  |
 | 29 | 擦碗巾 | dishcloths |  |
-| 30 | 纺织品织物制手巾 | handkerchiefs made from textile fabrics |  |
+| 30 | 纺织品织物制手巾 | hand towels of textile fabric |  |
 | 31 | 茶巾 | tea towels | 240130 |
-| 32 | 搓澡巾 | bath mitts | 240055 |
+| 32 | 搓澡巾 | exfoliating bath towels | 240055 |
 | 33 | 地巾 | floor mat | C240031 |
 | 34 | 家庭日用纺织品 | household linen | 240071 |
 | 35 | 浴用织品（服装除外） | bath linen, except clothing | 240005 |
@@ -286,9 +296,11 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 
 ### 2406 — 床上用品
 
+[Browse group 2406 and check cross-search notes](https://china-trademark.net/classification/2406.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 褥子（床用织品） | mattress (bedding fabric) | C240034 |
+| 1 | 褥子（床用织品） | mattress pads [bed linen] | C240034 |
 | 2 | 蚊帐 | mosquito nets | 240079 |
 | 3 | 床帏 | bed curtains | C240042 |
 | 4 | 床垫套 | mattress cover |  |
@@ -301,7 +313,7 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 | 11 | 被套 | duvet cover |  |
 | 12 | 婴儿床床单 | baby's crib sheet |  |
 | 13 | 婴儿和儿童用的睡袋 | baby and children's sleeping bags |  |
-| 14 | 休闲毯 | leisure blanket |  |
+| 14 | 休闲毯 | throw blankets |  |
 | 15 | 旅行用毯（膝盖保暖用） | travelling rugs [lap robes] | 240034 |
 | 16 | 阿富汗毛毯 | afghan blanket |  |
 | 17 | 鸭绒被 | eiderdowns [down coverlets] | 240045 |
@@ -315,80 +327,82 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 | 25 | （野外用的）睡袋 | (outdoor) sleeping bag |  |
 | 26 | 棉毯 | cotton blanket | C240036 |
 | 27 | 皮床单 | bedsheets of leather | 240138 |
-| 28 | 皮褥子 | fur-lined quilt | C240050 |
-| 29 | 皮凉席 | cool-feeling bed mat | C240051 |
+| 28 | 皮褥子 | fur bed pads | C240050 |
+| 29 | 皮凉席 | leather cooling mats for beds | C240051 |
 | 30 | 床单和枕套 | bed linen | 240068 |
 | 31 | 家庭日用纺织品 | household linen | 240071 |
 | 32 | 枕套 | pillowcases | 240080 |
 | 33 | 塑料床单 | plastic bed sheets | C240043 |
-| 34 | 褥子 | mattress |  |
+| 34 | 褥子 | mattress pads |  |
 | 35 | 被罩 | duvet cover | C240049 |
 | 36 | 床上铺的褥垫 | bed mattress pad |  |
 | 37 | 被絮 | quilt filling (batting) | C240032 |
 | 38 | 被面 | quilt top (decorative face) | C240033 |
 | 39 | 羊毛毯 | woolen blanket |  |
-| 40 | 枕巾 | pillowcase | C240030 |
+| 40 | 枕巾 | pillow towels | C240030 |
 | 41 | 婴儿的睡袋（被褥） | baby's sleeping bag (bedding) |  |
 | 42 | 羽绒被 | down quilt |  |
-| 43 | 睡袋防水罩 | bivouac sacks being covers for sleeping bags | 240128 |
-| 44 | 丝绸床毯 | silk bed rug |  |
-| 45 | 毛巾床罩 | towel bed cover |  |
-| 46 | 经编被子 | warped quilt |  |
+| 43 | 睡袋防水罩 | waterproof covers for sleeping bags | 240128 |
+| 44 | 丝绸床毯 | silk bed blankets |  |
+| 45 | 毛巾床罩 | terry cloth bedspreads |  |
+| 46 | 经编被子 | warp-knitted quilts |  |
 | 47 | 四边可包住床垫的床单 | fitted bed sheets |  |
 | 48 | 四边可包住床垫的床罩 | fitted coverlets |  |
 | 49 | 涂有杀昆虫剂的蚊帐 | insecticide-treated mosquito net |  |
 | 50 | 露营用睡袋 | camping sleeping bag |  |
-| 51 | 毛巾被单 | towel bedspread |  |
+| 51 | 毛巾被单 | terry cloth bed sheets |  |
 | 52 | 大被子 | large quilt |  |
 | 53 | 床幔 | bed curtain |  |
 | 54 | 床沿挂布 | bed valances | 240125 |
 | 55 | 婴儿床防撞围（床用织品） | cot bumpers [bed linen] | 240126 |
-| 56 | 床毯 | bed rug |  |
+| 56 | 床毯 | bed blankets |  |
 | 57 | 褥垫套 | ticks [mattress covers] | 240074 |
 | 58 | 布床幔 | bed canopy |  |
 | 59 | 毛毯 | blanket | C240037 |
 | 60 | 睡袋（被子替代物) | sleeping bag (bedding substitute) |  |
 | 61 | 睡袋衬里 | sleeping bag liners | 240100 |
 | 62 | 防水床单 | waterproof sheet |  |
-| 63 | 丝毯 | silk carpets | C240038 |
+| 63 | 丝毯 | silk blankets | C240038 |
 | 64 | 婴儿睡袋 | baby's sleeping bag |  |
 | 65 | 蚕丝毯 | silk blanket |  |
-| 66 | 盖膝用毯 | knee-length blanket |  |
-| 67 | 床笠 | bed cover |  |
+| 66 | 盖膝用毯 | lap blankets |  |
+| 67 | 床笠 | fitted sheets |  |
 | 68 | 帐帘 | tent curtains | C240041 |
 | 69 | 野营用睡袋 | camping sleeping bag |  |
 | 70 | 婴儿和小孩睡袋 | baby and children's sleeping bags |  |
-| 71 | 被子 | bed covers | 240029 |
-| 72 | 床罩 | bed covers | 240029 |
+| 71 | 被子 | quilts | 240029 |
+| 72 | 床罩 | bedspreads | 240029 |
 | 73 | 睡袋 | sleeping bags | 240124 |
 | 74 | 婴儿用毯 | baby's blanket |  |
-| 75 | 床沿 | edge of the bed | C240040 |
+| 75 | 床沿 | bed edges | C240040 |
 | 76 | 纸制床罩 | bed covers of paper | 240032 |
 | 77 | 毯子 | blanket |  |
 | 78 | 家养宠物用毯 | blankets for household pets | 240121 |
 | 79 | 床裙 | bed skirt |  |
 | 80 | 蚕丝被 | silk quilt |  |
-| 81 | 塑料床单（非失禁用垫） | plastic sheet (not for incontinence pads) |  |
-| 82 | 毛巾被 | towel blanket | C240028 |
+| 81 | 塑料床单（非失禁用垫） | plastic bed sheets, other than incontinence pads |  |
+| 82 | 毛巾被 | terry cloth blankets | C240028 |
 | 83 | 户外用毯 | outdoor blanket |  |
 | 84 | 婴儿用睡袋 | sleeping bags for babies | 240122 |
 
 ### 2407 — 室内遮盖物
 
+[Browse group 2407 and check cross-search notes](https://china-trademark.net/classification/2407.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 布制小型装饰桌垫 | small decorative tablecloth made of cloth |  |
-| 2 | 家具罩（宽大的） | covers [loose] for furniture | 240059 |
+| 1 | 布制小型装饰桌垫 | small decorative table mats of cloth |  |
+| 2 | 家具罩（宽大的） | covers [loose] for furniture |  |
 | 3 | 亚麻布制杯垫 | linen coasters |  |
 | 4 | 软垫套 | cushion cover |  |
-| 5 | 浴罩 | shower curtain | C240047 |
+| 5 | 浴罩 | bath covers | C240047 |
 | 6 | 纺织品制窗帘圈 | textile-made curtain rings |  |
 | 7 | 餐桌用布 | tablecloth |  |
 | 8 | 塑料制日式包袱皮 | Japanese-style wrapping cloth made of plastic |  |
 | 9 | 纺织品制杯盘垫 | tablemats of textile | 240097 |
-| 10 | 台毯 | throw rug | C240046 |
+| 10 | 台毯 | decorative table covers | C240046 |
 | 11 | 粗毛台毯 | drugget | 240044 |
-| 12 | 家具遮盖物 | covers [loose] for furniture | 240059 |
+| 12 | 家具遮盖物 | furniture covers |  |
 | 13 | 餐桌用布（非纸制） | table linen, not of paper | 240070 |
 | 14 | 野餐垫 | picnic blankets | 240129 |
 | 15 | 纺织品挂帘 | textile curtain |  |
@@ -398,13 +412,13 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 | 19 | 纺织品制马桶盖罩 | fitted toilet lid covers of fabric | 240118 |
 | 20 | 家庭日用纺织品 | household linen | 240071 |
 | 21 | 浴帘 | shower curtain |  |
-| 22 | 日式仪式用包袱皮（帛纱） | Japanese-style ceremonial wrapping cloth (furoshiki) |  |
+| 22 | 日式仪式用包袱皮（帛纱） | Japanese ceremonial wrapping cloths [fukusa] |  |
 | 23 | 乙烯塑料帘 | polyethylene curtain |  |
 | 24 | 门帘 | door curtains | 240082 |
 | 25 | 油布（作桌布用） | oilcloth for use as tablecloths | 240025 |
 | 26 | 网状窗帘 | net curtains | 240093 |
 | 27 | 塑料家具罩 | furniture coverings of plastic | 240075 |
-| 28 | 纺织品制桌旗 | table runners |  |
+| 28 | 纺织品制桌旗 | table runners of textile |  |
 | 29 | 非纸制桌旗 | table runners, not of paper | 240022 |
 | 30 | 桌布（非纸制） | tablecloths, not of paper | 240033 |
 | 31 | 纺织品制或塑料制帘 | curtains of textile or plastic | 240085 |
@@ -414,7 +428,7 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 | 35 | 垫子用罩 | covers for cushions | 240115 |
 | 36 | 纺织品制窗帘环 | textile-made curtain rings |  |
 | 37 | 纺织品制窗帘 | textile-made curtains |  |
-| 38 | 帷幔（厚垂帘） | curtains (thick hanging curtains) |  |
+| 38 | 帷幔（厚垂帘） | heavy drapes |  |
 | 39 | 纺织品制家具罩 | furniture coverings of textile | 240117 |
 | 40 | 纺织品制窗帘扣 | curtain tie-backs of textile | 240047 |
 | 41 | 日式包袱皮 | Japanese wrapping cloth (furoshiki) |  |
@@ -423,30 +437,35 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 | 44 | 家电遮盖物 | household appliance covers | C240044 |
 | 45 | 缝纫机罩 | sewing machine cover | C240045 |
 | 46 | 纺织品制餐桌用布 | tablecloth made from textiles |  |
-| 47 | 杯垫（餐桌用布） | coaster (tablecloth) |  |
+| 47 | 杯垫（餐桌用布） | coasters [table linen] |  |
 | 48 | 纺织品制或塑料制浴帘 | shower curtains of textile or plastic | 240119 |
 | 49 | 塑料桌旗 | plastic table runners |  |
-| 50 | 纺织品制马桶座圈专用罩 | special cover for toilet seats made from textiles |  |
+| 50 | 纺织品制马桶座圈专用罩 | fitted toilet seat covers of textile |  |
 | 51 | 纺织品制啤酒杯垫 | mats of textile for beer glasses | 240133 |
-| 52 | 非专用的家具织物罩 | non-dedicated furniture fabric covers |  |
+| 52 | 非专用的家具织物罩 | unfitted fabric covers for furniture |  |
 | 53 | 纺织品制杯垫 | coasters of textile | 240096 |
 | 54 | 塑料窗帘 | plastic curtains |  |
-| 55 | 狭长桌布 | narrow and long tablecloth |  |
+| 55 | 狭长桌布 | long, narrow tablecloths |  |
 | 56 | 纺织品窗帘 | textile curtains |  |
+| 57 | 可拆卸家具罩 | removable furniture covers | 240059 |
 
 ### 2409 — 特殊用布
 
+[Browse group 2409 and check cross-search notes](https://china-trademark.net/classification/2409.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 哈达 | hada | C240048 |
+| 1 | 哈达 | khata ceremonial scarves | C240048 |
 | 2 | 伊斯兰教隐士用龛（布） | marabouts [cloth] | 240073 |
 
 ### 2410 — 旗
 
+[Browse group 2410 and check cross-search notes](https://china-trademark.net/classification/2410.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 布制旗帜 | cloth flags |  |
-| 2 | 锦缎制旗帜 | silk brocade-made flags |  |
+| 2 | 锦缎制旗帜 | brocade flags |  |
 | 3 | 纺织品制旗 | textile flags |  |
 | 4 | 纺织品制或塑料制横幅 | banners of textile or plastic | 240006 |
 | 5 | 纺织品制或塑料制旗 | flags of textile or plastic | 240042 |
@@ -454,10 +473,12 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 | 7 | 纺织品制横幅 | textile-made banners |  |
 | 8 | 塑料制旗帜 | plastic-made flags |  |
 | 9 | 塑料旗 | plastic flag |  |
-| 10 | 纺织品制细长三角旗 | slender triangular flag made from textiles |  |
+| 10 | 纺织品制细长三角旗 | textile pennants |  |
 | 11 | 塑料旗帜 | plastic flags |  |
 
 ### 2411 — 寿衣
+
+[Browse group 2411 and check cross-search notes](https://china-trademark.net/classification/2411.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -469,4 +490,4 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*Snapshot synced 18 November 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

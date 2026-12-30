@@ -17,7 +17,7 @@ The build generates all 45 class pages, CSV/JSON exports and the search index fr
 
 Copy the reviewed authoritative portal catalogue into `data/catalogue.json.gz`. Update the reviewed dates in the two generators and editorial content, then run the full build. Verify the source revision, counts, translations and browser search before publishing. Statistics are injected from the catalogue during staging, not maintained independently in page text.
 
-The snapshot synced on 18 November 2026 is `cnipa-20261019`: 45 classes, 492 similar groups and 32,125 items. Synchronisation date is not the effective date of a new Nice edition.
+The snapshot synced on 30 December 2026 is `cnipa-2027-68a3d3f64c63`: 45 classes, 492 similar groups and 32,294 items. Synchronisation date is not the effective date of a new Nice edition.
 
 ## Publishing
 

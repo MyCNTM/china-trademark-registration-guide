@@ -1,4 +1,4 @@
-# Class 04 — Lubricants and fuels / 燃料油脂
+# Class 04 — 燃料油脂 / Fuels and lubricants
 
 [← Class 03](class-03-cosmetics-cleaning.md) · [All 45 classes](README.md) · [Class 05 →](class-05-pharmaceuticals.md) · [Search in Class 04](search.md?class=04)
 
@@ -6,7 +6,7 @@
 
 | 中文名称 | English heading |
 |---|---|
-| **燃料油脂** | **Lubricants and fuels** |
+| **燃料油脂** | **Fuels and lubricants** |
 
 **Class heading (中文)**
 
@@ -34,6 +34,8 @@ Industrial oils and greases; lubricants; dust absorbing, wetting and binding com
 
 ### 0401 — 工业用油及油脂，润滑油，润滑剂（不包括燃料用油）
 
+[Browse group 0401 and check cross-search notes](https://china-trademark.net/classification/0401.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 工业用羊毛脂 | industrial wool grease |  |
@@ -41,21 +43,21 @@ Industrial oils and greases; lubricants; dust absorbing, wetting and binding com
 | 3 | 工业用芝麻油 | industrial sesame oil |  |
 | 4 | 工业用黄豆油 | industrial soybean oil |  |
 | 5 | 工业用非矿物油（非燃料） | industrial non-mineral oil (non-fuel) |  |
-| 6 | 工业用非矿物油脂（非燃料） | industrial non-mineral oils (non-fuel) |  |
-| 7 | 润滑油脂用非化学添加剂 | lubricating oils and greases using non-chemical additives |  |
+| 6 | 工业用非矿物油脂（非燃料） | non-mineral oils and greases for industrial use, other than fuels |  |
+| 7 | 润滑油脂用非化学添加剂 | non-chemical additives for lubricating oils and greases |  |
 | 8 | 石油醚 | petroleum ether | 040044 |
 | 9 | 航空器引擎用润滑剂 | lubricants for aircraft engines |  |
-| 10 | 传动带用润滑油 | grease for belts | 040033 |
+| 10 | 传动带用润滑油 | lubricating oils for drive belts | 040033 |
 | 11 | 工业用矿脂 | petroleum jelly for industrial purposes | 040047 |
 | 12 | 靴用油脂 | boot grease |  |
-| 13 | 脱模油（建筑） | oils for releasing form work [building] | 040036 |
+| 13 | 脱模油（建筑） | formwork release oils for construction | 040036 |
 | 14 | 润滑油 | lubricating oil | 040042 |
-| 15 | 显微镜油（即香柏油） | microscope oil (also known as cedar oil) |  |
+| 15 | 显微镜油（即香柏油） | microscope immersion oil [cedarwood oil] |  |
 | 16 | 导热油 | heat transfer oil | C040023 |
 | 17 | 轻油 | light oil | C040021 |
 | 18 | 工业用鱼油 | fish oil for industrial purposes | 040057 |
 | 19 | 制造化妆品用羊毛脂 | lanolin for use in the manufacture of cosmetics |  |
-| 20 | 工业用矿物油脂（非燃料） | industrial mineral oils (non-fuel) |  |
+| 20 | 工业用矿物油脂（非燃料） | mineral oils and greases for industrial use, other than fuels |  |
 | 21 | 钻井润滑剂 | drilling lubricants |  |
 | 22 | 保护皮革用油和脂 | leather protection oils and fats |  |
 | 23 | 机动车发动机润滑油 | motor vehicle engine lubricating oil |  |
@@ -64,16 +66,16 @@ Industrial oils and greases; lubricants; dust absorbing, wetting and binding com
 | 26 | 枪管用油 | gun barrel oil |  |
 | 27 | 木油 | wood oil | C040002 |
 | 28 | 电池用工业油 | industrial oils for batteries |  |
-| 29 | 工业用菜籽油 | rape oil for industrial purposes | 040065 |
+| 29 | 工业用菜籽油 | rapeseed oil for industrial purposes | 040065 |
 | 30 | 工业用橄榄油 | industrial olive oil |  |
-| 31 | 煤焦油 | coal tar oil | 040053 |
+| 31 | 煤焦油 | coal tar | 040053 |
 | 32 | 制化妆品用羊毛脂 | lanolin for use in the manufacture of cosmetics | 040115 |
 | 33 | 自行车用链条油 | bicycle chain oil |  |
 | 34 | 石墨润滑剂 | graphite lubricant |  |
 | 35 | 传动带防滑剂 | non-slipping preparations for belts | 040009 |
 | 36 | 车轮防滑膏 | anti-slip grease for wheels | C040024 |
 | 37 | 乳化油 | emulsified oil | C040008 |
-| 38 | 唱机唱片两用油 | oil for phonograph records | C040012 |
+| 38 | 唱机唱片两用油 | oil for record players and phonograph records | C040012 |
 | 39 | 皮带油 | belt lubricant | C040019 |
 | 40 | 鞋用油脂 | grease for footwear | 040026 |
 | 41 | 发动机油 | motor oil | 040104 |
@@ -87,13 +89,13 @@ Industrial oils and greases; lubricants; dust absorbing, wetting and binding com
 | 49 | 工业用熟油 | boiled oils for industrial use |  |
 | 50 | 绘画用油 | oils for paints | 040102 |
 | 51 | 工业用固体润滑剂 | industrial solid lubricants |  |
-| 52 | 显微镜用香柏油 | cedar oil | C040013 |
+| 52 | 显微镜用香柏油 | cedarwood oil for microscopy | C040013 |
 | 53 | 工业用核桃油 | industrial walnut oil |  |
 | 54 | 煤石脑油 | coal naphtha | 040054 |
 | 55 | 汽车润滑脂 | automotive grease |  |
 | 56 | 润滑脂 | lubricating grease | 040060 |
 | 57 | 齿轮用工业油脂 | industrial grease for gears |  |
-| 58 | 润滑剂用非化学添加剂 | lubricants with non-chemical additives |  |
+| 58 | 润滑剂用非化学添加剂 | non-chemical additives for lubricants |  |
 | 59 | 皮革用油脂 | grease for leather | 040034 |
 | 60 | 工业用椰子油 | industrial coconut oil |  |
 | 61 | 工业用玉米油 | industrial corn oil |  |
@@ -107,33 +109,33 @@ Industrial oils and greases; lubricants; dust absorbing, wetting and binding com
 | 69 | 润滑石墨 | lubricating graphite | 040052 |
 | 70 | 汽车用润滑剂 | automotive lubricants |  |
 | 71 | 砖石建筑保护用油 | oils for the preservation of masonry | 040055 |
-| 72 | 发动机油用非化学添加剂 | engine oil with non-chemical additives |  |
+| 72 | 发动机油用非化学添加剂 | non-chemical additives for engine oil |  |
 | 73 | 加脂油 | fatliquoring oils | C040022 |
 | 74 | 工业用亚麻籽油 | industrial linseed oil |  |
 | 75 | 工业用蓖麻油 | castor oil for industrial purposes | 040089 |
-| 76 | 动物脂 | tallow | 040037 |
+| 76 | 动物脂 | animal fats | 040037 |
 | 77 | 椰子油（工业用） | coconut oil (for industrial use) | C040005 |
 | 78 | 工业用动物油 | industrial animal oil |  |
 | 79 | 机器用润滑剂 | machine lubricants |  |
 | 80 | 原油 | crude oil |  |
 | 81 | 石油挥发油 | benzine | 040110 |
 | 82 | 擦枪油 | gun oil | C040011 |
-| 83 | 钟表油 | watch oil | C040009 |
+| 83 | 钟表油 | clock and watch oils | C040009 |
 | 84 | 润湿油 | moistening oil | 040056 |
 | 85 | 工业润滑剂 | industrial lubricants |  |
-| 86 | 合成润滑油 | synthetic lubricants |  |
+| 86 | 合成润滑油 | synthetic lubricating oils |  |
 | 87 | 矿物润滑油 | mineral lubricating oil |  |
 | 88 | 皮革保护油 | oils for the preservation of leather | 040090 |
 | 89 | 工业用葵花籽油 | sunflower oil for industrial purposes | 040075 |
 | 90 | 车辆用发动机油 | engine oil for vehicles |  |
 | 91 | 樟木油 | camphor oil | C040004 |
 | 92 | 精密仪器油 | precision instrument oil | C040017 |
-| 93 | 武器用润滑油 | grease for arms [weapons] | 040011 |
+| 93 | 武器用润滑油 | lubricating oils for weapons | 040011 |
 | 94 | 汽车润滑剂 | automotive lubricants |  |
-| 95 | 人造石油 | artificial oil |  |
+| 95 | 人造石油 | synthetic petroleum |  |
 | 96 | 切削液 | cutting fluids | 040101 |
 | 97 | 皮革保护剂（油和脂） | leather protectant (oil and grease) |  |
-| 98 | 工业用菜油 | rape oil for industrial purposes | 040065 |
+| 98 | 工业用菜油 | rapeseed oil for industrial purposes | 040065 |
 | 99 | 工业用油 | industrial oil | 040087 |
 | 100 | 羊毛脂 | wool grease | 040074 |
 | 101 | 溶剂油 | solvent oil | C040016 |
@@ -156,12 +158,14 @@ Industrial oils and greases; lubricants; dust absorbing, wetting and binding com
 
 ### 0402 — 液体、气体燃料和照明燃料
 
+[Browse group 0402 and check cross-search notes](https://china-trademark.net/classification/0402.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 照明用油脂 | oils for lighting |  |
+| 1 | 照明用油脂 | fats for lighting |  |
 | 2 | 轻质汽油 | light gasoline [naphtha] |  |
-| 3 | 航空燃料 | aircraft fuel |  |
-| 4 | 发动机燃料用非化学添加剂 | additives, non-chemical, to motor fuel | 040085 |
+| 3 | 航空燃料 | aviation fuel |  |
+| 4 | 发动机燃料用非化学添加剂 | non-chemical additives for motor fuels | 040085 |
 | 5 | 柴油 | diesel oil | 040048 |
 | 6 | 发生炉煤气 | producer gas | 040103 |
 | 7 | 灯油 | lamp oil |  |
@@ -181,10 +185,10 @@ Industrial oils and greases; lubricants; dust absorbing, wetting and binding com
 | 21 | 煤基燃料 | coal-based fuels |  |
 | 22 | 汽车燃料 | automotive fuel |  |
 | 23 | 以酒精为主的燃料 | fuel with an alcohol base | 040004 |
-| 24 | 发动机燃料 | carburants | 040081 |
+| 24 | 发动机燃料 | engine fuels | 040081 |
 | 25 | 液化天然气 | liquefied natural gas |  |
 | 26 | 酒精（燃料） | alcohol [fuel] | 040003 |
-| 27 | 石油气 | oil-gas | 040050 |
+| 27 | 石油气 | petroleum gas | 040050 |
 | 28 | 液化石油气 | liquefied petroleum gas |  |
 | 29 | 汽油用非化学添加剂 | non-chemical additives for gasoline |  |
 | 30 | 粗柴油 | diesel oil | 040048 |
@@ -198,7 +202,7 @@ Industrial oils and greases; lubricants; dust absorbing, wetting and binding com
 | 38 | 原油燃料 | crude oil fuel |  |
 | 39 | 丁烷燃料 | butane fuel |  |
 | 40 | 丙烷（燃料） | propane (fuel) |  |
-| 41 | 固态气体燃料 | solid gas fuel |  |
+| 41 | 固态气体燃料 | solidified gaseous fuels |  |
 | 42 | 燃料 | fuel | 040025 |
 | 43 | 照明用油 | oils for lighting | 040039 |
 | 44 | 打火机用燃料 | lighter fuel |  |
@@ -207,13 +211,13 @@ Industrial oils and greases; lubricants; dust absorbing, wetting and binding com
 | 47 | 甲基化酒精燃料（变性燃料乙醇） | methylated alcohol fuel (denatured fuel ethanol) |  |
 | 48 | 马达用燃料 | fuels for motors |  |
 | 49 | 天然气 | natural gas | 040124 |
-| 50 | 挥发性混合燃料 | vaporized fuel mixtures | 040020 |
+| 50 | 挥发性混合燃料 | volatile fuel blends | 040020 |
 | 51 | 香烟打火机用液体燃料 | liquid fuel for cigarette lighters |  |
 | 52 | 烃类燃料 | hydrocarbon fuels |  |
 | 53 | 苯燃料 | benzene fuel | 040112 |
 | 54 | 发动机燃料非化学添加剂 | non-chemical additives for engine fuel |  |
 | 55 | 氢燃料 | hydrogen fuel | 040123 |
-| 56 | 碳氢燃料 | carburants | 040081 |
+| 56 | 碳氢燃料 | hydrocarbon fuels | 040081 |
 | 57 | 气体燃料 | fuel gas | 040049 |
 | 58 | 生物甲烷燃料 | biomethane fuel |  |
 | 59 | 生物燃料 | biofuel |  |
@@ -225,6 +229,8 @@ Industrial oils and greases; lubricants; dust absorbing, wetting and binding com
 | 65 | 取暖用油 | heating oil |  |
 
 ### 0403 — 固体燃料
+
+[Browse group 0403 and check cross-search notes](https://china-trademark.net/classification/0403.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -255,22 +261,24 @@ Industrial oils and greases; lubricants; dust absorbing, wetting and binding com
 | 25 | 固体引燃物 | solid ignition materials |  |
 | 26 | 甘蔗渣（燃料） | sugarcane bagasse (fuel) |  |
 | 27 | 无烟煤 | anthracite | 040008 |
-| 28 | 果木炭（燃料） | fruit charcoal (fuel) |  |
+| 28 | 果木炭（燃料） | fruitwood charcoal for fuel |  |
 | 29 | 生物质燃料 | biomass fuel | 040111 |
-| 30 | 加热用木球燃料 | heating wood pellet fuel |  |
-| 31 | 燃料锭块 | fuel ingots |  |
+| 30 | 加热用木球燃料 | wood pellets for heating |  |
+| 31 | 燃料锭块 | fuel briquettes |  |
 | 32 | 矿物汽车燃料 | mineral automotive fuel |  |
 | 33 | 易燃煤球（木炭煤球） | flammable briquettes (charcoal briquettes) |  |
 | 34 | 炭球 | charcoal briquettes |  |
 | 35 | 焦炭 | coke | 040031 |
 | 36 | 固体燃料 | solid fuel |  |
 | 37 | 点火用木片 | kindling wood chips |  |
-| 38 | 木炭块 | charcoal briquettes |  |
+| 38 | 木炭块 | lump charcoal |  |
 | 39 | 熏制食品用木屑 | wood chips for smoking food |  |
 | 40 | 泥炭（燃料） | peat [fuel] | 040024 |
 | 41 | 木质颗粒燃料 | wood pellet fuel |  |
 
 ### 0404 — 工业用蜡
+
+[Browse group 0404 and check cross-search notes](https://china-trademark.net/classification/0404.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -283,13 +291,13 @@ Industrial oils and greases; lubricants; dust absorbing, wetting and binding com
 | 7 | 工业用蜡 | industrial wax | 040030 |
 | 8 | 纯地蜡 | ceresine | 040022 |
 | 9 | 制蜡烛用蜡 | wax for candle making |  |
-| 10 | 深加工用蜂蜡 | deep-processed beeswax |  |
+| 10 | 深加工用蜂蜡 | beeswax for further processing |  |
 | 11 | 化妆品制造用蜂蜡 | beeswax for cosmetics |  |
-| 12 | 尾波滑水板用蜡 | wax for wakeboarding |  |
+| 12 | 尾波滑水板用蜡 | wax for wakeboards |  |
 | 13 | 牛油蜡烛 | tallow candles |  |
 | 14 | 漆树蜡 | sumach wax |  |
 | 15 | 制化妆品用蜂蜡 | beeswax for use in the manufacture of cosmetics | 040116 |
-| 16 | 食品包装材料涂层用蜡 | wax for food packaging material coating |  |
+| 16 | 食品包装材料涂层用蜡 | wax for coating food packaging materials |  |
 | 17 | 棕榈蜡 | carnauba wax | 040021 |
 | 18 | 用于制造蜡烛的蜂蜡 | beeswax for candle making |  |
 | 19 | 植物蜡 | plant wax |  |
@@ -301,41 +309,47 @@ Industrial oils and greases; lubricants; dust absorbing, wetting and binding com
 
 ### 0405 — 照明用蜡烛和灯芯
 
+[Browse group 0405 and check cross-search notes](https://china-trademark.net/classification/0405.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 小盏蜡烛 | votive candles | 040076 |
 | 2 | 带香味的蜡烛 | scented candle |  |
-| 3 | 细蜡烛 | small candle |  |
+| 3 | 细蜡烛 | taper candles |  |
 | 4 | 点火用纸捻 | paper spills for lighting fires | 040005 |
 | 5 | 大豆制蜡烛 | soy candles | 040121 |
 | 6 | 香味蜡烛 | perfumed candles | 040105 |
 | 7 | 蜡烛（照明用） | candles (for lighting) |  |
 | 8 | 蜡烛 | candles | 040015 |
-| 9 | 小蜡烛 | candles | 040015 |
+| 9 | 小蜡烛 | small candles | 040015 |
 | 10 | 照明用蜡烛芯 | candle wicks for lighting purposes |  |
 | 11 | 照明用蜡烛 | candles for lighting |  |
 | 12 | 蜡烛芯 | wicks for candles | 040046 |
-| 13 | 夜间照明物（蜡烛） | nighttime lighting items (candles) |  |
+| 13 | 夜间照明物（蜡烛） | candles for night lighting |  |
 | 14 | 油灯用灯芯 | wicks for oil lamps |  |
 | 15 | 夜间照明用蜡烛 | candles for nighttime lighting |  |
 | 16 | 火绒 | tinder | 040108 |
 | 17 | 照明用蜡 | wax for lighting | 040029 |
 | 18 | 灯芯 | lamp wicks | 040061 |
 | 19 | 香薰蜡烛 | aromatherapy candle |  |
-| 20 | 茶蜡 | tea candle |  |
+| 20 | 茶蜡 | tea lights |  |
 
 ### 0406 — 吸收、润湿和粘结灰尘用合成物
+
+[Browse group 0406 and check cross-search notes](https://china-trademark.net/classification/0406.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 吸收灰尘用合成物 | dust absorbing compositions | 040109 |
 | 2 | 除尘制剂 | dust removing preparations | 040038 |
-| 3 | 石油基抑尘合成物 | oil-based dust suppression synthetics |  |
-| 4 | 黏尘合成物 | sticky dust compound |  |
+| 3 | 石油基抑尘合成物 | petroleum-based dust suppression compounds |  |
+| 4 | 黏尘合成物 | dust-binding compositions |  |
 | 5 | 清扫用黏结灰尘合成物 | dust binding compositions for sweeping | 040012 |
 | 6 | 沉积灰尘用合成物 | dust laying compositions | 040079 |
 
 ### 0407 — 能源
+
+[Browse group 0407 and check cross-search notes](https://china-trademark.net/classification/0407.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -349,4 +363,4 @@ Industrial oils and greases; lubricants; dust absorbing, wetting and binding com
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*Snapshot synced 18 November 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

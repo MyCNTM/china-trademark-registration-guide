@@ -31,7 +31,7 @@ SITE = "https://china-trademark.net"
 
 QUOTE = "https://portal.mycntm.com/support?intent=quote&service=registration"
 ENQUIRY = "https://portal.mycntm.com/enquiry"
-REVIEWED = "18 November 2026"
+REVIEWED = "30 December 2026"
 
 STOPWORDS = {"and", "or", "of", "for", "the", "to", "by", "in", "with", "not", "other", "than"}
 DROP_PREFIX = {"preparations", "services", "products", "apparatus", "machines"}
@@ -153,6 +153,7 @@ def build(src: Path) -> None:
         existing = sorted((REPO / "classification").glob(f"class-{c['code']}-*.md"))
         page_names[c["code"]] = existing[0].name if existing else f"class-{c['code']}-{slugify(c['en'])}.md"
 
+    titles = {"1010": "宠物用医疗辅助器具", "4404": "农业、水产、园艺和林业服务"}
     for idx, c in enumerate(classes):
         code = c["code"]
         subs = subs_by_class[code]
@@ -203,7 +204,7 @@ def build(src: Path) -> None:
             "|---|---|---|",
         ]
         for sub in subs:
-            lines.append(f"| {sub['code']} | {md_escape(sub['zh'])} | {len(by_sub[sub['code']])} |")
+            lines.append(f"| {sub['code']} | {md_escape(titles.get(sub['code'], sub['zh']))} | {len(by_sub[sub['code']])} |")
 
         lines += ["", "## Goods and services (中英对照)", ""]
         for sub in subs:
@@ -211,7 +212,9 @@ def build(src: Path) -> None:
             if not group:
                 continue
             lines += [
-                f"### {sub['code']} — {sub['zh']}",
+                f"### {sub['code']} — {titles.get(sub['code'], sub['zh'])}",
+                "",
+                f"[Browse group {sub['code']} and check cross-search notes]({SITE}/classification/{sub['code']}.html#cross)",
                 "",
                 "| # | 中文 | English | 编码 |",
                 "|---:|---|---|---|",
@@ -236,7 +239,7 @@ def build(src: Path) -> None:
             "[All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · "
             f"[Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home]({SITE}/)",
             "",
-            f"*Snapshot synced {REVIEWED}. Official classification is published by CNIPA / WIPO; this copy is provided for "
+            f"*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated {REVIEWED}. Official classification is published by CNIPA / WIPO; this copy is provided for "
             "reference and may lag the latest edition.*",
             "",
         ]
@@ -258,7 +261,7 @@ def build(src: Path) -> None:
         f"**{total_items:,} 条商品/服务项目中英对照**，供商品选择和检索参考，正式申请前需确认项目可接受性。"
         "由 [china-trademark.net](%s/) 维护，可自由转载（CC BY 4.0）。" % SITE,
         "",
-        "A bilingual reference snapshot of the MY CNTM classification catalogue: "
+        "A bilingual reference snapshot of the MyCNTM classification catalogue: "
         f"{len(classes)} classes, {len(subclasses)} similar groups and {total_items:,} listed items — "
         "as **Markdown pages**, **CSV** and **JSON**.",
         "",
@@ -348,7 +351,7 @@ def build(src: Path) -> None:
         "",
         f"- 分类数据与 [china-trademark.net 商标分类查询工具]({SITE}/class-finder.php) 同源，"
         "原始文件为 `data/catalogue.json.gz`（逐字节复制，未作改写）。",
-        f"- 数据同步时间：{REVIEWED}。官方分类表由 CNIPA / WIPO 发布并会随版本更新，本仓库为便于检索的副本，"
+        f"- NCL(13-2027) 自 2027 年 1 月 1 日起适用。数据同步时间：{REVIEWED}。官方分类表由 CNIPA / WIPO 发布并会随版本更新，本仓库为便于检索的副本，"
         "可能滞后于最新版；正式申请前请以官方公布版本为准。",
         "- 本仓库提供的是分类信息，不构成法律意见。",
         "",
@@ -359,7 +362,7 @@ def build(src: Path) -> None:
         "",
         "---",
         "",
-        f"由 [MY CNTM]({SITE}/about.php) 维护 · CNIPA 注册代理 · 商标注册 USD 199/类（含官费）· "
+        f"由 [MyCNTM]({SITE}/about.php) 维护 · CNIPA 注册代理 · 商标注册 USD 199/类（含官费）· "
         f"[免费查询]({ENQUIRY}) · [报价]({QUOTE})",
         "",
     ]

@@ -1,8 +1,8 @@
-# Class 12 — Vehicles / 运输工具
+# Class 12 — 运输工具 / Vehicles
 
 [← Class 11](class-11-environmental-control.md) · [All 45 classes](README.md) · [Class 13 →](class-13-firearms.md) · [Search in Class 12](search.md?class=12)
 
-> **Nice Classification, Class 12** — 10 similar groups (类似群) and **936 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 12** — 10 similar groups (类似群) and **941 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
@@ -23,19 +23,21 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 群组 | 类似群名称 | 商品项数 |
 |---|---|---|
 | 1201 | 火车及其零部件 | 45 |
-| 1202 | 汽车、电车、摩托车及其零部件（不包括轮胎） | 386 |
+| 1202 | 汽车、电车、摩托车及其零部件（不包括轮胎） | 388 |
 | 1204 | 自行车、三轮车及其零部件（不包括轮胎） | 130 |
 | 1205 | 缆车，架空运输设备 | 14 |
 | 1206 | 轮椅，手推车，儿童推车 | 48 |
 | 1207 | 畜力车辆 | 7 |
-| 1208 | 轮胎及轮胎修理工具 | 55 |
-| 1209 | 空用运载工具（不包括飞机轮胎） | 54 |
+| 1208 | 轮胎及轮胎修理工具 | 57 |
+| 1209 | 空用运载工具（不包括飞机轮胎） | 55 |
 | 1210 | 水用运载工具 | 103 |
 | 1211 | 运载工具零部件 | 94 |
 
 ## Goods and services (中英对照)
 
 ### 1201 — 火车及其零部件
+
+[Browse group 1201 and check cross-search notes](https://china-trademark.net/classification/1201.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -44,26 +46,26 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 3 | 铁路车辆 | rolling stock for railways | 120072 |
 | 4 | 公铁两用牵引车 | road-rail shunting locomotive |  |
 | 5 | 火车头烟囱 | funnels for locomotives | 120229 |
-| 6 | 内燃有轨车 | diesel railcar |  |
+| 6 | 内燃有轨车 | railcars powered by internal combustion engines |  |
 | 7 | 自发电的电力机车（柴油电力机车） | self-generating electric locomotive (diesel-electric locomotive) |  |
 | 8 | 电动铁道车辆 | electric railway vehicle |  |
-| 9 | 轨道运载工具 | track vehicle |  |
+| 9 | 轨道运载工具 | rail vehicles |  |
 | 10 | 火车车轮 | train wheel | C120009 |
-| 11 | 内燃机车 | diesel locomotive |  |
+| 11 | 内燃机车 | internal combustion locomotives |  |
 | 12 | 铁路车辆底架 | railway vehicle underframe |  |
 | 13 | 陆、空、水或铁路用机动运载工具 | vehicles for locomotion by land, air, water or rail | 120193 |
 | 14 | 电力机车 | electric locomotive |  |
 | 15 | 陆地机动车辆 | land motor vehicle |  |
 | 16 | 铁路货车 | railway freight car |  |
 | 17 | 氢燃料火车 | hydrogen-fueled train |  |
-| 18 | 餐饮车（厢式） | catering car (box-type) | C120023 |
+| 18 | 餐饮车（厢式） | enclosed railway catering cars | C120023 |
 | 19 | 牵引机车 | traction locomotive |  |
 | 20 | 倾卸装置（铁路货车的部件） | tipping apparatus [parts of railway wagons] | 120201 |
 | 21 | 铁路冷藏货车 | refrigerated railway wagons | 120129 |
 | 22 | 铁路餐车 | dining carriages | 120172 |
 | 23 | 铁路车辆用座椅 | seat for railway vehicles |  |
 | 24 | 蒸汽机车 | steam locomotive |  |
-| 25 | 厢式餐车 | box-type dining car | C120022 |
+| 25 | 厢式餐车 | enclosed railway dining cars | C120022 |
 | 26 | 电动运载工具 | electric vehicles | 120110 |
 | 27 | 车厢（铁路） | railway carriage |  |
 | 28 | 铁路车辆车身 | railway vehicle body |  |
@@ -87,6 +89,8 @@ Vehicles; apparatus for locomotion by land, air or water.
 
 ### 1202 — 汽车、电车、摩托车及其零部件（不包括轮胎）
 
+[Browse group 1202 and check cross-search notes](https://china-trademark.net/classification/1202.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 汽车用凸面去盲镜 | convex blind-spot mirror for automobiles |  |
@@ -95,7 +99,7 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 4 | 轴承（车辆部件） | bearings (vehicle components) | C120024 |
 | 5 | 自动驾驶的陆地车辆 | autonomous land vehicles | 120342 |
 | 6 | 汽车用烟灰缸 | ashtrays for automobiles | 120282 |
-| 7 | 汽车方向盘助力器 | steering wheel assist for automobiles |  |
+| 7 | 汽车方向盘助力器 | steering wheel aids for cars |  |
 | 8 | 陆用机动运载工具 | land motor vehicle |  |
 | 9 | 汽车用变速箱 | gearbox for automobiles |  |
 | 10 | 挡泥板（汽车用） | fender (for automobiles) |  |
@@ -109,8 +113,8 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 18 | 氢燃料汽车 | hydrogen-fueled cars | 120328 |
 | 19 | 汽车用扭力杆 | torsion bar for automobiles |  |
 | 20 | 车辆防盗设备 | vehicle anti-theft devices | C120020 |
-| 21 | 汽车专用盖罩（成形） | vehicle-specific cover (molded) |  |
-| 22 | 翻斗车 | tilting-carts | 120183 |
+| 21 | 汽车专用盖罩（成形） | fitted covers specially adapted for cars |  |
+| 22 | 翻斗车 | dump trucks | 120183 |
 | 23 | 陆地车辆刹车 | land vehicle brake |  |
 | 24 | 汽车座椅扶手 | armrest for automobile seats |  |
 | 25 | 拖车（车辆） | trailers [vehicles] | 120057 |
@@ -119,7 +123,7 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 28 | 油槽车 | fuel tank trucks | C120001 |
 | 29 | 汽车车顶行李架 | roof rack for automobiles |  |
 | 30 | 汽车用刹车 | brake for automobiles |  |
-| 31 | 汽车方向盘 | steering wheel |  |
+| 31 | 汽车方向盘 | steering wheels for cars |  |
 | 32 | 拖拉机 | tractors | 120075 |
 | 33 | 汽车上的滑雪板架 | ski carriers for cars | 120161 |
 | 34 | 汽车喇叭 | automobile horn |  |
@@ -136,7 +140,7 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 45 | 陆地车辆专用托盘 | trays specially adapted for land vehicles |  |
 | 46 | 有轨电车 | tramcars | 120187 |
 | 47 | 陆地车辆 | land vehicle |  |
-| 48 | 自动驾驶送货机器人 | self-driving robots for delivery | 120335 |
+| 48 | 自动驾驶送货机器人 | self-driving robots for delivery |  |
 | 49 | 跨运车 | straddle carriers | 120337 |
 | 50 | 沼泽用运载工具 | swamp-going vehicles | 120338 |
 | 51 | 摩托车脚蹬 | motorcycle footpeg |  |
@@ -155,7 +159,7 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 64 | 轮眉 | wheel arch trim |  |
 | 65 | 车辆备用轮胎箱 | spare tire box for vehicles |  |
 | 66 | 汽车专用车罩 | vehicle-specific car cover |  |
-| 67 | 两轮机动车传动链保护装置 | transmission chain protection device for two-wheeled motor vehicles |  |
+| 67 | 两轮机动车传动链保护装置 | drive chain guards for two-wheeled motor vehicles |  |
 | 68 | 两轮机动车车架 | frame for two-wheeled motor vehicles |  |
 | 69 | 两轮机动车辐条 | spoke for two-wheeled motor vehicles |  |
 | 70 | 机动车用档位罩 | gear shift cover for motor vehicles |  |
@@ -163,12 +167,12 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 72 | 车用狗防护栏 | vehicle dog guard |  |
 | 73 | 车用电子倒车报警器 | vehicle electronic reversing alarm |  |
 | 74 | 无人驾驶汽车 | driverless car |  |
-| 75 | 装甲车身 | armored body |  |
+| 75 | 装甲车身 | armoured vehicle bodies |  |
 | 76 | 拖车用牵引棍 | tow bar for trailers |  |
-| 77 | 电动踏板摩托车 | electric moped |  |
+| 77 | 电动踏板摩托车 | electric motor scooters |  |
 | 78 | 摩托车越野赛用轻型越野摩托车 | light off-road motorcycle for motocross |  |
 | 79 | 公铁两用牵引车 | road-rail shunting locomotive |  |
-| 80 | 消防车 | fire pumps | 090298 |
+| 80 | 消防车 | fire engines | 090298 |
 | 81 | 车辆倒退警报器 | reversing alarms for vehicles | 120026 |
 | 82 | 汽车用扭矩变换器 | torque converter for automobiles |  |
 | 83 | 摩托车摇臂 | motorcycle swingarm |  |
@@ -176,11 +180,11 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 85 | 无人搬运车 | automated guided vehicle |  |
 | 86 | 运货车 | freight vehicle |  |
 | 87 | 摩托车车把套 | motorcycle handlebar grip |  |
-| 88 | 倾卸装置（卡车和货车的部件） | dumping device (component of trucks and lorries) |  |
+| 88 | 倾卸装置（卡车和货车的部件） | tipping mechanisms [parts of trucks and lorries] |  |
 | 89 | 陆地车辆用驱动链 | drive chains for land vehicles | 120225 |
 | 90 | 冷藏车 | refrigerated vehicles | 120128 |
-| 91 | 混合动力汽车 | hybrid electric vehicle |  |
-| 92 | 摩托车尾箱包 | motorcycle tail box bag |  |
+| 91 | 混合动力汽车 | hybrid cars |  |
+| 92 | 摩托车尾箱包 | motorcycle tail bags |  |
 | 93 | 陆地车辆引擎 | engines for land vehicles | 120130 |
 | 94 | 铰接式公共汽车用铰接箱 | bellows for articulated buses | 120296 |
 | 95 | 赛车运动用汽车 | motor racing cars | 120299 |
@@ -197,8 +201,8 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 106 | 车载宠物座椅 | vehicle pet seat |  |
 | 107 | 矿山用货车 | mine truck |  |
 | 108 | 安装在引擎盖上的行李架 | luggage rack mounted on the hood |  |
-| 109 | （汽车）制动主缸 | (automobile) brake master cylinder |  |
-| 110 | 汽车备胎固定支架 | spare tire fixing bracket for automobiles |  |
+| 109 | （汽车）制动主缸 | brake master cylinders for cars |  |
+| 110 | 汽车备胎固定支架 | spare wheel mounting brackets for cars |  |
 | 111 | 汽车用车轴和万向轴 | axle and universal shaft for automobiles |  |
 | 112 | 汽车可敞车篷 | convertible top for automobiles |  |
 | 113 | 陆地运输车 | land transport vehicle |  |
@@ -206,14 +210,14 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 115 | 陆地车辆用块式制动器 | block brake for land vehicles |  |
 | 116 | 陆地车辆用换向齿轮 | reversing gear for land vehicles |  |
 | 117 | 汽车雪地防滑链 | snow tire chain for automobiles |  |
-| 118 | 用于驾驶员座椅和驾驶室减震的车辆悬架元件的空气弹簧 | air spring for vehicle suspension elements for damping driver seats and cabs |  |
+| 118 | 用于驾驶员座椅和驾驶室减震的车辆悬架元件的空气弹簧 | air springs for vehicle suspension systems to cushion drivers' seats and cabs |  |
 | 119 | 汽车用液压回路 | hydraulic circuit for automobiles |  |
 | 120 | 竞赛用摩托车 | racing motorcycle |  |
 | 121 | 汽车防盗报警设备 | automobile anti-theft alarm device |  |
-| 122 | 汽车用雪橇架 | ski rack for automobiles |  |
+| 122 | 汽车用雪橇架 | sled racks for cars |  |
 | 123 | 汽车电动机 | automobile electric motor |  |
 | 124 | 后轮链轮齿 | rear wheel sprocket tooth |  |
-| 125 | 陆地车辆用传动机械装置 | transmission mechanical device for land vehicles |  |
+| 125 | 陆地车辆用传动机械装置 | mechanical transmission systems for land vehicles |  |
 | 126 | 拖车（车厢） | trailer (carriage) |  |
 | 127 | 车载水杯架 | vehicle cup holder |  |
 | 128 | 汽车用离合装置 | clutch device for automobiles |  |
@@ -230,8 +234,8 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 139 | 风挡刮水器（汽车用） | windshield wiper (for automobiles) |  |
 | 140 | 垃圾集运车辆 | waste collection vehicle |  |
 | 141 | 摩托车握把带 | motorcycle grip tape |  |
-| 142 | 电动汽车 | electric vehicle |  |
-| 143 | 加重挡泥皮用镶边 | trim for weighted fender flaps |  |
+| 142 | 电动汽车 | electric cars |  |
+| 143 | 加重挡泥皮用镶边 | weighted trim for mud flaps |  |
 | 144 | 摩托车前叉 | motorcycle front fork |  |
 | 145 | 装甲车 | armoured vehicles | 120271 |
 | 146 | 汽车车顶衬里 | automotive headliners |  |
@@ -247,7 +251,7 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 156 | 汽车车窗 | automobile window |  |
 | 157 | 公共汽车 | motor buses | 120018 |
 | 158 | 卡车 | lorries | 120022 |
-| 159 | 小型摩托车 | scooter |  |
+| 159 | 小型摩托车 | motor scooters |  |
 | 160 | 陆地车辆用制动蹄 | brake shoe for land vehicles |  |
 | 161 | 摩托车跨斗 | motorcycle sidecar |  |
 | 162 | 陆地车辆用气动或液压线性执行器 | pneumatic or hydraulic linear actuators for land vehicles | 120336 |
@@ -255,7 +259,7 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 164 | 轻型货车 | light truck |  |
 | 165 | 陆、空、水或铁路用机动运载工具 | vehicles for locomotion by land, air, water or rail | 120193 |
 | 166 | 摩托车喇叭 | motorcycle horn |  |
-| 167 | 汽车保险杠 | bumpers for automobiles | 120209 |
+| 167 | 汽车保险杠 | bumpers for automobiles |  |
 | 168 | 车轮轴承 | wheel bearing |  |
 | 169 | 摩托车车把 | motorcycle handlebars | 120285 |
 | 170 | 汽车扰流板 | automobile spoiler |  |
@@ -267,7 +271,7 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 176 | 电动摩托车 | electric motorcycle |  |
 | 177 | 平板式载重汽车 | flatbed truck |  |
 | 178 | 卡丁车 | kart |  |
-| 179 | 成型汽车罩 | molded automobile cover |  |
+| 179 | 成型汽车罩 | fitted car covers |  |
 | 180 | 车辆引擎罩 | vehicle engine hood |  |
 | 181 | 汽车板簧 | automobile leaf spring |  |
 | 182 | 摩托车链轮 | motorcycle sprocket |  |
@@ -276,7 +280,7 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 185 | 车辆内装饰品 | vehicle interior ornaments |  |
 | 186 | 汽车牌照框架 | automobile license plate frame |  |
 | 187 | 可升降后挡板（陆地车辆部件） | tailboard lifts [parts of land vehicles] | 120243 |
-| 188 | 厢式餐车 | box-type dining car | C120022 |
+| 188 | 厢式餐车 | catering vans | C120022 |
 | 189 | 汽车座椅头靠 | automobile seat headrest |  |
 | 190 | 全拖车 | full trailer |  |
 | 191 | 陆地车辆用内燃机 | internal combustion engine for land vehicles |  |
@@ -287,7 +291,7 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 196 | 车辆引擎盖锁销 | vehicle bonnet pins | 120320 |
 | 197 | 汽车油箱（陆地车辆部件） | automobile fuel tank (land vehicle component) |  |
 | 198 | 摩托车挡泥板 | motorcycle fender |  |
-| 199 | 陆地车辆马达 | engines for land vehicles | 120130 |
+| 199 | 陆地车辆马达 | motors for land vehicles | 120130 |
 | 200 | 摩托车车座 | motorcycle saddles | 120175 |
 | 201 | 陆地车辆联动机件 | land vehicle linkage |  |
 | 202 | 陆地车辆用锥形刹车 | cone brake for land vehicles |  |
@@ -297,11 +301,11 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 206 | 汽车挡风玻璃遮阳板 | sun visor for automobile windshields |  |
 | 207 | 电动车 | electric vehicle |  |
 | 208 | 汽车散热器护栅 | automobile radiator grille |  |
-| 209 | 汽车用点烟器 | cigar lighters for automobiles | 120266 |
+| 209 | 汽车用点烟器 | cigarette lighters for cars | 120266 |
 | 210 | 车辆前悬挂弹簧 | front suspension spring for vehicles |  |
 | 211 | 陆地机动车辆 | land motor vehicle |  |
 | 212 | 汽车用风挡刮水器 | windshield wiper for automobiles |  |
-| 213 | 汽车用盖罩（成形） | cover for automobiles (molded) |  |
+| 213 | 汽车用盖罩（成形） | fitted covers for automobiles |  |
 | 214 | 陆地车辆用柴油机 | diesel engine for land vehicles |  |
 | 215 | 插电式混合动力汽车 | plug-in hybrid electric vehicle |  |
 | 216 | 插电式电动汽车 | plug-in electric vehicle |  |
@@ -321,7 +325,7 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 230 | 汽车专用杯子固定器（汽车部件） | vehicle-specific cup holder (automobile component) |  |
 | 231 | 车用遮阳挡 | sun-blinds adapted for automobiles | 120245 |
 | 232 | 汽车车门 | automobile door |  |
-| 233 | 摩托车挎斗 | side cars | 120176 |
+| 233 | 摩托车挎斗 | motorcycle sidecars | 120176 |
 | 234 | 水陆两用车 | amphibious vehicles | 120326 |
 | 235 | 陆地车辆用离合器 | clutches for land vehicles | 120111 |
 | 236 | 小型公共汽车 | minibus |  |
@@ -335,8 +339,8 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 244 | 机器自动驾驶汽车 | robotic cars | 120300 |
 | 245 | 汽车用轮毂螺母 | lug nuts for vehicle wheels | 120304 |
 | 246 | 汽车车身零部件固定用卡子 | clips adapted for fastening automobile parts to automobile bodies | 120305 |
-| 247 | 救援用拖车 | tow trucks | 120307 |
-| 248 | 清障拖车 | tow trucks | 120307 |
+| 247 | 救援用拖车 | tow trucks for rescue operations | 120307 |
+| 248 | 清障拖车 | breakdown recovery trucks | 120307 |
 | 249 | 运输自行车用拖车 | trailers for transporting bicycles | 120309 |
 | 250 | 车载雨伞架 | vehicle umbrella rack |  |
 | 251 | 摩托车车牌架 | motorcycle license plate frame |  |
@@ -346,15 +350,15 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 255 | 陆地车辆推进装置 | propulsion mechanisms for land vehicles | 120143 |
 | 256 | 露营拖车 | camping trailer |  |
 | 257 | 汽车刹车片 | brake pads for automobiles | 120263 |
-| 258 | 蓄电池搬运车 | battery handling carts | C120002 |
-| 259 | 电动后挡板（陆地车辆部件） | tailboard lifts [parts of land vehicles] | 120243 |
+| 258 | 蓄电池搬运车 | battery-powered industrial trucks for handling goods | C120002 |
+| 259 | 电动后挡板（陆地车辆部件） | power tailgates [parts of land vehicles] | 120243 |
 | 260 | 陆地车辆用飞轮 | freewheels for land vehicles | 120148 |
 | 261 | 陆地车辆用联轴器 | coupling for land vehicles |  |
 | 262 | 陆地车辆用自动变速箱 | automatic gearbox for land vehicles |  |
 | 263 | 陆地车辆用传动链 | transmission chains for land vehicles | 120226 |
 | 264 | 汽车座椅 | automobile seat |  |
 | 265 | 车辆防滚架专用套 | dedicated cover for vehicle roll cages |  |
-| 266 | 汽车轮毂保护圈 | automobile wheel hub protector |  |
+| 266 | 汽车轮毂保护圈 | protective rings for car wheel hubs |  |
 | 267 | 冷藏拖车 | refrigerated trailer |  |
 | 268 | 运动型多用途汽车 | sport utility vehicle |  |
 | 269 | 陆地车辆油箱 | land vehicle fuel tank |  |
@@ -367,7 +371,7 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 276 | 陆地车辆用变速箱 | gearbox for land vehicles |  |
 | 277 | 陆地车辆用蒸汽涡轮机 | steam turbine for land vehicles |  |
 | 278 | 陆地车辆用燃气涡轮机 | gas turbine for land vehicles |  |
-| 279 | 房车 | camping cars | 120249 |
+| 279 | 房车 | motorhomes | 120249 |
 | 280 | 陆地车辆用空气涡轮机 | air turbine for land vehicles |  |
 | 281 | 垃圾车 | rubbish trucks | 120308 |
 | 282 | 陆地车辆用汽油发动机 | gasoline engine for land vehicles |  |
@@ -383,14 +387,14 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 292 | 摩托车减震器 | motorcycle shock absorber |  |
 | 293 | 卡车拖车 | truck trailer |  |
 | 294 | 灵车 | hearse |  |
-| 295 | 陆地车辆用齿轮装置 | gear device for land vehicles |  |
+| 295 | 陆地车辆用齿轮装置 | gear mechanisms for land vehicles |  |
 | 296 | 汽车防盗装置 | automobile anti-theft device |  |
 | 297 | 大客车 | motor coaches | 120019 |
 | 298 | 矿车 | mine cars | 120076 |
 | 299 | 车轮辐条紧杆 | spoke clips for wheels | 120169 |
 | 300 | 摩托车撑脚架 | motorcycle kickstands | 120097 |
 | 301 | 摩托车架 | motorcycle stand |  |
-| 302 | 高压阻尼线（车辆专用） | high-pressure damping wires (vehicle-specific) | C120013 |
+| 302 | 高压阻尼线（车辆专用） | high-voltage suppression leads adapted for vehicles | C120013 |
 | 303 | 汽车两侧脚踏板 | vehicle running boards | 120141 |
 | 304 | 救护车 | ambulances | 120233 |
 | 305 | 摩托车座套 | saddle covers for motorcycles | 120298 |
@@ -411,7 +415,7 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 320 | 陆地车辆用刹车垫 | brake pad for land vehicles |  |
 | 321 | 摩托车用驮篮 | panniers adapted for motorcycles | 120287 |
 | 322 | 雪地机动车 | snowmobiles | 120256 |
-| 323 | 餐饮车（厢式） | catering car (box-type) | C120023 |
+| 323 | 餐饮车（厢式） | catering vans | C120023 |
 | 324 | 儿童用汽车座椅 | child automobile seat |  |
 | 325 | 摩托车车轮毂 | motorcycle wheel hubs | C120015 |
 | 326 | 机动车辆 | motor vehicle |  |
@@ -421,7 +425,7 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 330 | 电动汽车车身结构件 | electric vehicle body structural part |  |
 | 331 | 摩托车鞍座包 | motorcycle saddle bag |  |
 | 332 | 陆地车辆用刹车片 | brake pad for land vehicles |  |
-| 333 | 消防水管车 | hose carts | 120066 |
+| 333 | 消防水管车 | fire hose carts | 120066 |
 | 334 | 公路牵引车 | highway tractor |  |
 | 335 | 陆地车辆变速齿轮 | transmission gear for land vehicles |  |
 | 336 | 两栖车 | amphibious vehicle |  |
@@ -475,8 +479,12 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 384 | 陆地车辆用涡轮喷气引擎 | turbojet engine for land vehicles |  |
 | 385 | 履带式雪上汽车 | tracked snow vehicle |  |
 | 386 | 车辆油箱盖 | vehicle fuel tank cap |  |
+| 387 | 陆地车辆用推进器 | propellers for land vehicles | 120362 |
+| 388 | 送货机器人 | delivery robots | 120335 |
 
 ### 1204 — 自行车、三轮车及其零部件（不包括轮胎）
+
+[Browse group 1204 and check cross-search notes](https://china-trademark.net/classification/1204.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -484,16 +492,16 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 2 | 自行车车身结构件 | bicycle structural parts |  |
 | 3 | 自行车链条 | bicycle chains | 120061 |
 | 4 | 脚踏车车座 | bicycle saddle |  |
-| 5 | 电动滑板 | motorized skateboards | 120339 |
+| 5 | 电动滑板 | electric skateboards | 120339 |
 | 6 | 电动运载工具 | electric vehicles | 120110 |
 | 7 | 自行车曲轴 | bicycle crankshaft |  |
-| 8 | 自行车、脚踏车辐条 | bicycle, pedal bicycle spokes |  |
+| 8 | 自行车、脚踏车辐条 | wheel spokes for bicycles and pedal cycles |  |
 | 9 | 旅行自行车 | touring bicycle |  |
-| 10 | 公路自行车 | road racing bicycle |  |
+| 10 | 公路自行车 | road bicycles |  |
 | 11 | 三轮脚踏车 | tricycles | 120191 |
-| 12 | 自行车、脚踏车车架 | bicycle and scooter frame |  |
+| 12 | 自行车、脚踏车车架 | frames for bicycles and pedal cycles |  |
 | 13 | 自行车用气泵 | bicycle air pump |  |
-| 14 | 自行车、脚踏车车把 | bicycle handlebar |  |
+| 14 | 自行车、脚踏车车把 | handlebars for bicycles and pedal cycles |  |
 | 15 | 自行车传动齿轮 | gears for bicycles | 120085 |
 | 16 | 脚踏车轮圈 | bicycle wheel rim |  |
 | 17 | 折叠自行车 | folding bicycle |  |
@@ -502,12 +510,12 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 20 | 自行车车毂 | hubs for bicycle wheels | 120091 |
 | 21 | 电动自行车 | electric bicycles | 120297 |
 | 22 | 自行车用驮篮 | panniers adapted for bicycles | 120254 |
-| 23 | 自行车、脚踏车轮圈 | bicycle and scooter wheel rim |  |
+| 23 | 自行车、脚踏车轮圈 | wheel rims for bicycles and pedal cycles |  |
 | 24 | 自行车架 | bicycle frame |  |
 | 25 | 电动滑板车（车辆） | electric scooter (vehicle) |  |
 | 26 | 自行车轴承 | bicycle bearing |  |
 | 27 | 自行车支架 | bicycle stand |  |
-| 28 | 自行车、脚踏车车闸 | bicycle and scooter brake |  |
+| 28 | 自行车、脚踏车车闸 | brakes for bicycles and pedal cycles |  |
 | 29 | 自行车挡泥板 | bicycle mudguards | 120087 |
 | 30 | 自行车打气筒 | pumps for bicycle tyres | 120093 |
 | 31 | 脚踏车车把 | bicycle handlebar |  |
@@ -515,14 +523,14 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 33 | 自行车链罩 | bicycle chain cover |  |
 | 34 | 自行车专用马鞍包 | saddlebags adapted for bicycles | 120268 |
 | 35 | 陆地机动车辆 | land motor vehicle |  |
-| 36 | 自行车、脚踏车车轮 | bicycle and scooter wheels |  |
+| 36 | 自行车、脚踏车车轮 | wheels for bicycles and pedal cycles |  |
 | 37 | 脚踏车传动齿轮 | bicycle transmission gear |  |
 | 38 | 脚踏车车铃 | bicycle bell |  |
 | 39 | 自行车链条保护罩 | bicycle chain guard |  |
 | 40 | 脚踏车手闸 | bicycle hand brake |  |
 | 41 | 自行车筐 | bicycle basket |  |
 | 42 | 自行车车把 | bicycle handlebars | 120080 |
-| 43 | 自行车、脚踏车用护衣装置 | bicycle and scooter protective device |  |
+| 43 | 自行车、脚踏车用护衣装置 | dress guards for bicycles and pedal cycles |  |
 | 44 | 自平衡电动独轮车 | self-balancing electric unicycles | 120319 |
 | 45 | 自行车车座 | bicycle saddles | 120096 |
 | 46 | 自行车车铃 | bicycle bells | 120269 |
@@ -531,12 +539,12 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 49 | 踏板自行车 | kickbikes | 120346 |
 | 50 | 脚踏车车毂 | bicycle wheel hub |  |
 | 51 | 独轮车 | unicycle |  |
-| 52 | 独轮平衡车 | unicycle self-balancing scooter |  |
+| 52 | 独轮平衡车 | self-balancing unicycles |  |
 | 53 | 自平衡车 | self-balancing scooters | 120317 |
 | 54 | 陆用机动运载工具 | land motor vehicle |  |
-| 55 | 自行车飞轮 | bicycle flywheel |  |
+| 55 | 自行车飞轮 | bicycle freewheels |  |
 | 56 | 自行车车把套 | bicycle handlebar cover |  |
-| 57 | 电动代步车（行动迟缓者使用） | mobility scooters | 120281 |
+| 57 | 电动代步车（行动迟缓者使用） | electric mobility scooters | 120281 |
 | 58 | 自行车座套 | saddle covers for bicycles | 120232 |
 | 59 | 自行车车架 | bicycle frames | 120221 |
 | 60 | 自行车辅助轮 | bicycle training wheels |  |
@@ -548,19 +556,19 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 66 | 自行车减震器 | bicycle shock absorber |  |
 | 67 | 机动自行车 | mopeds | 120196 |
 | 68 | 脚踏车车闸 | bicycle brake |  |
-| 69 | 自行车、脚踏车用打气筒 | bicycle and scooter pump |  |
+| 69 | 自行车、脚踏车用打气筒 | pumps for bicycles and pedal cycles |  |
 | 70 | 机动三轮车 | motorized tricycle | C120017 |
 | 71 | 机动车辆 | motor vehicle |  |
-| 72 | 电动滑板车（电动车辆） | electric skateboard (electric vehicle) |  |
+| 72 | 电动滑板车（电动车辆） | electric scooters [electric vehicles] |  |
 | 73 | 自行车车闸 | bicycle brakes | 120086 |
-| 74 | 自行车、脚踏车支架（自行车、脚踏车部件） | bicycle and scooter bracket (bicycle and scooter parts) |  |
+| 74 | 自行车、脚踏车支架（自行车、脚踏车部件） | stands for bicycles and pedal cycles [parts of bicycles and pedal cycles] |  |
 | 75 | 竞赛用自行车 | racing bicycle |  |
 | 76 | 折叠式电动自行车 | folding electric bicycle |  |
 | 77 | 自平衡滑板 | self-balancing boards | 120318 |
 | 78 | 自行车踏板 | bicycle pedals | 120092 |
 | 79 | 脚踏车链条 | bicycle chain |  |
 | 80 | 自行车车轴 | bicycle axle |  |
-| 81 | 机动自行车车把控制装置 | control device for motorized bicycles |  |
+| 81 | 机动自行车车把控制装置 | handlebar controls for motorised bicycles |  |
 | 82 | 可折叠自行车 | foldable bicycle |  |
 | 83 | 踏板车（机动车辆） | scooter (motor vehicle) |  |
 | 84 | 自行车轮圈 | rims for bicycle wheels | 120088 |
@@ -580,22 +588,22 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 98 | 二轮摩托车或自行车用打气筒 | air pump for two-wheeled motorcycles or bicycles |  |
 | 99 | 水上自行车 | water bicycle |  |
 | 100 | 两轮机动车用挡泥板 | fender for two-wheeled motor vehicles |  |
-| 101 | 两轮机动车传动链保护装置 | transmission chain protection device for two-wheeled motor vehicles |  |
+| 101 | 两轮机动车传动链保护装置 | drive chain guards for two-wheeled motor vehicles |  |
 | 102 | 两轮机动车车架 | frame for two-wheeled motor vehicles |  |
 | 103 | 两轮机动车辐条 | spoke for two-wheeled motor vehicles |  |
 | 104 | 自行车刹车操纵闸把 | bicycle brake lever |  |
-| 105 | 脚踏车辆用驮篮 | bicycle-mounted cargo basket |  |
+| 105 | 脚踏车辆用驮篮 | panniers for pedal cycles |  |
 | 106 | 脚踏车打气筒 | bicycle pump |  |
 | 107 | 陆、空、水或铁路用机动运载工具 | vehicles for locomotion by land, air, water or rail | 120193 |
-| 108 | 电动滑板车（电动运载工具） | electric skateboards (electric transportation vehicles) |  |
+| 108 | 电动滑板车（电动运载工具） | electric scooters [electric vehicles] |  |
 | 109 | 脚踏车挡泥板 | bicycle fenders |  |
 | 110 | 自行车尾箱包 | bicycle trunk bags |  |
-| 111 | 电动独轮平衡车 | electric unicycles |  |
-| 112 | 电动双轮平衡车 | electric two-wheeled unicycles |  |
+| 111 | 电动独轮平衡车 | self-balancing electric unicycles |  |
+| 112 | 电动双轮平衡车 | two-wheeled self-balancing electric vehicles |  |
 | 113 | 双人自行车 | tandem bicycles |  |
 | 114 | 脚踏车 | pedal bicycles |  |
 | 115 | 山地自行车 | mountain bikes |  |
-| 116 | 自行车、脚踏车用链条 | bicycle and pedal bicycle chains |  |
+| 116 | 自行车、脚踏车用链条 | chains for bicycles and pedal cycles |  |
 | 117 | 脚踏车辐条 | bicycle spokes |  |
 | 118 | 自行车轮胎用充气泵 | pumps for bicycle tyres | 120093 |
 | 119 | 两轮机动车 | two-wheeled motor vehicles |  |
@@ -613,6 +621,8 @@ Vehicles; apparatus for locomotion by land, air or water.
 
 ### 1205 — 缆车，架空运输设备
 
+[Browse group 1205 and check cross-search notes](https://china-trademark.net/classification/1205.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 缆车 | telpher railways [cable cars] | 120190 |
@@ -624,26 +634,28 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 7 | 浇铸用车 | casting carriages | 120067 |
 | 8 | 缆绳运输车辆 | cars for cable transport installations | 120051 |
 | 9 | 运送滑雪者上山的滑雪缆车 | ski lifts | 120170 |
-| 10 | 高架缆车 | telpher railways [cable cars] | 120190 |
+| 10 | 高架缆车 | aerial cable cars | 120190 |
 | 11 | 电动运载工具 | electric vehicles | 120110 |
-| 12 | 铁水包用车 | casting carriages | 120067 |
+| 12 | 铁水包用车 | ladle cars for transporting molten iron | 120067 |
 | 13 | 绳缆运输装置和设备 | cable transport apparatus and installations | 120188 |
 | 14 | 架空运输设备 | aerial conveyors | 120004 |
 
 ### 1206 — 轮椅，手推车，儿童推车
+
+[Browse group 1206 and check cross-search notes](https://china-trademark.net/classification/1206.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 宠物推车 | pet strollers | 120311 |
 | 2 | 婴儿车专用蚊帐 | fitted pushchair mosquito nets | 120277 |
 | 3 | 平卧式婴儿车 | prams | 120289 |
-| 4 | 窄底手推车 | two-wheeled trolleys | 120050 |
+| 4 | 窄底手推车 | narrow-base trolleys | 120050 |
 | 5 | 轮椅 | wheelchairs | 120062 |
-| 6 | 手推运货车 | hand-pulled freight cart |  |
+| 6 | 手推运货车 | hand trucks for transporting goods |  |
 | 7 | 倾卸式斗车 | tilt trucks | 120265 |
 | 8 | 分配药品用医院推车 | hospital trolley for distributing medicine |  |
 | 9 | 购物用手推车 | shopping trolleys | 120255 |
-| 10 | 倾卸手推车 | dump-type hand-pulled cart |  |
+| 10 | 倾卸手推车 | tipping handcarts |  |
 | 11 | 轻便婴儿车盖篷 | lightweight baby stroller canopy |  |
 | 12 | 平卧式婴儿车专用脚套 | fitted footmuffs for prams | 120290 |
 | 13 | 婴儿车专用脚套 | fitted footmuffs for pushchairs | 120291 |
@@ -655,15 +667,15 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 19 | 矿车拉手 | mine cart handle |  |
 | 20 | 矿车推杆 | minecart push rod |  |
 | 21 | 医院用推车 | hospital trolley |  |
-| 22 | 残疾和行动不便者用电动轮椅 | electric wheelchair for the disabled and people with mobility difficulties |  |
-| 23 | 装有移动脚轮的手推车 | hand-pulled trolley with mobile wheels |  |
+| 22 | 残疾和行动不便者用电动轮椅 | powered wheelchairs for people with disabilities or reduced mobility |  |
+| 23 | 装有移动脚轮的手推车 | handcarts fitted with castors |  |
 | 24 | 婴儿车车篷 | pushchair hoods | 120165 |
 | 25 | 独轮手推小车 | wheelbarrows | 120218 |
 | 26 | 钓鱼用手推车 | fishing trolleys | 120302 |
 | 27 | 手推笼车 | roll cage trolleys | 120303 |
 | 28 | 电动轮椅 | electric wheelchair |  |
 | 29 | 轻便婴儿车 | lightweight baby stroller |  |
-| 30 | 修车用滑板 | skateboard for car repair |  |
+| 30 | 修车用滑板 | mechanics' creepers for vehicle repair |  |
 | 31 | 儿童拖车 | children's trailer |  |
 | 32 | 婴儿车盖篷 | baby stroller canopy |  |
 | 33 | 婴儿车车罩 | pushchair covers | 120164 |
@@ -678,12 +690,14 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 42 | 婴儿车 | pushchairs | 120163 |
 | 43 | 轮椅扶手 | wheelchair armrests |  |
 | 44 | 搬运手推车 | handling carts | 120065 |
-| 45 | 运行李推车 | two-wheeled trolleys | 120050 |
+| 45 | 运行李推车 | luggage trolleys | 120050 |
 | 46 | 推车（运载工具）用小脚轮 | casters for trolleys [vehicles] | 120250 |
 | 47 | 两轮手推车 | two-wheeled trolleys | 120050 |
 | 48 | 采矿用手推车车轮 | mine cart wheels | 120043 |
 
 ### 1207 — 畜力车辆
+
+[Browse group 1207 and check cross-search notes](https://china-trademark.net/classification/1207.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -696,6 +710,8 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 7 | 反冲式雪橇 | kick sledges | 120253 |
 
 ### 1208 — 轮胎及轮胎修理工具
+
+[Browse group 1208 and check cross-search notes](https://china-trademark.net/classification/1208.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -711,13 +727,13 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 10 | 林业车辆用轮胎 | tires for forestry vehicles |  |
 | 11 | 充气轮胎的内胎 | inner tubes for pneumatic tyres | 120007 |
 | 12 | 车辆轮胎用牵引垫 | traction pads for vehicle tires |  |
-| 13 | 内胎（飞机轮胎） | tire (aircraft tire) |  |
-| 14 | 内胎（汽车轮胎） | tire inner tube (car tire) |  |
-| 15 | 内胎（两轮摩托车或自行车用） | tire inner tube (for two-wheeled motorcycles or bicycles) |  |
-| 16 | 土木工程车辆轮胎翻新用胎面 | treads for the refurbishment of tires on civil engineering vehicles |  |
+| 13 | 内胎（飞机轮胎） | inner tubes for aircraft tyres |  |
+| 14 | 内胎（汽车轮胎） | inner tubes for car tyres |  |
+| 15 | 内胎（两轮摩托车或自行车用） | inner tubes for motorcycles or bicycles |  |
+| 16 | 土木工程车辆轮胎翻新用胎面 | treads for retreading tyres on civil engineering vehicles |  |
 | 17 | 林业车辆轮胎翻新用胎面 | treads for retreading the tires of forestry vehicles |  |
-| 18 | 土木工程行业车辆轮胎翻新用胎面 | treads for vehicle tire refurbishment in the civil engineering industry |  |
-| 19 | 摩托车充气轮胎和内胎 | motorcycle inflatable tires and inner tubes |  |
+| 18 | 土木工程行业车辆轮胎翻新用胎面 | treads for retreading vehicle tyres in the civil engineering industry |  |
+| 19 | 摩托车充气轮胎和内胎 | pneumatic motorcycle tyres and inner tubes |  |
 | 20 | 轮胎修理用补片 | patches for tire repair |  |
 | 21 | 儿童自行车用轮胎 | children's bicycle tires |  |
 | 22 | 补内胎或轮胎用胶黏补片 | adhesive patches for repairing inner tubes or tires |  |
@@ -727,7 +743,7 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 26 | 航空器轮子用轮胎 | tires for aircraft wheels |  |
 | 27 | 摩托车轮胎内胎 | motorcycle tire inner tube |  |
 | 28 | 脚踏车车胎 | bicycle tire |  |
-| 29 | 充气外胎（轮胎） | inflatable outer tyre (tire) |  |
+| 29 | 充气外胎（轮胎） | outer casings for pneumatic tyres |  |
 | 30 | 两轮机动车用轮胎 | tires for two-wheeled motor vehicles |  |
 | 31 | 管状轮胎 | tubular tires |  |
 | 32 | 两轮车轮胎 | two-wheeled vehicle tires |  |
@@ -744,29 +760,33 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 43 | 轮胎（运载工具用） | tires (for vehicles) |  |
 | 44 | 自行车车胎 | bicycle tyres | 120084 |
 | 45 | 轮胎补片 | tire patches |  |
-| 46 | 自行车、脚踏车车胎 | bicycle, bicycle tire |  |
+| 46 | 自行车、脚踏车车胎 | tyres for bicycles and pedal cycles |  |
 | 47 | 汽车轮胎 | automobile tyres | 120206 |
-| 48 | 自行车、脚踏车内胎 | bicycle, bicycle inner tube |  |
+| 48 | 自行车、脚踏车内胎 | inner tubes for bicycles and pedal cycles |  |
 | 49 | 车轮胎 | car tyres |  |
 | 50 | 自行车内胎 | inner tubes for bicycle tyres | 120214 |
 | 51 | 自行车、脚踏车用无内胎轮胎 | tubeless tires for bicycles and pedal bicycles |  |
 | 52 | 运载工具用实心轮胎 | solid tyres for vehicle wheels | 120288 |
-| 53 | 补内胎用全套工具 | repair outfits for inner tubes | 120008 |
+| 53 | 补内胎用全套工具 | inner tube repair kits | 120008 |
 | 54 | 摩托车轮胎 | motorcycle tires |  |
 | 55 | 商用车轮胎 | commercial vehicle tires |  |
+| 56 | 自行车轮胎内衬层 | bicycle tyre liners | 120360 |
+| 57 | 自行车轮圈衬带 | bicycle rim tape | 120361 |
 
 ### 1209 — 空用运载工具（不包括飞机轮胎）
+
+[Browse group 1209 and check cross-search notes](https://china-trademark.net/classification/1209.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 摄影无人机 | camera drones | 120301 |
 | 2 | 飞艇 | airships | 120030 |
-| 3 | 飞船 | airship |  |
+| 3 | 飞船 | spacecraft |  |
 | 4 | 水上滑行艇 | hydroplanes | 120135 |
 | 5 | 空间运载工具 | space vehicles | 120117 |
 | 6 | 军用无人机 | military drones | 120273 |
 | 7 | 民用无人机 | civilian drones | 120275 |
-| 8 | 旋翼飞机 | helicopter |  |
+| 8 | 旋翼飞机 | rotorcraft |  |
 | 9 | 喷气式飞机 | jet airplane |  |
 | 10 | 轻型飞机 | light aircraft |  |
 | 11 | 无人驾驶飞机 | unmanned aerial vehicles |  |
@@ -787,7 +807,7 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 26 | 飞机的弹射座椅 | ejector seats for aircraft | 120223 |
 | 27 | 降落伞背带 | parachute harness |  |
 | 28 | 送货用无人机 | delivery drones | 120313 |
-| 29 | 小型遥控摄影无人机 | helicams | 120314 |
+| 29 | 小型遥控摄影无人机 | small remotely controlled camera drones | 120314 |
 | 30 | 运载工具用螺旋桨 | propellers for vehicles |  |
 | 31 | 倾斜旋翼航空器 | tilt-rotor aircraft |  |
 | 32 | 航空器起落架 | aircraft landing gear |  |
@@ -801,10 +821,10 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 40 | 飞机座椅 | airplane seats |  |
 | 41 | 热气球 | hot air balloons | 120006 |
 | 42 | 飞机螺旋桨 | airplane propellers |  |
-| 43 | 航拍无人机（非玩具） | aerial drones (not toys) |  |
+| 43 | 航拍无人机（非玩具） | drones for aerial photography, other than toys |  |
 | 44 | 旋翼机 | gyrocopters | 120315 |
 | 45 | 直升飞机 | helicopters |  |
-| 46 | 飞机机身 | airplane bodies |  |
+| 46 | 飞机机身 | aeroplane fuselages |  |
 | 47 | 航空器 | aircraft | 120184 |
 | 48 | 航空装置、机器和设备 | aeronautical apparatus, machines and appliances | 120203 |
 | 49 | 空中运载工具 | air vehicles | 120005 |
@@ -813,8 +833,11 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 52 | 飞机 | aeroplanes | 120027 |
 | 53 | 超轻型飞机 | ultralight aircraft |  |
 | 54 | 涡轮喷气式飞机 | turbojet aircraft |  |
+| 55 | 飞机用螺旋桨 | aircraft propellers | 120166 |
 
 ### 1210 — 水用运载工具
+
+[Browse group 1210 and check cross-search notes](https://china-trademark.net/classification/1210.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -825,7 +848,7 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 5 | 船只分离装置 | disengaging gear for boats | 120038 |
 | 6 | 游艇 | yachts | 120202 |
 | 7 | 船用碰垫 | marine fender |  |
-| 8 | 船用防擦装置 | marine anti-scratch devices |  |
+| 8 | 船用防擦装置 | anti-chafing devices for boats |  |
 | 9 | 舱口盖 | hatch cover |  |
 | 10 | 舷窗 | portholes | 120133 |
 | 11 | 船尾橹 | sculls | 120131 |
@@ -849,24 +872,24 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 29 | 充气船 | inflatable boat |  |
 | 30 | 皮艇 | kayaks | 120348 |
 | 31 | 帆船 | sailing boat |  |
-| 32 | 螺旋桨 | screw-propellers | 120166 |
-| 33 | 油轮 | tanker |  |
+| 32 | 螺旋桨 | screw-propellers |  |
+| 33 | 油轮 | oil tankers |  |
 | 34 | 船舶烟囱 | funnels for ships | 120073 |
 | 35 | 水上摩托 | water scooters |  |
 | 36 | 船用导缆钳 | cable fairleads for ships |  |
 | 37 | 转舵装置 | steering gear |  |
 | 38 | 船舶用蒸汽操舵装置 | steam steering devices for ships |  |
 | 39 | 船舶用舵轮 | steering wheels for ships |  |
-| 40 | 舷窗（船用） | Windows for ships |  |
+| 40 | 舷窗（船用） | portholes for ships |  |
 | 41 | 船用电力操舵装置 | electric steering devices for ships |  |
 | 42 | 运载工具用螺旋桨 | propellers for vehicles |  |
 | 43 | 航空母舰 | aircraft carriers | 120344 |
 | 44 | 船和海上运载工具专用盖罩 | special covers for ships and marine vehicles |  |
-| 45 | 船（小船和船舰） | boats (small boats and ships) |  |
+| 45 | 船（小船和船舰） | boats and ships |  |
 | 46 | 载人潜水器 | manned submersibles |  |
 | 47 | 无篷小船 | uncovered small boats |  |
 | 48 | 船的水翼 | hydrofoils for ships |  |
-| 49 | 娱乐用喷气船 | entertainment jet boats |  |
+| 49 | 娱乐用喷气船 | recreational jet boats |  |
 | 50 | 船舶转向舵 | steering rudder of a ship |  |
 | 51 | 充气救生艇 | inflatable lifeboats |  |
 | 52 | 客船 | passenger ship |  |
@@ -884,7 +907,7 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 64 | 渔船 | fishing boats |  |
 | 65 | 船舶护舷垫 | fenders for ships | 120252 |
 | 66 | 潜水钟 | diving bells | 120322 |
-| 67 | 船舶下水台 | inclined ways for boats | 120039 |
+| 67 | 船舶下水台 | slipways for launching ships | 120039 |
 | 68 | 遥控运载工具（非玩具） | remote control vehicles, other than toys | 120257 |
 | 69 | 救生艇 | lifeboats | 120355 |
 | 70 | 船 | boats | 120021 |
@@ -893,43 +916,45 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 73 | 平底小船 | flat-bottomed boats |  |
 | 74 | 战列舰 | battleships | 120343 |
 | 75 | 船用齿轮箱 | ship gearboxes |  |
-| 76 | 船的木龙骨 | timbers [frames] for ships | 120082 |
+| 76 | 船的木龙骨 | wooden keels for ships | 120082 |
 | 77 | 船用桅杆 | masts for boats | 120259 |
 | 78 | 船钩头篙 | boat hooks | 120036 |
-| 79 | 系索耳（航海） | fairlead (nautical) |  |
+| 79 | 系索耳（航海） | mooring cleats [nautical] |  |
 | 80 | 船舶操舵装置 | steering gear for ships |  |
 | 81 | 双桨艇用桨 | sculls | 120131 |
-| 82 | 船用导缆器 | shipboard winches |  |
+| 82 | 船用导缆器 | fairleads for ships |  |
 | 83 | 独木舟桨 | paddles for canoes | 120153 |
 | 84 | 货船 | cargo ships |  |
 | 85 | 浮船 | floating vessels |  |
-| 86 | 船屋 | boat house |  |
-| 87 | 船桅 | spars for ships | 120118 |
+| 86 | 船屋 | houseboats |  |
+| 87 | 船桅 | masts for ships | 120118 |
 | 88 | 水上摩托艇（个人用船只） | water scooters [personal watercraft] | 120329 |
 | 89 | 救生船 | rescue boats | 120332 |
 | 90 | 船的压力水舱（船的结构部件） | ballast tanks for ships |  |
 | 91 | 船只护舷垫 | boat fenders |  |
 | 92 | 陆、空、水或铁路用机动运载工具 | vehicles for locomotion by land, air, water or rail | 120193 |
 | 93 | 船用钢制舱口盖 | steel hatch covers for ships |  |
-| 94 | 海底电缆铺设船 | cable laying ships |  |
+| 94 | 海底电缆铺设船 | submarine cable-laying ships |  |
 | 95 | 船舶的悬臂支架 | overhang brackets for ships |  |
-| 96 | 船舵柄 | steering handles for ships |  |
-| 97 | 水下远程操作的运输用运载工具（遥控潜水器） | underwater remotely operated transport vehicles (remotely operated submarines) |  |
-| 98 | 船用桁 | ship masts |  |
+| 96 | 船舵柄 | tillers for boats |  |
+| 97 | 水下远程操作的运输用运载工具（遥控潜水器） | remotely operated submersibles for transport |  |
+| 98 | 船用桁 | spars for ships |  |
 | 99 | 独木舟 | canoes | 120274 |
 | 100 | 水下探测用远程控制运载工具 | remotely operated vehicles for underwater inspections | 120294 |
 | 101 | 海底探测用自动潜航器 | autonomous underwater vehicles for seabed inspections | 120295 |
 | 102 | 系索耳（船用） | cleats [nautical] | 120179 |
-| 103 | 轮船用螺旋桨（推进器） | screws [propellers] for ships | 120151 |
+| 103 | 轮船用螺旋桨（推进器） | screws [propellers] for ships |  |
 
 ### 1211 — 运载工具零部件
 
+[Browse group 1211 and check cross-search notes](https://china-trademark.net/classification/1211.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 儿童用运载工具座椅安全带 | child-friendly vehicle seat safety belts |  |
+| 1 | 儿童用运载工具座椅安全带 | vehicle seat belts for children |  |
 | 2 | 运载工具底盘 | vehicle chassis | 120069 |
 | 3 | 运载工具座椅用儿童安全带 | child safety belts for vehicle seats |  |
-| 4 | 运载工具用刹车片 | brake pads for transportation vehicles |  |
+| 4 | 运载工具用刹车片 | brake pads for vehicles |  |
 | 5 | 运载工具轮胎用防滑装置 | non-skid devices for vehicle tyres | 120013 |
 | 6 | 运载工具用侧后视镜 | side view mirrors for vehicles | 120276 |
 | 7 | 运载工具用操纵杆 | vehicle joysticks | 120278 |
@@ -944,16 +969,16 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 16 | 运载工具用头靠 | headrests for vehicles |  |
 | 17 | 预防事故伤害用运载工具充气气囊 | inflatable airbags for vehicles to prevent accidental injuries |  |
 | 18 | 运载工具用卧铺 | sleeping berths for vehicles | 120081 |
-| 19 | 运载工具扶手 | carrier armrests |  |
-| 20 | 运载工具空气悬挂系统用轴 | axle for use in the air suspension system of the vehicle |  |
+| 19 | 运载工具扶手 | vehicle armrests |  |
+| 20 | 运载工具空气悬挂系统用轴 | axles for vehicle air suspension systems |  |
 | 21 | 运载工具电子防盗装置 | electronic anti-theft device for vehicles |  |
-| 22 | 运载工具车顶箱 | car roof box |  |
-| 23 | 运载工具安全警报器 | carrier safety alarms |  |
+| 22 | 运载工具车顶箱 | roof boxes for vehicles |  |
+| 23 | 运载工具安全警报器 | vehicle safety alarms |  |
 | 24 | 运载工具轮胎用防滑链 | anti-skid chains for vehicle tires |  |
-| 25 | 运载工具专用靠背 | special backrest for transportation vehicles |  |
-| 26 | 运载工具用饮料架 | drink holder for transportation vehicles |  |
+| 25 | 运载工具专用靠背 | backrests specially adapted for vehicles |  |
+| 26 | 运载工具用饮料架 | drink holders for vehicles |  |
 | 27 | 运载工具用座椅 | vehicle seats | 120177 |
-| 28 | 运载工具用滑雪板架 | ski rack for transportation vehicles |  |
+| 28 | 运载工具用滑雪板架 | ski racks for vehicles |  |
 | 29 | 运载工具用门 | doors for vehicles | 120160 |
 | 30 | 运载工具用扭力杆 | torsion bars for vehicles | 120034 |
 | 31 | 运载工具座椅头靠 | head-rests for vehicle seats | 120015 |
@@ -962,19 +987,19 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 34 | 运载工具用窗户 | windows for vehicles | 120198 |
 | 35 | 运载工具用制动鼓 | brake drums for vehicles |  |
 | 36 | 运载工具用行李网 | luggage nets for vehicles | 120123 |
-| 37 | 宠物安全座（运载工具用） | pet safety seat (for use in transportation vehicles) |  |
-| 38 | 运载工具用气流扰流板 | airflow deflectors for transportation vehicles |  |
+| 37 | 宠物安全座（运载工具用） | pet safety seats for vehicles |  |
+| 38 | 运载工具用气流扰流板 | aerodynamic spoilers for vehicles |  |
 | 39 | 运载工具用刹车线 | brake lines for vehicles |  |
 | 40 | 运载工具轮胎平衡块 | balance weights for vehicle wheels | 120116 |
-| 41 | 运载工具遮光装置 | anti-glare devices for vehicles | 120204 |
+| 41 | 运载工具遮光装置 | light shields for vehicles | 120204 |
 | 42 | 运载工具座椅用安全带 | safety belts for vehicle seats | 120059 |
 | 43 | 运载工具用液压回路 | hydraulic circuits for vehicles | 120079 |
 | 44 | 运载工具轮胎气门嘴 | valves for vehicle tyres | 120032 |
 | 45 | 前灯刮水器 | headlight wipers | 120262 |
 | 46 | 运载工具内装饰品 | upholstery for vehicles | 120195 |
-| 47 | 运载工具座椅用儿童安全束带 | child safety belts for vehicle seats |  |
+| 47 | 运载工具座椅用儿童安全束带 | child safety harnesses for vehicle seats |  |
 | 48 | 运载工具用刹车衬片 | brake linings for vehicles |  |
-| 49 | 运载工具用履带（滚动带） | treads for vehicles [tractor type] | 120074 |
+| 49 | 运载工具用履带（滚动带） | continuous tracks for vehicles | 120074 |
 | 50 | 运载工具用制动装置 | brake devices for vehicles |  |
 | 51 | 运载工具用隔断性质的宠物安全隔离栏 | pet safety barriers in the nature of vehicle partitions | 120357 |
 | 52 | 运载工具专用顶上帐篷 | rooftop tents adapted for vehicles | 120359 |
@@ -989,27 +1014,27 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 61 | 运载工具用刹车扇形片 | brake segments for vehicles | 120236 |
 | 62 | 运载工具用减震弹簧 | shock absorbing springs for vehicles | 120011 |
 | 63 | 运载工具用悬置减震器 | suspension shock absorbers for vehicles | 120010 |
-| 64 | 运载工具用离合器 | clutch for the vehicle |  |
+| 64 | 运载工具用离合器 | clutches for vehicles |  |
 | 65 | 气泵（运载工具附件） | air pumps [vehicle accessories] | 120009 |
 | 66 | 轮圈盖 | wheel rim cover |  |
-| 67 | 运载工具方向盘专用罩 | special cover for the steering wheel of a vehicle |  |
+| 67 | 运载工具方向盘专用罩 | covers specially adapted for vehicle steering wheels |  |
 | 68 | 婴幼儿安全座（运载工具用） | children's and infants' safety seats (for use in vehicles) |  |
 | 69 | 运载工具用手刹把手 | handbrake levers for vehicles |  |
 | 70 | 运载工具用儿童安全座椅 | child safety seats for vehicles |  |
-| 71 | 运载工具用挡风玻璃 | windshield of the vehicle |  |
+| 71 | 运载工具用挡风玻璃 | windscreens for vehicles |  |
 | 72 | 运载工具用气囊 | airbags for vehicles |  |
 | 73 | 挡风玻璃刮水器 | windshield wipers | 120121 |
-| 74 | 运载工具用玻璃窗 | glass Windows for vehicles |  |
+| 74 | 运载工具用玻璃窗 | glass windows for vehicles |  |
 | 75 | 运载工具用油箱盖 | caps for vehicle fuel tanks | 120241 |
 | 76 | 运载工具防盗设备 | anti-theft devices for vehicles | 120200 |
-| 77 | 运载工具座椅用安全束带 | security harness for vehicle seats | 120244 |
+| 77 | 运载工具座椅用安全束带 | safety harnesses for vehicle seats | 120244 |
 | 78 | 运载工具用刹车 | brakes for vehicles | 120126 |
 | 79 | 运载工具用杯架 | cup holders for vehicles | 120323 |
 | 80 | 风挡 | windscreens | 120154 |
 | 81 | 运载工具专用座椅套 | special seat covers for vehicles |  |
 | 82 | 儿童安全座（运载工具用） | safety seats for children, for vehicles | 120112 |
 | 83 | 运载工具用轮子 | vehicle wheels | 120053 |
-| 84 | 运载工具仪表台专用垫 | fitted dashboard covers for vehicles | 120334 |
+| 84 | 运载工具仪表台专用垫 | fitted dashboard mats for vehicles | 120334 |
 | 85 | 运载工具用悬挂弹簧 | vehicle suspension springs | 120171 |
 | 86 | 运载工具防盗报警器 | anti-theft alarms for vehicles | 120211 |
 | 87 | 运载工具用刹车盘 | brake discs for vehicles | 120267 |
@@ -1017,7 +1042,7 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 89 | 运载工具用轮毂 | hubs for vehicle wheels | 120060 |
 | 90 | 运载工具用扰流板 | spoilers for vehicles | 120261 |
 | 91 | 挡风玻璃 | windscreens | 120154 |
-| 92 | 运载工具用刹车垫 | brake linings for vehicles | 120215 |
+| 92 | 运载工具用刹车垫 | brake pads for vehicles | 120215 |
 | 93 | 运载工具用喇叭 | horns for vehicles | 120212 |
 | 94 | 运载工具方向盘罩 | covers for vehicle steering wheels | 120260 |
 
@@ -1027,4 +1052,4 @@ Vehicles; apparatus for locomotion by land, air or water.
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*Snapshot synced 18 November 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

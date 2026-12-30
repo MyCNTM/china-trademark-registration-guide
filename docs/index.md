@@ -6,7 +6,7 @@ hide:
 
 <div class="hero" markdown>
 
-<p class="hero__eyebrow">MY CNTM · Classification & filing guides</p>
+<p class="hero__eyebrow">MyCNTM · Classification & filing guides</p>
 
 # Find the right goods. Plan a clearer China filing.
 
@@ -59,6 +59,6 @@ hide:
 
 ## One catalogue across our tools
 
-This guide uses the same classification snapshot as the client portal: **{{catalogue_revision}}**, synchronised on **18 November 2026**. It contains **{{catalogue_items}} items** across **{{catalogue_groups}} similar groups**. English names help review the list; confirm the current Chinese wording and applicable classification notes before filing.
+For filings from 1 January 2027, this guide uses NCL(13-2027). Catalogue revision **{{catalogue_revision}}**, synchronised on **30 December 2026**. It contains **{{catalogue_items}} items** across **{{catalogue_groups}} similar groups**. English names help review the list; confirm the current Chinese wording and applicable classification notes before filing.
 
-[Meet MY CNTM](https://china-trademark.net/about.php) · [Registration services](https://china-trademark.net/services.php) · [Client portal](https://portal.mycntm.com/)
+[Meet MyCNTM](https://china-trademark.net/about.php) · [Registration services](https://china-trademark.net/services.php) · [Client portal](https://portal.mycntm.com/)

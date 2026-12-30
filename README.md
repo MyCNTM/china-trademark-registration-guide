@@ -15,7 +15,7 @@ A free English-language resource for international brand owners, overseas tradem
 | [Practical filing guides](https://china-trademark.net/guide/guides/index.html) | Compare costs, timelines, filing routes and options when an earlier trademark creates an obstacle |
 | [CSV and JSON downloads](#download-the-classification-data) | Analyse the catalogue in a spreadsheet or use it in your own tools |
 
-The catalogue contains **45 classes, 492 similar groups and 32,125 goods and services items**. You can use the reference and downloads without creating an account.
+The catalogue contains **45 classes, 492 similar groups and 32,294 goods and services items**. You can use the reference and downloads without creating an account.
 
 ## Start with what your business actually sells
 
@@ -59,7 +59,7 @@ Search first, then review the proposed specification and written quote before pa
 | [Similar groups CSV](data/subclasses.csv) | All 492 similar groups |
 | [Source catalogue](data/catalogue.json.gz) | Compressed source snapshot used to generate the reference and exports |
 
-**Snapshot:** `cnipa-20261019`, synchronised with the client portal on **18 November 2026**. The synchronisation date is not the effective date of a new Nice edition. English translations support review; confirm the current Chinese wording and applicable classification notes before filing.
+**Snapshot:** `cnipa-2027-68a3d3f64c63`, synchronised with the client portal on **30 December 2026**. NCL(13-2027) applies from 1 January 2027. English translations are for reference. The Chinese wording prevails.
 
 Item codes are retained where supplied, but some acceptable names have no code. Do not use the item code alone as a unique database key. See the [dataset documentation](classification/README.md) for fields and examples.
 

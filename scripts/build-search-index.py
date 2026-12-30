@@ -8,8 +8,8 @@ The shape is deliberately terse — this file is downloaded by the browser, so
 repeated words cost real bandwidth:
 
     {
-      "generated": "2026-11-18",
-      "source_revision": "cnipa-20261019",
+      "generated": "2026-12-30",
+      "source_revision": "cnipa-2027-68a3d3f64c63",
       "classes":    [["01", "化学原料", "Chemicals", "class-01-chemicals.md"], ...],
       "subclasses": [[1, "0101", "工业气体，单质"], ...],        # [class, code, zh]
       "items":      [[1, "0101", "结晶硅", "crystalline silicon", "C010006"], ...]
@@ -67,7 +67,7 @@ def main(src: Path) -> int:
         items.append([cls, i["subclass_code"], i["zh"], i["en"], i["code"]])
 
     payload = {
-        "generated": "2026-11-18",
+        "generated": "2026-12-30",
         "source_revision": cat.get("revision", ""),
         "classes": [[c["code"], c["zh"], c["en"], pages.get(c["code"], "")] for c in classes],
         "subclasses": subclasses,

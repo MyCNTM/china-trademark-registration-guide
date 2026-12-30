@@ -1,5 +1,5 @@
-site_name: MY CNTM · Guides & Classification
-site_description: Search bilingual China trademark goods and services, plan your specification, and compare filing costs, timing and routes with MY CNTM.
+site_name: MyCNTM · Guides & Classification
+site_description: Search bilingual China trademark goods and services, plan your specification, and compare filing costs, timing and routes with MyCNTM.
 # Main publication target; canonical URLs are a signal, not an indexing guarantee.
 site_url: https://china-trademark.net/guide/
 repo_url: https://github.com/mycntm/china-trademark-registration-guide
@@ -7,7 +7,7 @@ repo_name: mycntm/china-trademark-registration-guide
 # Staged by scripts/build-docs.py: the original guides/, classification/ and
 # data/ stay in the repository root and are copied in, untouched.
 docs_dir: .build/docs
-copyright: Text and data licensed CC BY 4.0 · Maintained by MY CNTM (china-trademark.net)
+copyright: Text and data licensed CC BY 4.0 · Maintained by MyCNTM (china-trademark.net)
 
 # Static .html URLs (not /page/) so that relative links such as ../data/x.csv
 # resolve correctly from every page. Do not change without rewriting those links.

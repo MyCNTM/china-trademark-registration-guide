@@ -1,12 +1,12 @@
-# Class 09 — Electrical and scientific apparatus / 科学仪器
+# Class 09 — 科学仪器 / Scientific and electronic apparatus
 
 [← Class 08](class-08-hand-tools.md) · [All 45 classes](README.md) · [Class 10 →](class-10-medical.md) · [Search in Class 09](search.md?class=09)
 
-> **Nice Classification, Class 09** — 22 similar groups (类似群) and **3,052 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 09** — 22 similar groups (类似群) and **3,061 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
-| **科学仪器** | **Electrical and scientific apparatus** |
+| **科学仪器** | **Scientific and electronic apparatus** |
 
 **Class heading (中文)**
 
@@ -22,7 +22,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 
 | 群组 | 类似群名称 | 商品项数 |
 |---|---|---|
-| 0901 | 电子计算机及其外部设备 | 607 |
+| 0901 | 电子计算机及其外部设备 | 608 |
 | 0902 | 记录、记数检测器 | 71 |
 | 0903 | 其他办公用机械（不包括打字机、誉写机、油印机） | 33 |
 | 0904 | 衡器 | 29 |
@@ -31,10 +31,10 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 0907 | 通讯导航设备 | 247 |
 | 0908 | 音像设备 | 290 |
 | 0909 | 摄影、电影用具及仪器 | 143 |
-| 0910 | 测量仪器仪表，实验室用器具，电测量仪器，科学仪器 | 504 |
+| 0910 | 测量仪器仪表，实验室用器具，电测量仪器，科学仪器 | 508 |
 | 0911 | 光学仪器 | 103 |
 | 0912 | 光电传输材料 | 73 |
-| 0913 | 电器用晶体及碳素材料，电子、电气通用元件 | 479 |
+| 0913 | 电器用晶体及碳素材料，电子、电气通用元件 | 482 |
 | 0914 | 电器成套设备及控制装置 | 15 |
 | 0915 | 电解装置 | 1 |
 | 0916 | 灭火器具 | 12 |
@@ -42,12 +42,14 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 0919 | 安全救护器具 | 148 |
 | 0920 | 警报装置，电铃 | 43 |
 | 0922 | 电池，充电器 | 101 |
-| 0923 | 电影片，已曝光材料 | 11 |
+| 0923 | 电影片，已曝光材料 | 12 |
 | 0924 | 其他 | 20 |
 
 ## Goods and services (中英对照)
 
 ### 0901 — 电子计算机及其外部设备
+
+[Browse group 0901 and check cross-search notes](https://china-trademark.net/classification/0901.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -67,10 +69,10 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 14 | 可下载的婚介软件 | downloadable matchmaking software |  |
 | 15 | 印刷电路形式的数据处理设备用接口卡 | interface card for data processing devices in the form of printed circuits |  |
 | 16 | 用于提供对在线三维虚拟环境的多用户访问权的软件 | software for providing multi-user access to online three-dimensional virtual environments |  |
-| 17 | 计算机操作程序 | computer operating procedures |  |
+| 17 | 计算机操作程序 | computer operating programs |  |
 | 18 | 虚拟鼠标(可下载软件) | virtual mouse (downloadable software) |  |
 | 19 | 喷墨彩色打印机 | inkjet color printers |  |
-| 20 | 网络服务器虚拟化用计算机软件(已录制) | network server virtualization using computer software (recorded) |  |
+| 20 | 网络服务器虚拟化用计算机软件(已录制) | recorded computer software for network server virtualisation |  |
 | 21 | 用于操作和管理虚拟化计算机环境的计算机软件 | computer software for operating and managing virtualised computer environments |  |
 | 22 | 智能手表 | smartwatches | 090749 |
 | 23 | 智能眼镜 | smartglasses | 090748 |
@@ -79,7 +81,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 26 | 彩色打印机 | color printers |  |
 | 27 | 电子电路卡 | electronic circuit cards |  |
 | 28 | 计算机专用托架 | racks for computers |  |
-| 29 | 计算机显示器专用托架 | computer monitor-specific racks |  |
+| 29 | 计算机显示器专用托架 | mounts specially adapted for computer monitors |  |
 | 30 | 收银机系统用计算机程序 | computer programs for cash register systems |  |
 | 31 | 商品电子标签 | electronic tags for goods | 090637 |
 | 32 | 用于测定放射治疗中放射量的软件 | software for measuring radiation doses in radiotherapy |  |
@@ -87,16 +89,16 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 34 | 用于计算机虚拟专用网的软件(已录制) | software for computer virtual private networks (recorded) |  |
 | 35 | 计算机用散热器 | computer heat sinks |  |
 | 36 | 热敏打印机 | thermal printers |  |
-| 37 | CD-ROM刻录机 | cd-rom burners |  |
+| 37 | CD-ROM刻录机 | CD-ROM burners |  |
 | 38 | 计算机专用机柜 | cabinets for computers |  |
 | 39 | 具有预安装计算机软件并能够提供网络安全服务和虚拟专用网服务的计算机设备 | computing devices pre-installed with software and capable of providing network security services and virtual private network services |  |
 | 40 | 计算机键盘用键帽 | computer keyboard keycaps |  |
 | 41 | 可下载的儿童丛书 | downloadable children's book series |  |
 | 42 | 便携式文档扫描仪 | portable document scanners | 090912 |
-| 43 | 鼠标脚垫 | mouse pad |  |
-| 44 | 计算机用小型键盘 | small computer keyboard for mobile phones |  |
+| 43 | 鼠标脚垫 | glide pads for computer mice |  |
+| 44 | 计算机用小型键盘 | compact computer keyboards |  |
 | 45 | 移动电话用应用软件 | application software for mobile phones |  |
-| 46 | 电子字典专用表面保护膜 | electronic dictionary dedicated surface protection film |  |
+| 46 | 电子字典专用表面保护膜 | protective films adapted for the surfaces of electronic dictionaries |  |
 | 47 | 空白智能卡 | blank smart cards |  |
 | 48 | 光盘 | optical discs | 090617 |
 | 49 | 用于虚拟转发器安全传输的软件 | software for secure transmission via virtual repeater |  |
@@ -107,9 +109,9 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 54 | 彩色喷墨打印机 | color inkjet printers |  |
 | 55 | 视频服务器 | video servers |  |
 | 56 | 图像处理用电子卡 | electronic cards for image processing |  |
-| 57 | 计算机子板 | computer subboards |  |
+| 57 | 计算机子板 | computer daughterboards |  |
 | 58 | 用于实时和三维模拟及虚拟现实计算的光学仪器商用软件 | commercial software for optical instruments for real-time and three-dimensional simulation and virtual reality computing |  |
-| 59 | 电子字典 | electronic pocket translators | 090636 |
+| 59 | 电子字典 | electronic dictionaries | 090636 |
 | 60 | 数据处理装置 | data processing devices |  |
 | 61 | 平板电脑保护套 | tablet PC protective cases |  |
 | 62 | 射频识别（RFID）标签 | radio-frequency identification (RFID) tags |  |
@@ -127,7 +129,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 74 | CD盘（只读存储器） | compact discs [read-only memory] | 090588 |
 | 75 | 用户可编程的未配置的类人机器人 | user-programmable unconfigured humanoid robots |  |
 | 76 | 已录制在磁介质上的字型字体 | recorded fonts on magnetic media |  |
-| 77 | 数位板 | digital tablets |  |
+| 77 | 数位板 | graphics tablets |  |
 | 78 | 视频游戏卡带 | video game cartridges |  |
 | 79 | 存储卡读卡器 | memory card readers |  |
 | 80 | 掌上电脑 | handheld computers |  |
@@ -136,7 +138,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 83 | 用于虚拟转发器创建和运作的软件 | software for creating and operating virtual repeaters |  |
 | 84 | 光学扫描仪 | optical scanners |  |
 | 85 | 可下载的电子乐谱 | electronic sheet music, downloadable | 090782 |
-| 86 | 光学读码器 | optical barcode readers |  |
+| 86 | 光学读码器 | optical code readers |  |
 | 87 | 笔记本电脑 | notebook computers | 090642 |
 | 88 | 可下载的智能手机心率监测软件 | downloadable smartphone heart rate monitoring software |  |
 | 89 | 已录制的计算机程序 | computer programs, recorded | 090373 |
@@ -160,7 +162,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 107 | 连接便携式电脑设备和计算机网络的局域网电脑卡 | local area network computer cards for connecting portable computer devices and computer networks |  |
 | 108 | 鼠标垫（计算机外围设备） | mouse pads (computer peripherals) |  |
 | 109 | 个人电脑 | personal computers |  |
-| 110 | 空白闪存卡 | empty flash memory cards |  |
+| 110 | 空白闪存卡 | blank flash memory cards |  |
 | 111 | 软盘驱动器（计算机用） | floppy disk drives (for computers) |  |
 | 112 | 超级计算机 | supercomputers |  |
 | 113 | 计算机网络适配器 | computer network adapters |  |
@@ -168,10 +170,10 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 115 | 可下载的可打印日历 | downloadable printable calendars |  |
 | 116 | 可下载的日历软件 | downloadable calendar software |  |
 | 117 | 可下载的绘画小说 | downloadable graphic novels |  |
-| 118 | 虚拟现实计算机软件(已录制) | virtual reality computer software (previously recorded) |  |
-| 119 | 虚拟现实系统(已录制的计算机软件) | virtual reality system (previously recorded computer software) |  |
-| 120 | 与计算机连用的文件打印机 | file printers connected to computers |  |
-| 121 | 计算机用文件打印机 | file printers for computers |  |
+| 118 | 虚拟现实计算机软件(已录制) | recorded virtual reality computer software |  |
+| 119 | 虚拟现实系统(已录制的计算机软件) | virtual reality systems [recorded computer software] |  |
+| 120 | 与计算机连用的文件打印机 | document printers for use with computers |  |
+| 121 | 计算机用文件打印机 | document printers for computers |  |
 | 122 | 视频显示器 | video displays |  |
 | 123 | 数据处理设备用存储器 | memory for data processing equipment |  |
 | 124 | 打印机和复印机用未填充的墨盒 | ink cartridges, unfilled, for printers and photocopiers | 090810 |
@@ -179,7 +181,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 126 | 数据处理用扫描仪 | scanners for data processing | 090622 |
 | 127 | 触屏显示器 | touchscreen displays |  |
 | 128 | 计算机用磁带装置 | magnetic tape units for computers | 090609 |
-| 129 | 网络服务器 | web servers |  |
+| 129 | 网络服务器 | network servers |  |
 | 130 | 计算机中央处理器 | computer central processing units |  |
 | 131 | 条形码打印机 | barcode printers |  |
 | 132 | 软盘驱动器 | floppy disk drives |  |
@@ -192,7 +194,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 139 | 安全数码（SD）记忆卡 | secure digital (SD) memory cards |  |
 | 140 | 计算机用柔性平板显示器 | flexible flat-panel displays for computers |  |
 | 141 | 计算机应用程序（执行计算机维护工作用程序） | computer applications (programs for computer maintenance) |  |
-| 142 | 光盘储存夹 | CD storage cases |  |
+| 142 | 光盘储存夹 | optical disc storage folders |  |
 | 143 | 空的闪存卡 | empty flash memory cards |  |
 | 144 | 用于创造、控制、参与3D虚拟环境的计算机软件 | computer software for creating, controlling, and participating in 3D virtual environments |  |
 | 145 | 虚拟现实系统用计算机程序(可下载软件) | computer programs for virtual reality systems (downloadable software) |  |
@@ -215,7 +217,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 162 | 管理飞机控制装置用计算机 | computers for aircraft control device management |  |
 | 163 | 资信筛选软件 | credit screening software |  |
 | 164 | 记笔记用掌上电脑 | palmtop computers for note-taking |  |
-| 165 | 含存储印刷字体的数据载体 | data carriers containing stored printed fonts |  |
+| 165 | 含存储印刷字体的数据载体 | data carriers containing digital typefaces |  |
 | 166 | 数字输入及输出扫描仪 | digital input and output scanners |  |
 | 167 | 放射治疗领域内放射量测定用软件 | software for radiation dose measurement in the field of radiation therapy |  |
 | 168 | 保障电子邮件安全的软件 | software for ensuring email security |  |
@@ -228,7 +230,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 175 | 空白记录盘 | blank recording discs |  |
 | 176 | 电子日记本用盒 | cases for electronic notebooks |  |
 | 177 | 处理信息、数据、声音和图像用中央处理器 | central processing units for processing information, data, sound, and images |  |
-| 178 | 磁性编码身份识别手镯 | magnetic-coded ID bracelets |  |
+| 178 | 磁性编码身份识别手镯 | magnetically encoded identification bracelets |  |
 | 179 | 电子存储介质 | electronic storage media | 090943 |
 | 180 | 光盘驱动器 | optical disc drives |  |
 | 181 | 光笔 | light pens |  |
@@ -238,7 +240,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 185 | 交互式触屏终端 | interactive touchscreen terminals | 090766 |
 | 186 | 电子交互式白板 | electronic interactive whiteboards | 090777 |
 | 187 | 智能戒指（数据处理） | smart rings (data processing) | C090141 |
-| 188 | 可下载手机图像 | downloadable mobile phone images |  |
+| 188 | 可下载手机图像 | downloadable images for mobile phones |  |
 | 189 | 信用卡编码机（计算机外围设备） | credit card encoding machines (computer peripherals) |  |
 | 190 | 处理数字图像用计算机软件 | computer software for processing digital images |  |
 | 191 | 维护和运行计算机系统的计算机软件 | computer software for maintaining and operating computer systems |  |
@@ -251,9 +253,9 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 198 | 处理数字音乐文件用计算机软件 | computer software for processing digital music files |  |
 | 199 | 用户界面设计用计算机程序 | computer programs for user interface design |  |
 | 200 | 录制音乐用机器可读的计算机软件 | machine-readable computer software for recording music |  |
-| 201 | 互联网和万维网用计算机程序 | computer programs for the Internet and the world wide web |  |
+| 201 | 互联网和万维网用计算机程序 | computer programs for the Internet and the World Wide Web |  |
 | 202 | 编码和解码装置和仪器 | encoding and decoding devices and instruments |  |
-| 203 | 处理半导体晶片用计算机软件 | computer software for processing semiconductor chips |  |
+| 203 | 处理半导体晶片用计算机软件 | computer software for processing semiconductor wafers |  |
 | 204 | 光学字符识别装置 | optical character recognition devices |  |
 | 205 | 可通过电子传输下载的印刷字体 | downloadable printing fonts |  |
 | 206 | 芯片读卡器 | chip card readers |  |
@@ -261,7 +263,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 208 | 磁盘 | disks, magnetic | 090533 |
 | 209 | 扫描仪（数据处理设备） | scanners (data processing equipment) |  |
 | 210 | 读卡设备 | card reading devices |  |
-| 211 | 磁性编码信用卡 | magnetic encoded credit cards |  |
+| 211 | 磁性编码信用卡 | magnetically encoded credit cards |  |
 | 212 | 与计算机配套使用的腕垫 | wrist rests for use with computers | 090664 |
 | 213 | 用于创建虚拟专用网络的计算机软件 | computer software for creating virtual private networks |  |
 | 214 | 局域网服务器 | local area network servers |  |
@@ -272,7 +274,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 219 | 虚拟专用网用计算机硬件 | computer hardware for virtual private networks |  |
 | 220 | 计算机串行端口 | computer serial ports |  |
 | 221 | 可下载的明信片 | downloadable postcards |  |
-| 222 | 虚拟化游戏软件(已录制) | virtualized gaming software (previously recorded) |  |
+| 222 | 虚拟化游戏软件(已录制) | recorded virtualised game software |  |
 | 223 | 打印机用打印头 | printing heads for printers |  |
 | 224 | 虚拟个人网络(VPN)服务器 | virtual private network (VPN) servers |  |
 | 225 | 轨迹球（计算机外围设备） | trackball (computer peripheral device) |  |
@@ -300,7 +302,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 247 | 激光文档打印机 | laser document printers |  |
 | 248 | 身份鉴别用安全编码卡 | security-coded cards for identity verification |  |
 | 249 | 平板显示器 | flat-panel displays |  |
-| 250 | 通过互联网下载的计算机游戏程序 | downloaded computer game programs via the Internet |  |
+| 250 | 通过互联网下载的计算机游戏程序 | computer game programs downloaded via the Internet |  |
 | 251 | 智能指环 | smart rings | 090767 |
 | 252 | 用于虚拟环境的可下载应用软件 | downloadable application software for virtual environments | 090934 |
 | 253 | 个人数字助理（PDA）用套 | covers for personal digital assistants [PDAs] | 090757 |
@@ -317,7 +319,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 264 | 电子编码的身份腕带 | electronically coded ID wristbands |  |
 | 265 | 制作财务模型用计算机软件 | computer software for creating financial models |  |
 | 266 | 数字信号处理器 | digital signal processors |  |
-| 267 | 编码磁卡读卡器 | encoded magnetic card readers |  |
+| 267 | 编码磁卡读卡器 | readers for encoded magnetic cards |  |
 | 268 | 计算机用磁盘驱动器 | disk drives for computers | 090634 |
 | 269 | 计算机操作软件 | computer operating software |  |
 | 270 | 电泳显示器 | electrophoretic displays |  |
@@ -335,59 +337,59 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 282 | 存储器扩容模块 | memory expansion modules |  |
 | 283 | 遥控检索计算机和计算机网络内容用计算机程序 | computer programs for remotely retrieving content from computers and computer networks |  |
 | 284 | 接入或进入控制用计算机程序 | computer programs for access or entry control |  |
-| 285 | 电子现金登记系统用计算机程序 | computer programs for electronic cash registration systems |  |
+| 285 | 电子现金登记系统用计算机程序 | computer programs for electronic cash register systems |  |
 | 286 | 控制和管理访问服务器应用程序用计算机软件 | computer software for controlling and managing access to server applications |  |
 | 287 | 控制自助终端用计算机软件 | computer software for controlling self-service terminals |  |
 | 288 | 数据处理器 | data processors |  |
 | 289 | 手机用可下载图像 | downloadable graphics for mobile telephones | 090804 |
 | 290 | 只读光盘驱动器 | read-only CD drives |  |
 | 291 | 视频游戏机用内存卡 | memory cards for video game machines | 090727 |
-| 292 | 图形处理器（GPU） | graphics processing units (gpus) |  |
-| 293 | 计算机网络附加存储（NAS）硬件 | nas (network attached storage) hardware |  |
-| 294 | 移动电话用计算机游戏软件 | mobile phone computer game software |  |
+| 292 | 图形处理器（GPU） | graphics processing units (GPUs) |  |
+| 293 | 计算机网络附加存储（NAS）硬件 | network-attached storage (NAS) hardware for computer networks |  |
+| 294 | 移动电话用计算机游戏软件 | computer game software for mobile phones |  |
 | 295 | 鼠标器套 | mouse case | C090002 |
 | 296 | 生物识别身份卡 | biometric ID cards |  |
 | 297 | 计算机轨迹球 | computer trackballs |  |
 | 298 | 微芯片卡 | microchip cards |  |
-| 299 | 计算器 | pocket calculators | 090644 |
+| 299 | 计算器 | calculators | 090644 |
 | 300 | 交互式多媒体计算机游戏程序 | interactive multimedia computer game programs |  |
-| 301 | 用于创编虚拟社区和通过数字人物和人物形象进行创编以及与其他技能或者组队搭配打法玩家进行互动的计算机软件 | computer software for creating virtual communities, editing with digital characters and avatars, and interacting with other players or teams |  |
-| 302 | 录制在光盘上的虚拟现实游戏软件 | virtual reality game software recorded on cds |  |
+| 301 | 用于创编虚拟社区和通过数字人物和人物形象进行创编以及与其他技能或者组队搭配打法玩家进行互动的计算机软件 | computer software for creating virtual communities, creating content with digital characters and avatars, and interacting with other players in skill-based or team play |  |
+| 302 | 录制在光盘上的虚拟现实游戏软件 | virtual reality game software recorded on optical discs |  |
 | 303 | 光学字符识别软件 | optical character recognition software |  |
 | 304 | 在线游戏和虚拟现实游戏用计算机软件 | computer software for online and virtual reality games |  |
-| 305 | SIM卡 | sim cards |  |
+| 305 | SIM卡 | SIM cards |  |
 | 306 | 智能卡（集成电路卡） | integrated circuit cards [smart cards] | 090640 |
 | 307 | 可下载的计算机游戏软件 | computer game software, downloadable | 090829 |
 | 308 | 网络托管用服务器 | web hosting servers |  |
 | 309 | 用于增强网络的带宽和可靠性,将两个或者多个计算机网络组合一个单项虚拟网络的计算机软件 | computer software for enhancing network bandwidth and reliability by combining two or more computer networks into a single virtual network |  |
 | 310 | 空白计算机盘 | blank computer disks |  |
 | 311 | 计算机鼠标 | computer mice | 090614 |
-| 312 | 虚拟化用计算机程序 | virtualization computer programs |  |
+| 312 | 虚拟化用计算机程序 | computer programs for virtualisation |  |
 | 313 | 带有集成电路的卡 | cards with integrated circuits |  |
 | 314 | 笔记本电脑专用屏幕保护膜 | laptop computer screen protectors |  |
 | 315 | 计算机键盘防尘罩 | computer keyboard dust covers |  |
 | 316 | 用于对虚拟磁盘驱动器的文档和目录进行加密的软件 | software for encrypting documents and directories on virtual disk drives |  |
 | 317 | 磁性数据介质 | magnetic data media | 090607 |
-| 318 | 提供虚拟用户/设备接口设备的计算机软件(已录制) | downloaded computer software for providing virtual user/device interfaces (recorded) |  |
-| 319 | 磁性编码借记卡 | magnetic-coded debit cards |  |
+| 318 | 提供虚拟用户/设备接口设备的计算机软件(已录制) | recorded computer software for providing virtual user and device interfaces |  |
+| 319 | 磁性编码借记卡 | magnetically encoded debit cards |  |
 | 320 | 可下载的智能手机游戏软件 | downloadable smartphone game software |  |
 | 321 | 计算机触控笔 | computer styluses |  |
 | 322 | 可下载的表情符号 | downloadable emojis |  |
 | 323 | 银行用计算机终端 | banking computer terminals |  |
 | 324 | 数码图像扫描仪 | digital image scanners |  |
-| 325 | 编译软件 | compilation software |  |
+| 325 | 编译软件 | compiler software |  |
 | 326 | 视频影像打印机 | video image printers |  |
-| 327 | 计算机专用旋转台 | computer-specific rotating stages |  |
-| 328 | 旋转编码器 | rotating encoders |  |
+| 327 | 计算机专用旋转台 | swivel stands adapted for computers |  |
+| 328 | 旋转编码器 | rotary encoders |  |
 | 329 | 用于对声音、震荡、磨损和撕裂、强度、安全性、碰撞和撞击阻力、运动、车辆的动态路面运转和路面定位进行虚拟模拟和分析的软件 | software for virtual simulation and analysis of sound, vibration, wear and tear, strength, safety, collision and impact resistance, motion, dynamic road behaviour of vehicles and road surface positioning |  |
 | 330 | 虚拟专用网络软件(已录制) | virtual private network software (pre-recorded) |  |
-| 331 | 平板电脑专用支架 | tablet pc-specific stands |  |
+| 331 | 平板电脑专用支架 | stands adapted for tablet computers |  |
 | 332 | 数据手套 | data gloves | 090819 |
 | 333 | 计算尺 | slide-rules | 090102 |
 | 334 | 操作系统程序 | operating system programs |  |
 | 335 | 可下载的虚拟现实电脑游戏软件 | downloadable virtual reality computer game software |  |
-| 336 | 可下载的音乐录音制品 | downloadable music recording products |  |
-| 337 | 光盘读出器 | cd-rom readers |  |
+| 336 | 可下载的音乐录音制品 | downloadable music recordings |  |
+| 337 | 光盘读出器 | optical disc readers |  |
 | 338 | 虚拟磁带存储器 | virtual tape storage |  |
 | 339 | 微型计算机 | microcomputers |  |
 | 340 | 射频标签 | radio frequency tags |  |
@@ -405,26 +407,26 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 352 | 光盘存储器 | optical disc storage device |  |
 | 353 | 计算机主板 | computer motherboard |  |
 | 354 | 为用户提供与虚拟化计算机环境连接的计算机软件 | computer software for connecting users to a virtualized computing environment |  |
-| 355 | 用于建立、促进及管理远距电脑、区域网络、虚拟私人网络、广域网络及全球电脑网络安全远距存取及通信的计算机软件(已录制) | recorded computer software for establishing, promoting and managing secure remote access and communications for remote computers, local networks, virtual private networks, wide area networks and global computer networks |  |
+| 355 | 用于建立、促进及管理远距电脑、区域网络、虚拟私人网络、广域网络及全球电脑网络安全远距存取及通信的计算机软件(已录制) | recorded computer software for establishing, facilitating and managing secure remote access to and communications with remote computers, local area networks, virtual private networks, wide area networks and global computer networks |  |
 | 356 | 虚拟现实游戏用软件 | virtual reality game software |  |
 | 357 | 虚拟实境游戏软件 | virtual reality gaming software |  |
 | 358 | 用于使用人工智能从文本生成图像的可下载计算机软件 | downloadable computer software for generating images from text using artificial intelligence |  |
-| 359 | 虚拟现实计算机游戏软件(已录制) | virtual reality computer game software (previously recorded) |  |
+| 359 | 虚拟现实计算机游戏软件(已录制) | recorded virtual reality computer game software |  |
 | 360 | USB闪存盘 | USB flash drives | 090700 |
 | 361 | 用于对机械电子系统、控制系统以及机械系统及其产品的功能性性能进行虚拟模拟和分析的软件 | software for virtual simulation and analysis of the functional performance of mechanical and electronic systems, control systems, and mechanical systems and their products |  |
 | 362 | 信用卡读卡器 | credit card reader |  |
-| 363 | 用于操作系统、应用程序和桌面虚拟化的计算机软件 | computer software for operating systems, applications, and desktop virtualization |  |
+| 363 | 用于操作系统、应用程序和桌面虚拟化的计算机软件 | computer software for virtualising operating systems, applications and desktops |  |
 | 364 | 电子笔 | electronic pen |  |
 | 365 | 声卡 | sound card |  |
 | 366 | 提供多用户访问在线三维虚拟环境的软件 | software for providing multi-user access to online three-dimensional virtual environments |  |
 | 367 | 网络管理用计算机软件 | computer software for network management |  |
-| 368 | 已录制的虚拟现实游戏计算机软件 | recorded virtual reality game computer software |  |
+| 368 | 已录制的虚拟现实游戏计算机软件 | recorded computer software for virtual reality games |  |
 | 369 | 数字彩色打印机 | digital color printers |  |
 | 370 | 量子计算机 | quantum computers | 090877 |
 | 371 | 鼠标扫描仪 | mouse scanners |  |
 | 372 | 电子笔(虚拟显示装置用) | electronic pen (for use with virtual display devices) |  |
 | 373 | 将用户位置映射到虚拟环境中并允许在互联网中进行通信会议的服务器软件 | server software for mapping a user location into a virtual environment and enabling conference communication over the Internet |  |
-| 374 | 通过虚拟计算机监视器用于提高计算机安全的计算机软件(已录制) | recorded computer software for enhancing computer security by monitoring virtual computer monitors |  |
+| 374 | 通过虚拟计算机监视器用于提高计算机安全的计算机软件(已录制) | recorded computer software for enhancing computer security through the use of virtual machine monitors |  |
 | 375 | LED显示器 | LED displays |  |
 | 376 | 虚拟实景游戏软件 | virtual reality game software |  |
 | 377 | 液晶显示器用带有偏光板的保护膜 | protective film with a polarizing plate for liquid crystal displays |  |
@@ -440,12 +442,12 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 387 | 三维扫描仪 | 3D scanner |  |
 | 388 | 虚拟现实游戏用计算机软件 | computer software for virtual reality games |  |
 | 389 | 可下载的益智游戏软件 | downloadable puzzle game software |  |
-| 390 | 活页式CD包 | loose-leaf CD package |  |
-| 391 | 计算机器 | calculating machines | 090103 |
+| 390 | 活页式CD包 | loose-leaf CD binders |  |
+| 391 | 计算机器 | calculating machines |  |
 | 392 | 袖珍电子计算器 | pocket-sized electronic calculator |  |
-| 393 | 可通过电子传输下载的打印字体 | downloadable printable fonts |  |
+| 393 | 可通过电子传输下载的打印字体 | printing fonts downloadable by electronic transmission |  |
 | 394 | 计算机监视器 | computer monitors |  |
-| 395 | 用于电视,计算机以及其他电子和虚拟游戏的软件 | software for tvs, computers, and other electronic and virtual games |  |
+| 395 | 用于电视,计算机以及其他电子和虚拟游戏的软件 | software for television, computer and other electronic and virtual games |  |
 | 396 | 电脑专用包 | computer bags |  |
 | 397 | 计算机并行端口 | computer parallel ports |  |
 | 398 | 计算机软件（已录制） | computer software, recorded | 090591 |
@@ -463,8 +465,8 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 410 | 大屏幕液晶显示器 | large-screen LCD displays |  |
 | 411 | 连接器（数据处理设备） | couplers [data processing equipment] | 090594 |
 | 412 | 液晶显示器用保护膜 | LCD display protective films |  |
-| 413 | 光盘盒 | CD cases |  |
-| 414 | 磁编码礼品卡 | magnetic encoded gift cards |  |
+| 413 | 光盘盒 | optical disc cases |  |
+| 414 | 磁编码礼品卡 | magnetically encoded gift cards |  |
 | 415 | 模拟数字转换器 | analog-to-digital converters |  |
 | 416 | 掌上型电子词典 | handheld electronic dictionaries |  |
 | 417 | 音频和视频设备操作控制用计算机软件 | computer software for controlling audio and video devices |  |
@@ -472,19 +474,19 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 419 | 触屏设备用电容式手指套 | capacitive finger sleeves for touchscreen devices | 090939 |
 | 420 | 提供对虚拟机械进行在线访问的计算机软件 | computer software for providing online access to virtual machines |  |
 | 421 | 复印机用未填充的墨盒 | unfilled ink cartridges for copiers |  |
-| 422 | 激光彩色文件打印机 | laser color document printers |  |
+| 422 | 激光彩色文件打印机 | colour laser document printers |  |
 | 423 | 安全数字（SD）卡读卡器 | SD card readers |  |
 | 424 | 计算机硬件 | computer hardware | 090732 |
 | 425 | 可编程逻辑控制器 | programmable logic controller |  |
 | 426 | 电子出版物（可下载） | electronic publications, downloadable | 090657 |
 | 427 | 可下载的公路交通图 | downloadable road traffic map |  |
 | 428 | 模拟对话用聊天机器人软件 | chatbot software for simulating conversations |  |
-| 429 | 电脑棒 | computer stick |  |
+| 429 | 电脑棒 | stick PCs |  |
 | 430 | 虚拟键盘驱动软件(已录制) | virtual keyboard driver software (recorded) |  |
 | 431 | 数字模拟转换器 | digital-to-analog converters |  |
 | 432 | 可下载的海报 | downloadable posters |  |
 | 433 | 家庭网络系统用服务器 | servers for home network systems |  |
-| 434 | 用于建立和维护防火墙的虚拟私人网络计算机硬件 | computer hardware for establishing and maintaining virtual private networks with firewalls |  |
+| 434 | 用于建立和维护防火墙的虚拟私人网络计算机硬件 | virtual private network hardware for establishing and maintaining firewalls |  |
 | 435 | 磁性身份识别卡 | identity cards, magnetic | 090529 |
 | 436 | 电子记事本 | electronic notepads |  |
 | 437 | 电子加密装置 | electronic encryption devices |  |
@@ -494,7 +496,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 441 | 笔记本电脑专用支架 | stands adapted for laptops | 090831 |
 | 442 | 用于创建虚拟私人网络的计算机软件 | computer software for creating virtual private networks |  |
 | 443 | 可下载的疫苗接种记录表 | downloadable vaccination record forms |  |
-| 444 | 可下载的连环漫画 | downloadable comic books |  |
+| 444 | 可下载的连环漫画 | downloadable comic strips |  |
 | 445 | 计算机用无线鼠标 | wireless mice for computers |  |
 | 446 | 条形码扫描器 | barcode scanners |  |
 | 447 | 头戴式显示器 | head-mounted displays | 090883 |
@@ -513,13 +515,13 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 460 | 台式电脑 | desktop computer |  |
 | 461 | 提供虚拟用户/设备接口设备的计算机操作程序(已录制) | recorded computer operating programs for providing virtual user/device interfaces |  |
 | 462 | 空白USB闪存驱动器 | blank USB flash drive |  |
-| 463 | 计算机无线外围设备 | computer wireless peripherals |  |
+| 463 | 计算机无线外围设备 | wireless computer peripherals |  |
 | 464 | 光学字符识别器 | optical character readers | 090615 |
 | 465 | 计算机用接口 | interfaces for computers | 090603 |
 | 466 | 电子存储器 | electronic memory |  |
 | 467 | 电脑程序 | computer program |  |
 | 468 | 可下载的计算机程序 | computer programs, downloadable | 090658 |
-| 469 | 便携式计算机 | laptop computers | 090707 |
+| 469 | 便携式计算机 | portable computers | 090707 |
 | 470 | 集成电路卡 | integrated circuit cards [smart cards] | 090640 |
 | 471 | 可从互联网下载的数字音乐 | digital music downloadable from the Internet |  |
 | 472 | 虚拟现实游戏软件 | virtual reality game software |  |
@@ -534,7 +536,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 481 | 计算器袋（套） | calculator case | C090001 |
 | 482 | 电话铃音（可下载） | downloadable phone ringtones | C090127 |
 | 483 | 硬盘驱动器 | hard disk drives |  |
-| 484 | 视频游戏卡 | video game cartridges | 090651 |
+| 484 | 视频游戏卡 | video game cards | 090651 |
 | 485 | 可编程控制器 | programmable controllers |  |
 | 486 | 虚拟现实系统用计算机软件(已录制) | computer software for virtual reality systems (recorded) |  |
 | 487 | 光学读取器 | optical readers |  |
@@ -568,29 +570,29 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 515 | 射频识别标签 | radio frequency identification tags |  |
 | 516 | 计算机白板 | computer whiteboards |  |
 | 517 | 可下载的电子地图 | downloadable electronic maps |  |
-| 518 | 磁条读取器 | magnetic Stripe readers |  |
+| 518 | 磁条读取器 | magnetic stripe readers |  |
 | 519 | 计算机用打印机 | computer printers |  |
-| 520 | 用于操作和管理虚拟化计算机环境的可移动的介质载体存储计算机软件 | removable media storage software for operating and managing virtualized computer environments |  |
+| 520 | 用于操作和管理虚拟化计算机环境的可移动的介质载体存储计算机软件 | computer software recorded on removable media for operating and managing virtualised computer environments |  |
 | 521 | 虚拟化计算机软件 | virtualization computer software |  |
 | 522 | 计算机游戏卡 | computer game cards |  |
-| 523 | 计算机用光盘驱动器 | computer cd-rom drives | C090136 |
+| 523 | 计算机用光盘驱动器 | optical disc drives for computers | C090136 |
 | 524 | 已录制的计算机程序（程序） | recorded computer programs |  |
 | 525 | 虚拟专用网络（虚拟专用网络）的操作软件 | virtual private network (VPN) operating software |  |
 | 526 | 液晶监视器 | LCD monitors |  |
-| 527 | 数字化视频光盘机的只读存储器解码的虚拟现实游戏软件(已录制) | decoded virtual reality game software (recorded) |  |
+| 527 | 数字化视频光盘机的只读存储器解码的虚拟现实游戏软件(已录制) | recorded virtual reality game software for decoding DVD-ROMs |  |
 | 528 | 有关有形和虚拟空间、电子网络以及电子数据文档的进入控制软件 | software for controlling access to physical and virtual spaces, electronic networks, and electronic data documents |  |
 | 529 | 虚拟现实软件(已录制) | virtual reality software (recorded) |  |
 | 530 | 提供虚拟机和虚拟机映像数据库的计算机软件 | computer software for providing virtual machines and virtual machine image databases |  |
 | 531 | 指纹成像仪 | fingerprint imagers |  |
 | 532 | 软盘 | floppy disks | 090534 |
-| 533 | 用于建立、促进及管理远距电脑、区域网络、虚拟私人网络、广域网络及全球电脑网络安全远距存取及通信的计算机硬件 | computer hardware for establishing, promoting, and managing remote computer, local area network, virtual private network, wide area network, and global computer network security, remote access, and communication |  |
-| 534 | IC卡 | ic cards |  |
+| 533 | 用于建立、促进及管理远距电脑、区域网络、虚拟私人网络、广域网络及全球电脑网络安全远距存取及通信的计算机硬件 | computer hardware for establishing, facilitating and managing secure remote access to and communications with remote computers, local area networks, virtual private networks, wide area networks and global computer networks |  |
+| 534 | IC卡 | IC cards |  |
 | 535 | 已编码的身份识别卡 | encoded identification cards |  |
 | 536 | 可下载的手机铃音 | downloadable ring tones for mobile telephones | 090694 |
 | 537 | 虚拟专用网操作软件(已录制) | virtual private network operating software (recorded) |  |
 | 538 | 便携式电脑专用表面保护膜 | special protective films for portable computers |  |
 | 539 | 水下用计算机 | underwater computers |  |
-| 540 | 闪存卡读卡器 | flash card readers |  |
+| 540 | 闪存卡读卡器 | flash memory card readers |  |
 | 541 | 与计算机连用的存储器 | memory for use with computers |  |
 | 542 | 用于远程检索计算机和计算机网络内容的计算机程序 | computer programs for remotely retrieving content from computers and computer networks |  |
 | 543 | 数字化输入输出扫描仪 | digital input-output scanners |  |
@@ -609,23 +611,23 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 556 | 空白光盘 | blank optical discs |  |
 | 557 | 照片打印机 | photo printers |  |
 | 558 | 提供在三维虚拟环境中对多重对象的描述以便利数字内容导航的计算机软件(录制好的计算机程序) | computer software (recorded) for providing descriptions of multiple objects in three-dimensional virtual environments to facilitate digital content navigation |  |
-| 559 | 编码和解码装置 | encryption and decryption devices |  |
+| 559 | 编码和解码装置 | encoding and decoding devices |  |
 | 560 | 虚拟现实系统用计算机硬件 | computer hardware for virtual reality systems |  |
 | 561 | 用于建立虚拟专用网络的计算机软件 | computer software for establishing virtual private networks |  |
 | 562 | 计算机用曲面监视器 | curved monitors for computers |  |
 | 563 | 用于虚拟现实游戏的计算机软件 | computer software for virtual reality games |  |
 | 564 | 收据打印机 | receipt printer |  |
 | 565 | 电视电脑一体机 | all-in-one TV and computer device |  |
-| 566 | 机器视觉深度学习软件 | machine vision deep learning software |  |
+| 566 | 机器视觉深度学习软件 | deep learning software for machine vision |  |
 | 567 | 光学阅读机 | optical reader |  |
 | 568 | 动态随机存取存储器（DRAM） | dynamic random access memory (DRAM) |  |
-| 569 | 人工智能眼镜 | artificial intelligence glasses |  |
+| 569 | 人工智能眼镜 | AI-powered glasses |  |
 | 570 | 超导量子计算原型机 | superconducting quantum computing prototypes |  |
 | 571 | 可下载的电子游戏程序 | downloadable electronic game programs |  |
 | 572 | 计算机外围设备 | computer peripheral devices | 090590 |
 | 573 | 用于通过全球卫星系统对虚拟环境中对二维和三维的移动物体进行实时综合处理的计算机软件 | computer software for real-time comprehensive processing of two- and three-dimensional moving objects in virtual environments via global satellite systems |  |
 | 574 | 可下载的打印字体 | downloadable print fonts |  |
-| 575 | 可刻录的空白DVD盘 | recordable blank DVD discs |  |
+| 575 | 可刻录的空白DVD盘 | blank recordable DVDs |  |
 | 576 | 通讯设备用虚拟现实电子游戏软件 | virtual reality electronic game software for communication devices |  |
 | 577 | 便携式打印机 | portable printers |  |
 | 578 | 中央处理器用散热器 | heat sinks for central processing units |  |
@@ -636,10 +638,10 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 583 | 便携式计算机用套 | sleeves for laptops | 090710 |
 | 584 | 编辑图像、声音和视频用计算机程序 | computer programs for editing images, sounds, and videos |  |
 | 585 | 计算机的备份驱动器 | backup drives for computers |  |
-| 586 | 空白CD盘 | blank CD discs |  |
+| 586 | 空白CD盘 | blank CDs |  |
 | 587 | 空白计算机光盘 | blank computer optical discs |  |
 | 588 | 虚拟现实模拟器用软件 | software for virtual reality simulators |  |
-| 589 | 空白磁盘 | blank disks |  |
+| 589 | 空白磁盘 | blank magnetic disks |  |
 | 590 | 用于计算机网络虚拟基础结构管理的计算机软件,即对配置性能的变化,配置的变化,重要事件以及性能数据进行检验,分析以及报告的软件 | computer software for managing virtual computer network infrastructures, namely software for testing, analyzing, and reporting on changes in configuration performance, configuration changes, important events, and performance data |  |
 | 591 | 用于开发虚拟个人网络的计算机软件 | computer software for developing virtual personal networks |  |
 | 592 | 数据压缩软件 | data compression software |  |
@@ -649,17 +651,20 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 596 | 半导体存储单元 | semiconductor storage units |  |
 | 597 | 用于电子商务和电子贸易,对电子商务系统进行管理和开发,并能创建及支持虚拟企业的软件(已录制) | software for e-commerce and e-trade, managing and developing e-commerce systems, and creating and supporting virtual enterprises (recorded) |  |
 | 598 | 可从全球计算机网络下载的计算机游戏软件 | computer game software downloadable from global computer networks |  |
-| 599 | 图形加速器 | graphic accelerators |  |
+| 599 | 图形加速器 | graphics accelerators |  |
 | 600 | 提供虚拟化技术的计算机软件(已录制) | computer software for providing virtualization technology (recorded) |  |
 | 601 | 加密用计算机软件 | encryption software |  |
 | 602 | 可下载的视频游戏软件 | downloadable video game software |  |
-| 603 | 用户认证用硬件形式安全令牌 | security token hardware for user authentication | 090755 |
+| 603 | 用户认证用硬件形式安全令牌 | hardware security tokens for user authentication | 090755 |
 | 604 | 光栅图像处理器 | raster image processors |  |
 | 605 | 电子个人记事本 | electronic personal notebooks |  |
 | 606 | 电子计算器 | electronic calculators |  |
 | 607 | 平板电脑 | tablet computers | 090724 |
+| 608 | 可下载的播客文件 | downloadable podcast files | 090966 |
 
 ### 0902 — 记录、记数检测器
+
+[Browse group 0902 and check cross-search notes](https://china-trademark.net/classification/0902.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -679,10 +684,10 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 14 | 停车计时器 | parking meters | 090383 |
 | 15 | 电子收款机用抽拉舱(装钱币用) | pull-out coin compartments for electronic cash registers |  |
 | 16 | 燃油加油机的室外电子自动收款机(安装于燃油加油机上或独立安装) | outdoor electronic automatic payment terminals for fuel dispensers (mounted on the dispenser or installed separately) |  |
-| 17 | 假币检测器 | banknote detector |  |
+| 17 | 假币检测器 | counterfeit currency detectors |  |
 | 18 | 投票机 | voting machines | 090499 |
 | 19 | 兑换货币用自助取款机（ATM） | automated teller machines (ATM) for currency exchange |  |
-| 20 | 货币汇兑电子换算器 | electronic currency exchange converter |  |
+| 20 | 货币汇兑电子换算器 | electronic currency converters |  |
 | 21 | 硬币点数和分拣机 | coin counting and sorting machines |  |
 | 22 | 生物识别扫描仪 | biometric scanner |  |
 | 23 | 生物识别视网膜扫描仪 | biometric retinal scanner |  |
@@ -692,7 +697,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 27 | 现金收款机 | cash register |  |
 | 28 | 生物特征识别扫描仪 | biometric scanners | 090952 |
 | 29 | 销售点终端收款机 | point-of-sale terminal cash register |  |
-| 30 | 电子计分器 | electronic scoreboard | C090009 |
+| 30 | 电子计分器 | electronic scorekeepers | C090009 |
 | 31 | 电子记事器 | electronic agendas | 090628 |
 | 32 | 投币计数启动设备用机械装置 | mechanisms for counter-operated apparatus | 090064 |
 | 33 | 高速公路收费用电子终端设备 | electronic terminal equipment for highway toll collection |  |
@@ -700,7 +705,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 35 | 硬币检测机 | coin detection machine |  |
 | 36 | 口述听写机 | dictating machines | 090188 |
 | 37 | 煮蛋计时器（沙漏） | egg timers [sandglasses] | 090683 |
-| 38 | 旋转计数器 | rotating counter |  |
+| 38 | 旋转计数器 | revolution counters |  |
 | 39 | 数量显示器 | quantity indicators | 090301 |
 | 40 | 电子收款机键盘 | electronic cash register keyboard |  |
 | 41 | 投币启动设备用机械装置 | mechanisms for coin-operated apparatus | 090063 |
@@ -719,36 +724,38 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 54 | 沙漏（时间记录装置） | hourglass (time-recording device) |  |
 | 55 | 非电厨房定时器 | non-electric kitchen timer |  |
 | 56 | 信用卡终端机 | credit card terminals | 090843 |
-| 57 | 验钞机 | counterfeit coin detectors | 090173 |
+| 57 | 验钞机 | banknote authenticators | 090173 |
 | 58 | 厨房用电子计时器 | electronic timer for the kitchen |  |
 | 59 | 支票证明机 | check verification machine | C090007 |
 | 60 | 计时器（时间记录装置） | chronographs [time recording apparatus] | 090586 |
-| 61 | 验手纹机 | fingerprint verification machine | C090010 |
+| 61 | 验手纹机 | palm print verification devices | C090010 |
 | 62 | 现金自动分拣计数机 | cash sorting and counting machines |  |
 | 63 | 货币识别机 | currency recognition machines |  |
-| 64 | 沙漏 | egg timers [sandglasses] | 090683 |
-| 65 | 验钞仪 | banknote counters |  |
+| 64 | 沙漏 | hourglasses | 090683 |
+| 65 | 验钞仪 | banknote detectors |  |
 | 66 | POS机 | point-of-sale [POS] terminals | 090924 |
 | 67 | 发动机工作小时表 | engine operating hours counters |  |
 | 68 | 支票记录机 | check recording machine | C090006 |
 | 69 | 无线收款机 | wireless cash registers |  |
 | 70 | 全息图 | holograms | 090291 |
-| 71 | 宠物用计步器 | pet activity trackers |  |
+| 71 | 宠物用计步器 | pedometers for pets |  |
 
 ### 0903 — 其他办公用机械（不包括打字机、誉写机、油印机）
+
+[Browse group 0903 and check cross-search notes](https://china-trademark.net/classification/0903.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 绘图机 | plotters | 090596 |
 | 2 | 晒蓝图设备 | blueprint apparatus | 090106 |
-| 3 | 数字绘图机 | digital drawing machine |  |
+| 3 | 数字绘图机 | digital plotters |  |
 | 4 | 复印设备 | copying equipment |  |
 | 5 | 复印机 | copier |  |
 | 6 | 制蓝图机 | blueprint machine |  |
 | 7 | 传真机用未填充墨盒 | unfilled ink cartridges for fax machines |  |
 | 8 | 传真机用未填充鼓粉盒 | unfilled toner cartridges for fax machines |  |
 | 9 | 静电复印机 | electrostatic copier |  |
-| 10 | XY绘图机 | xy plotter |  |
+| 10 | XY绘图机 | XY plotters |  |
 | 11 | 考勤钟（时间记录装置） | time clocks [time recording devices] | 090649 |
 | 12 | 电传打字机 | teleprinters | 090464 |
 | 13 | 传真装置 | fax machine |  |
@@ -764,16 +771,18 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 23 | 电传真设备 | phototelegraphy apparatus | 090394 |
 | 24 | 数字彩色复印机 | digital color copier |  |
 | 25 | 复印机（照相、静电、热） | photocopiers [photographic, electrostatic, thermic] | 090154 |
-| 26 | 电子绘图机 | electronic drawing machine |  |
+| 26 | 电子绘图机 | electronic plotters |  |
 | 27 | 热敏复印机 | thermal copier |  |
 | 28 | 复印机用未填充的墨盒 | unfilled ink cartridges for copiers |  |
 | 29 | 带指纹识别的计算机化考勤钟 | computerized attendance clock with fingerprint recognition |  |
-| 30 | 考勤机 | attendance check machine | C090011 |
+| 30 | 考勤机 | time and attendance recorders | C090011 |
 | 31 | 便携式传真机 | portable fax machine |  |
-| 32 | 办公室用打卡机 | punched card machines for offices | 090097 |
+| 32 | 办公室用打卡机 | time clocks for office use |  |
 | 33 | 传真设备 | fax equipment |  |
 
 ### 0904 — 衡器
+
+[Browse group 0904 and check cross-search notes](https://china-trademark.net/classification/0904.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -786,7 +795,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 7 | 厨房用电子称重秤 | electronic weighing scale for use in the kitchen |  |
 | 8 | 便携式数字电子秤 | portable digital electronic scales |  |
 | 9 | 手提式电子秤 | portable electronic scale |  |
-| 10 | 语音秤 | voice scale |  |
+| 10 | 语音秤 | talking scales |  |
 | 11 | 秤用砝码 | weights for use in weighing scales |  |
 | 12 | 测试砝码 | testing weights |  |
 | 13 | 天平（杆秤） | balances [steelyards] | 090433 |
@@ -794,7 +803,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 15 | 厨房用电子秤 | electronic scale for use in the kitchen |  |
 | 16 | 数字称量勺 | digital weighing spoon |  |
 | 17 | 行李箱用便携式数字秤 | portable digital scales for luggage |  |
-| 18 | 家用体脂秤 | home use body fat scale |  |
+| 18 | 家用体脂秤 | body fat scales for household use |  |
 | 19 | 地秤 | weighbridges | 090081 |
 | 20 | 自动计量器 | automatic meter | C090013 |
 | 21 | 信件磅秤 | letter scales | 090325 |
@@ -805,9 +814,11 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 26 | 冷媒秤 | refrigerant scale |  |
 | 27 | 精密天平 | precision balances | 090489 |
 | 28 | 砝码 | weights | 090403 |
-| 29 | 电子体重秤 | electronic weight scale |  |
+| 29 | 电子体重秤 | electronic body weight scales |  |
 
 ### 0905 — 量具
+
+[Browse group 0905 and check cross-search notes](https://china-trademark.net/classification/0905.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -816,7 +827,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 3 | 长度测量仪 | length measuring instrument |  |
 | 4 | 测量卷尺 | measuring tape |  |
 | 5 | 测量用链 | surveying chains | 090056 |
-| 6 | 码尺 | measuring ruler |  |
+| 6 | 码尺 | yardsticks |  |
 | 7 | 齿轮测量工具 | gear measuring tools | C090019 |
 | 8 | 测微规 | micrometers | 090379 |
 | 9 | 角规 | protractor |  |
@@ -830,7 +841,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 17 | 超声波测厚仪 | ultrasonic thickness gauge |  |
 | 18 | 尺（量器） | rulers [measuring instruments] | 090284 |
 | 19 | 划线规（木工） | marking gauges [joinery] | 090490 |
-| 20 | 过端环规 | end-ring gauge |  |
+| 20 | 过端环规 | go ring gauges |  |
 | 21 | 刻度尺 | rules [measuring instruments] | 090349 |
 | 22 | 木工尺 | carpenters' rules | 090343 |
 | 23 | 千分尺 | micrometers | 090379 |
@@ -841,7 +852,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 28 | 长度测量仪器 | length measuring instruments |  |
 | 29 | 分样筛 | sample sieve | C090021 |
 | 30 | 量尺 | measuring tape |  |
-| 31 | 关节角度测量尺 | joint angle measuring ruler |  |
+| 31 | 关节角度测量尺 | goniometers for measuring joint angles |  |
 | 32 | 螺旋测微器 | micrometer | C090016 |
 | 33 | 测量卡尺 | measuring caliper |  |
 | 34 | 测量皮厚度的仪器 | apparatus for measuring the thickness of skins | 090386 |
@@ -852,27 +863,29 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 39 | 测量用直角尺 | square rulers for measuring | 090785 |
 | 40 | 测量用圆规 | compasses for measuring | 090200 |
 | 41 | 木工用划线规 | marking gauges for woodworking |  |
-| 42 | 运载工具用量油尺 | fuel gauge for transportation vehicles |  |
-| 43 | 量规（通端或止端） | gauge (through gauge or stop gauge) |  |
+| 42 | 运载工具用量油尺 | oil dipsticks for vehicles |  |
+| 43 | 量规（通端或止端） | go or no-go gauges |  |
 | 44 | 电子游标卡尺 | electronic vernier caliper |  |
 | 45 | 卡规 | snap gauge |  |
 | 46 | 量规 | gauge | C090014 |
 | 47 | 木工用折叠尺 | folding ruler for carpentry |  |
 | 48 | 分角规 | protractor |  |
 | 49 | 裁缝用尺 | dressmakers' measures | 090169 |
-| 50 | 游标卡尺 | slide calipers | 090104 |
+| 50 | 游标卡尺 | vernier calipers | 090104 |
 | 51 | 游标 | verniers | 090494 |
 | 52 | 校准口径圈 | calibrating rings | 090040 |
 | 53 | 圆规（测量仪器） | compass (measuring instrument) |  |
-| 54 | 刀具测量工具 | tool measurement tools | C090020 |
+| 54 | 刀具测量工具 | instruments for measuring cutting tools | C090020 |
 
 ### 0906 — 信号器具
+
+[Browse group 0906 and check cross-search notes](https://china-trademark.net/classification/0906.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 警灯 | police lights |  |
 | 2 | 导航浮标 | navigation buoys |  |
-| 3 | 车辆应急警示灯条 | vehicle emergency warning lights |  |
+| 3 | 车辆应急警示灯条 | emergency warning light bars for vehicles |  |
 | 4 | 防交通事故用穿戴式反射盘 | wearable reflective discs for preventing traffic accidents |  |
 | 5 | 信号灯 | signal lanterns | 090322 |
 | 6 | 车辆故障警告三角牌 | vehicle breakdown warning triangles | 090446 |
@@ -880,8 +893,8 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 8 | 信号浮标 | signalling buoys | 090518 |
 | 9 | 警告三角牌 | warning triangles |  |
 | 10 | 电子公告牌 | electronic notice boards | 090643 |
-| 11 | 指示灯（电信设备用） | indicators (for telecommunications equipment) |  |
-| 12 | 发光式电子指示器 | light-emitting electronic pointers | 090679 |
+| 11 | 指示灯（电信设备用） | indicator lights for telecommunications equipment |  |
+| 12 | 发光式电子指示器 | luminous electronic indicators | 090679 |
 | 13 | 灯箱 | light boxes | C090025 |
 | 14 | 行人交通信号灯 | traffic signals for pedestrians | 090941 |
 | 15 | 交通镜 | traffic mirrors | 090954 |
@@ -891,10 +904,10 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 19 | 夜明或机械信号标志 | signals, luminous or mechanical | 090434 |
 | 20 | 闪光灯标（信号灯） | flashing light markers (signal lights) |  |
 | 21 | 救援激光信号灯 | rescue laser signalling flares | 090809 |
-| 22 | 防交通事故用穿戴式反射用品 | reflective articles for wear, for the prevention of accidents | 090003 |
+| 22 | 防交通事故用穿戴式反射用品 | wearable reflective articles for preventing traffic accidents | 090003 |
 | 23 | 车辆故障警告灯 | vehicle malfunction warning lights |  |
 | 24 | 信号铃 | signal bells | 090127 |
-| 25 | 航行用信号装置 | naval signalling apparatus | 090357 |
+| 25 | 航行用信号装置 | signalling apparatus for navigation | 090357 |
 | 26 | 发光安全标志 | safety signs [luminous] | 090865 |
 | 27 | 应急指示灯 | emergency indicator lights |  |
 | 28 | 机械式标志 | mechanical signs | 090234 |
@@ -903,22 +916,22 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 31 | 发光路牌 | luminous road signs |  |
 | 32 | 发光信号灯塔 | beacons, luminous | 090513 |
 | 33 | 非爆炸性、非烟火式救援信号弹 | rescue flares, non-explosive and non-pyrotechnic | 090830 |
-| 34 | 交通信号灯用反射镜 | reflection mirrors for traffic lights |  |
+| 34 | 交通信号灯用反射镜 | reflectors for traffic lights |  |
 | 35 | 运载工具故障警告灯 | vehicle malfunction warning light |  |
 | 36 | 发光安全信号灯塔 | luminous safety signal towers |  |
 | 37 | 安全或报警用发光信号灯塔 | luminous signal towers for safety or alerts |  |
 | 38 | 标记和信号用浮标 | buoys for marking and signaling |  |
-| 39 | 电信设备用指示灯 | LED indicators for telecommunications equipment |  |
+| 39 | 电信设备用指示灯 | indicator lights for telecommunications equipment |  |
 | 40 | 紧急报警灯 | emergency alarm light |  |
 | 41 | 反光标志 | reflective signs |  |
 | 42 | 信号哨子 | signalling whistles | 090445 |
 | 43 | 标记用浮标 | marking buoys | 090583 |
 | 44 | 路面嵌入式交通信号灯（信号设备） | embedded traffic lights (signaling devices) on the road surface |  |
 | 45 | 发光或机械信号板 | signalling panels, luminous or mechanical | 090380 |
-| 46 | 旋转式信号灯 | rotating traffic lights |  |
+| 46 | 旋转式信号灯 | rotating signal lights |  |
 | 47 | 机械路牌 | mechanical road signs |  |
 | 48 | 霓虹灯广告牌 | neon signs | 090330 |
-| 49 | 高速公路用锥形交通路标 | conical traffic signs for highways |  |
+| 49 | 高速公路用锥形交通路标 | traffic cones for highways |  |
 | 50 | 数字标牌 | digital signs | 090736 |
 | 51 | 霓虹灯 | neon lights | C090024 |
 | 52 | 发光的出口标志 | luminous exit sign |  |
@@ -926,7 +939,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 54 | 浮标 | buoy |  |
 | 55 | 交通信号灯装置 | traffic light installation |  |
 | 56 | 发光警示牌 | warning signs [luminous] | 090864 |
-| 57 | 非爆炸性烟雾信号 | fog signals, non-explosive | 090524 |
+| 57 | 非爆炸性烟雾信号 | non-explosive smoke signals | 090524 |
 | 58 | 工业信号塔灯 | industrial signal tower lights |  |
 | 59 | 信号塔灯 | signal tower lights |  |
 | 60 | 无线电浮标 | radio buoy |  |
@@ -934,14 +947,16 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 
 ### 0907 — 通讯导航设备
 
+[Browse group 0907 and check cross-search notes](https://china-trademark.net/classification/0907.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 罗兰远程无线电导航设备和装置 | roland remote radio navigation equipment and devices |  |
+| 1 | 罗兰远程无线电导航设备和装置 | LORAN long-range radio navigation apparatus and instruments |  |
 | 2 | 利用全球定位系统和蜂窝通信网络定位丢失物品用的电子设备 | electronic devices for locating lost items using GPS and cellular communication networks |  |
 | 3 | 电话机套 | telephone case | C090030 |
 | 4 | 计算机网络集线器 | computer network hub |  |
 | 5 | 智能手机用键盘套 | smartphone keyboard case |  |
-| 6 | 布莱尔盲文手机 | braille phone |  |
+| 6 | 布莱尔盲文手机 | Braille mobile phones |  |
 | 7 | 无线电收发机 | radio transceivers |  |
 | 8 | 智能手机用内置散热风扇 | built-in cooling fan for smartphones |  |
 | 9 | 天线 | aerials | 090045 |
@@ -962,17 +977,17 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 24 | 频率拓展器 | frequency extenders | 090907 |
 | 25 | 导弹预警系统 | missile warning systems | 090909 |
 | 26 | 自动电话拨号器 | automatic telephone dialers |  |
-| 27 | 手机专用支架 | mobile phone-specific stands |  |
+| 27 | 手机专用支架 | stands adapted for mobile phones |  |
 | 28 | USB无线路由器 | USB wireless routers |  |
 | 29 | 无线电信标设备及装置 | radio beacon equipment and devices |  |
 | 30 | 计算机网络桥接器 | computer network bridges |  |
 | 31 | 无线电发射机和接收机 | radio transmitters and receivers |  |
-| 32 | 以太网交换机 | ethernet switches |  |
+| 32 | 以太网交换机 | Ethernet switches |  |
 | 33 | 寻呼机 | pagers |  |
 | 34 | 家居智能型集线器 | home automation hubs | 090846 |
 | 35 | 可折叠智能手机 | foldable smartphones | 090854 |
-| 36 | 移动电话和智能手机专用支架 | mobile phone and smartphone-specific stands |  |
-| 37 | 移动电话和智能手机专用仪表板防滑垫 | anti-slip mats for mobile phones and smartphones' dashboards |  |
+| 36 | 移动电话和智能手机专用支架 | stands adapted for mobile phones and smartphones |  |
+| 37 | 移动电话和智能手机专用仪表板防滑垫 | non-slip dashboard mats adapted for mobile phones and smartphones |  |
 | 38 | 电话录音机 | telephone recorders |  |
 | 39 | 网络路由器 | network routers |  |
 | 40 | 运载工具用无线电设备 | vehicle radios | 090417 |
@@ -981,10 +996,10 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 43 | 声呐装置 | sonars | 090179 |
 | 44 | 汽车天线 | car antennas |  |
 | 45 | 无线电测向仪 | radio direction finders |  |
-| 46 | 以太网开关 | ethernet switches |  |
+| 46 | 以太网开关 | Ethernet switches |  |
 | 47 | 射频发射器 | RF transmitters |  |
 | 48 | 通信集线器 | communications hubs |  |
-| 49 | VOIP电话机 | voip telephones |  |
+| 49 | VOIP电话机 | VoIP telephones |  |
 | 50 | 微波天线 | microwave antennas |  |
 | 51 | 导航仪专用屏幕保护膜 | screen protectors for navigation devices |  |
 | 52 | 水听器 | hydrophones |  |
@@ -998,25 +1013,25 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 60 | 电报传送装置 | telegraph transmission devices |  |
 | 61 | 电话联接器 | telephone connectors |  |
 | 62 | 人工电报机 | manual telegraph machines |  |
-| 63 | 短距离无线电设备 | short-distance radio equipment |  |
+| 63 | 短距离无线电设备 | short-range radio equipment |  |
 | 64 | 公共广播系统 | public broadcasting system |  |
-| 65 | 公共电话机 | public telephone booths |  |
+| 65 | 公共电话机 | public telephones |  |
 | 66 | 带有放大器的雷达接收器 | radar receiver with an amplifier |  |
-| 67 | 电信用自动交换机 | automatic exchange machine for telephone calls |  |
+| 67 | 电信用自动交换机 | automatic switching equipment for telecommunications |  |
 | 68 | 内置传真装置的移动电话机 | mobile phone with a built-in fax machine |  |
-| 69 | 海上巡查雷达 | marine inspection radar |  |
+| 69 | 海上巡查雷达 | maritime surveillance radar |  |
 | 70 | 智能手机 | smartphones | 090719 |
 | 71 | 无线宽频无线电设备 | wireless broadband radio equipment |  |
 | 72 | 无线电接收机和发射机 | radio receivers and transmitters |  |
-| 73 | 成套电话器具 | complete telephone equipment |  |
-| 74 | 带有屏幕和键盘的成套电话器具 | complete telephone equipment with screens and keyboards |  |
+| 73 | 成套电话器具 | telephone sets |  |
+| 74 | 带有屏幕和键盘的成套电话器具 | telephone sets with screens and keyboards |  |
 | 75 | 网络电话机 | IP phones |  |
 | 76 | 卫星通信设备 | satellite communication equipment |  |
 | 77 | 无线电波发射天线 | radio wave transmission antennas |  |
 | 78 | 电话套 | telephone cases |  |
 | 79 | 通信传送设备 | communication transmission equipment |  |
 | 80 | 智能手机用保护壳 | protective cases for smartphones |  |
-| 81 | 航空用无线电通信机器和设备 | aviation wireless communication machines and equipment |  |
+| 81 | 航空用无线电通信机器和设备 | radio communication apparatus and equipment for aviation |  |
 | 82 | 首饰形式的通信设备 | telecommunication apparatus in the form of jewellery | 090805 |
 | 83 | 遥控用无线电接收机 | radio receivers for remote control |  |
 | 84 | 遥控用无线电发射机 | radio transmitters for remote control |  |
@@ -1028,7 +1043,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 90 | 包含时钟的无线电设备 | radio equipment with clocks |  |
 | 91 | USB集线器 | USB hubs |  |
 | 92 | 智能手机用壳 | cases for smartphones | 090741 |
-| 93 | 智能手机屏幕专用保护膜 | protective films adapted for smartphones | 090775 |
+| 93 | 智能手机屏幕专用保护膜 | protective films adapted for smartphone screens | 090775 |
 | 94 | 外接调制解调器 | external modems |  |
 | 95 | 手提电话 | mobile phones |  |
 | 96 | 智能家居集线器 | home automation hubs | 090846 |
@@ -1037,7 +1052,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 99 | 广域网（WAN）路由器 | wide area network (WAN) routers |  |
 | 100 | 远距离无线电导航仪器 | long-distance radio navigation instruments |  |
 | 101 | 手机插孔用防尘塞 | dustproof plugs for mobile phone jacks |  |
-| 102 | 基于openwire协议的传输设备 | transmission equipment based on the openwire protocol |  |
+| 102 | 基于openwire协议的传输设备 | transmission equipment using the OpenWire protocol |  |
 | 103 | 卫星通信终端 | satellite communication terminals |  |
 | 104 | 同声传译接收器 | simultaneous interpretation receivers |  |
 | 105 | 航空无线通讯机器和设备 | aviation wireless communication machines and equipment |  |
@@ -1054,7 +1069,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 116 | 手机带 | straps for mobile telephones | 090703 |
 | 117 | 移动电话用屏幕保护膜 | screen protective film for mobile phones |  |
 | 118 | 电子导航和定位用设备和仪器 | equipment and instruments for electronic navigation and positioning |  |
-| 119 | 无线电和电视设备用中继器 | relays for radio and television equipment |  |
+| 119 | 无线电和电视设备用中继器 | repeaters for radio and television equipment |  |
 | 120 | 雷达反射器 | radar reflector |  |
 | 121 | 智能手机或相机用自拍单脚架 | selfie monopod for smartphones or cameras |  |
 | 122 | 光接收机 | optical receiver |  |
@@ -1081,11 +1096,11 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 143 | 可视电话 | video telephones | 090653 |
 | 144 | 电话话筒 | telephone transmitters | 090473 |
 | 145 | 电传中断器 | telerupters | 090474 |
-| 146 | 板状天线 | plate-shaped antenna |  |
+| 146 | 板状天线 | panel antennas |  |
 | 147 | 无线发射器和接收器 | wireless transmitter and receiver |  |
 | 148 | 全球定位系统接收器 | GPS receivers |  |
 | 149 | 无线电信号调谐器 | radio signal tuner |  |
-| 150 | 圆盘式卫星电视天线 | disc-shaped satellite TV antenna |  |
+| 150 | 圆盘式卫星电视天线 | satellite television dishes |  |
 | 151 | 天线合路器 | antenna combiner |  |
 | 152 | GPS导航设备 | GPS navigation device |  |
 | 153 | 手机挂绳 | lanyards for mobile telephones | 090920 |
@@ -1099,15 +1114,15 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 161 | 步话机 | walkie-talkies | 090677 |
 | 162 | 无线局域网控制器 | wireless local area network controller |  |
 | 163 | 有线电视发射器 | cable TV transmitter |  |
-| 164 | 车载手机支架 | in-car telephone handset cradles | 090882 |
+| 164 | 车载手机支架 | in-car mobile phone holders | 090882 |
 | 165 | 无线电发射机 | radio transmitters |  |
-| 166 | 卫星传送用圆盘式卫星电视天线 | disc-shaped satellite TV antenna for satellite transmission |  |
+| 166 | 卫星传送用圆盘式卫星电视天线 | satellite TV dishes for satellite transmission |  |
 | 167 | 手机键盘 | mobile phone keyboard |  |
 | 168 | 穿戴式行动追踪器 | wearable activity trackers | 090737 |
 | 169 | 手机屏幕专用保护膜 | protective film specifically designed for mobile phone screens | C090138 |
 | 170 | 雷达干扰装置 | radar jamming device |  |
 | 171 | 电信多路复用器 | telecommunications multiplexer |  |
-| 172 | 含内部通信系统的电话机 | telephone with an internal communication system |  |
+| 172 | 含内部通信系统的电话机 | telephones with built-in intercoms |  |
 | 173 | 调制解调器 | modems | 090611 |
 | 174 | 汽车导航装置 | car navigation device |  |
 | 175 | 电视机天线 | TV antenna |  |
@@ -1131,7 +1146,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 193 | 发射器（电信） | transmitters [telecommunication] | 090488 |
 | 194 | 导航仪器 | navigational instruments | 090358 |
 | 195 | 电信交换机 | telecommunications switches |  |
-| 196 | 手机专用套 | mobile phone-specific cases |  |
+| 196 | 手机专用套 | cases adapted for mobile phones |  |
 | 197 | 电话答录机 | answering machines | 090629 |
 | 198 | 移动电话 | mobile telephones | 090734 |
 | 199 | 固定电话机 | fixed-line telephones |  |
@@ -1154,13 +1169,13 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 216 | 智能手机用稳定器 | gimbals for smartphones | 090922 |
 | 217 | 双向无线对讲机 | two-way wireless intercoms |  |
 | 218 | 手机和智能手机专用支架 | holders adapted for mobile telephones and smartphones | 090881 |
-| 219 | 手机和智能手机专用仪表板防滑垫 | dashboard mats adapted for holding mobile telephones and smartphones | 090896 |
+| 219 | 手机和智能手机专用仪表板防滑垫 | non-slip dashboard mats adapted for mobile phones and smartphones | 090896 |
 | 220 | 解复用器 | demultiplexers |  |
 | 221 | 免提扬声电话机 | hands-free speakerphones |  |
 | 222 | 自动电话交换机 | automatic telephone exchanges |  |
 | 223 | 电信发射器 | telecommunications transmitters |  |
-| 224 | 折叠屏智能手机 | foldable smartphones |  |
-| 225 | 手机便携套 | mobile phone portable case |  |
+| 224 | 折叠屏智能手机 | smartphones with foldable screens |  |
+| 225 | 手机便携套 | carrying cases for mobile phones |  |
 | 226 | 手机 | mobile telephones | 090734 |
 | 227 | 射频天线 | RF antenna |  |
 | 228 | 无线电话设备 | wireless telephone equipment |  |
@@ -1169,7 +1184,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 231 | 电报机（装置） | telegraphs [apparatus] | 090467 |
 | 232 | 无线路由器 | wireless routers |  |
 | 233 | 雷达显示器 | radar displays |  |
-| 234 | 防无线电干扰设备（电子） | anti-interference devices [electricity] | 090048 |
+| 234 | 防无线电干扰设备（电子） | electronic devices for suppressing radio interference | 090048 |
 | 235 | 网络通信设备 | network communication apparatus | C090125 |
 | 236 | 电子信号发射器 | transmitters of electronic signals | 090227 |
 | 237 | 运载工具用导航仪器（随载计算机） | navigation apparatus for vehicles [on-board computers] | 090659 |
@@ -1186,6 +1201,8 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 
 ### 0908 — 音像设备
 
+[Browse group 0908 and check cross-search notes](https://china-trademark.net/classification/0908.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 扬声器 | loudspeakers | 090190 |
@@ -1196,52 +1213,52 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 6 | 已录制的数字视频光盘 | pre-recorded digital video discs |  |
 | 7 | 延时混响器 | reverb and delay unit | C090035 |
 | 8 | 录音载体 | sound recording carriers | 090111 |
-| 9 | 磁带录放机 | tape recorders |  |
+| 9 | 磁带录放机 | audio tape recorders and players |  |
 | 10 | 盒式录像带 | video cassettes | 090650 |
 | 11 | 电子图书阅读器用套 | cases for e-book readers |  |
 | 12 | 骨传导耳机 | bone conduction headphones |  |
 | 13 | 汽车用盲区摄像头 | blind-spot cameras for cars |  |
 | 14 | 虚拟镜子（交互式电子显示屏） | virtual mirrors [interactive electronic displays] | 090961 |
-| 15 | 磁头清洗装置 | head cleaning devices |  |
+| 15 | 磁头清洗装置 | magnetic head cleaners |  |
 | 16 | 空白录像带 | blank video tapes |  |
 | 17 | 视频混音台 | video mixing consoles |  |
-| 18 | 空白盒式录音磁带 | blank cassette tapes |  |
+| 18 | 空白盒式录音磁带 | blank audio cassettes |  |
 | 19 | 便携式媒体播放器用保护套 | protective cases for portable media players |  |
 | 20 | 扬声器箱 | speaker enclosures |  |
-| 21 | 投币式自动点唱机 | juke boxes, musical | 090062 |
+| 21 | 投币式自动点唱机 | coin-operated jukeboxes | 090062 |
 | 22 | 便携式音频播放器 | portable audio players |  |
 | 23 | MP3播放器专用表面保护膜 | surface protection films for MP3 players |  |
 | 24 | 录像带 | videotapes | 090495 |
 | 25 | 计算机用音频扬声器 | audio speakers for computers |  |
 | 26 | 视频处理器 | video processors |  |
 | 27 | 无线扬声器 | wireless speakers |  |
-| 28 | 视盘播放机 | disc players |  |
+| 28 | 视盘播放机 | video disc players |  |
 | 29 | 头戴式耳麦 | headsets | 090868 |
 | 30 | 预先录制的视频光盘 | pre-recorded video discs |  |
-| 31 | 学习机 | learning machine | C090128 |
-| 32 | 音乐光盘 | music cds |  |
+| 31 | 学习机 | electronic learning devices | C090128 |
+| 32 | 音乐光盘 | music CDs |  |
 | 33 | 头戴耳机 | headphones |  |
 | 34 | 声音传送装置 | sound transmitting apparatus | 090450 |
 | 35 | 辅助人类和供人娱乐用具有交流和学习功能的拟人机器人 | humanoid robots having communication and learning functions for assisting and entertaining people | 090908 |
 | 36 | 头戴式耳机 | headphones | 090671 |
 | 37 | 扬声器音箱 | cabinets for loudspeakers | 090087 |
-| 38 | 密纹唱片 | vinyl records |  |
+| 38 | 密纹唱片 | microgroove records |  |
 | 39 | 入耳式耳机 | in-ear headphones |  |
-| 40 | 录音机 | tape recorders | 090077 |
+| 40 | 录音机 | sound recorders | 090077 |
 | 41 | 网络摄像头 | webcams |  |
 | 42 | 便携式摄像机的防水罩 | waterproof covers for portable video cameras |  |
-| 43 | 空白盒式录像带 | blank cassette tapes |  |
+| 43 | 空白盒式录像带 | blank video cassettes |  |
 | 44 | 数码录像机 | digital video recorders |  |
 | 45 | 电子监控装置 | electronic surveillance devices |  |
 | 46 | 电视摄像机 | TV camera | C090033 |
 | 47 | 车载电视 | in-car televisions |  |
 | 48 | 汽车音频扬声器 | car audio speakers |  |
 | 49 | 便携式多媒体播放器 | portable multimedia players |  |
-| 50 | 空白录音磁带 | blank recording tapes |  |
+| 50 | 空白录音磁带 | blank audio tapes |  |
 | 51 | 虚拟现实游戏用耳机 | headphones for virtual reality games |  |
 | 52 | 磁带录音机 | tape recorders |  |
 | 53 | 辅助人类和供人娱乐用具有交流和学习功能的类人机器人 | humanoid robots for communication and learning, designed to assist humans and provide entertainment |  |
-| 54 | 便携式声音复制设备 | portable sound recording devices |  |
+| 54 | 便携式声音复制设备 | portable sound reproduction equipment |  |
 | 55 | CD播放机 | compact disc players | 090632 |
 | 56 | 语音传输设备用个人头戴耳机 | personal headphones for voice transmission devices |  |
 | 57 | 音乐序列器设备 | music sequencer devices | 090940 |
@@ -1251,17 +1268,17 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 61 | 音频接口 | audio interfaces | 090769 |
 | 62 | 电视机解码器 | TV decoders |  |
 | 63 | 电视机 | television apparatus | 090468 |
-| 64 | 盒式磁带录像机 | vcrs |  |
+| 64 | 盒式磁带录像机 | video cassette recorders (VCRs) |  |
 | 65 | 声音复制装置 | sound reproduction apparatus | 090452 |
 | 66 | 磁带消磁装置 | demagnetizing apparatus for magnetic tapes | 090076 |
 | 67 | 数码摄像头 | digital cameras |  |
 | 68 | 音频视频转换器 | audio and video converter |  |
 | 69 | 磁带 | magnetic tapes | 090078 |
-| 70 | 光盘播放器 | CD player |  |
+| 70 | 光盘播放器 | optical disc players |  |
 | 71 | MP4播放器 | MP4 player |  |
 | 72 | 声音接收装置 | sound receiving device |  |
 | 73 | 吉他扩音器 | guitar amplifier |  |
-| 74 | 视频监控器 | cctv cameras |  |
+| 74 | 视频监控器 | video monitors |  |
 | 75 | 磁带清洁器 | tape cleaners |  |
 | 76 | 车载录像机 | car video recorders |  |
 | 77 | 便携式收音机 | portable radios |  |
@@ -1271,11 +1288,11 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 81 | 声音传送装置用话筒挑杆 | microphone boom for sound transmission devices |  |
 | 82 | 均衡器（音频设备） | equalizer (audio equipment) |  |
 | 83 | 无线宽频收音机 | wireless broadband radio |  |
-| 84 | 录音带 | sound recording strips | 090231 |
+| 84 | 录音带 | audio tapes | 090231 |
 | 85 | 重低音音箱 | subwoofer |  |
 | 86 | 立体声调谐器 | stereo tuner |  |
 | 87 | 录像机 | video recorders | 090536 |
-| 88 | 闭路电视摄像机 | cctv cameras |  |
+| 88 | 闭路电视摄像机 | closed-circuit television cameras |  |
 | 89 | 网络摄像机 | network camera |  |
 | 90 | MP3播放器专用屏幕保护膜 | screen protector specifically designed for MP3 players |  |
 | 91 | 麦克风支架 | microphone stand |  |
@@ -1290,15 +1307,15 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 100 | 可视婴儿监控器 | video baby monitors | 090722 |
 | 101 | 电唱机速度调节器 | speed regulators for record players | 090486 |
 | 102 | MP3播放器 | MP3 player |  |
-| 103 | 便携式收录机 | personal stereos | 090663 |
+| 103 | 便携式收录机 | portable radio cassette recorders | 090663 |
 | 104 | 移动电话用头戴式耳机 | headset for mobile phones |  |
 | 105 | 带内置放大器的扬声器 | speaker with a built-in amplifier |  |
-| 106 | 条形音箱 | bar speakers |  |
+| 106 | 条形音箱 | soundbars |  |
 | 107 | 头戴式视频显示器 | head-mounted video display |  |
 | 108 | 唱机的拾音器支臂 | tone arms for record players | 090095 |
-| 109 | 拾音器 | microphone | C090038 |
+| 109 | 拾音器 | audio pickups | C090038 |
 | 110 | 数码相框 | digital photo frames | 090711 |
-| 111 | 闭路电视摄像机用镜头 | cctv camera lenses |  |
+| 111 | 闭路电视摄像机用镜头 | CCTV camera lenses |  |
 | 112 | 混音控制台 | mixing console |  |
 | 113 | 卡拉OK机 | karaoke machine |  |
 | 114 | 耳机盒 | headphone case |  |
@@ -1309,7 +1326,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 119 | 计算机用自动电唱机 | juke boxes for computers | 090604 |
 | 120 | 机顶盒 | set-top box | C090144 |
 | 121 | 唱片 | phonograph records | 090016 |
-| 122 | 自动电唱机 | automatic turntable |  |
+| 122 | 自动电唱机 | automatic record players |  |
 | 123 | 留声机 | gramophone |  |
 | 124 | 与计算机连用的头戴耳机 | headset for use with a computer |  |
 | 125 | 数字音频播放器 | digital audio player |  |
@@ -1321,20 +1338,20 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 131 | 高清电视机 | high-definition television |  |
 | 132 | 手机摄像头 | cell phone camera |  |
 | 133 | 图像增强器 | image enhancer |  |
-| 134 | 预先录制好的音乐DVD盘 | pre-recorded music DVD disc |  |
+| 134 | 预先录制好的音乐DVD盘 | pre-recorded music DVDs |  |
 | 135 | 唱片清洁装置 | cleaning apparatus for phonograph records | 090230 |
 | 136 | 摄像机 | camcorders | 090630 |
 | 137 | 增强现实眼镜 | augmented reality glasses |  |
 | 138 | 与计算机连用的CD播放器 | CD player for use with a computer |  |
 | 139 | 音乐耳机 | music headphones |  |
 | 140 | 虚拟现实设备 | virtual reality devices |  |
-| 141 | 半导体收音机 | semiconductor radio | C090124 |
+| 141 | 半导体收音机 | transistor radios | C090124 |
 | 142 | 虚拟现实控制器 | virtual reality controllers | 090930 |
 | 143 | CD录制机 | CD recorder |  |
 | 144 | 盒式录音机 | cassette recorder |  |
 | 145 | 录像机用磁头清洗带 | video recorder magnetic head cleaning tape |  |
 | 146 | 电视机用投币启动机械装置 | coin-operated mechanisms for television sets | 090340 |
-| 147 | 视频混合器 | video mixing desks | 090915 |
+| 147 | 视频混合器 | video mixers | 090915 |
 | 148 | 电视电脑一体机 | all-in-one TV and computer device |  |
 | 149 | 智能手机用无线耳机 | wireless headphones for smartphones |  |
 | 150 | 智能电视机 | smart TV |  |
@@ -1345,30 +1362,30 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 155 | 哇音踏板 | wah-wah pedals | 090811 |
 | 156 | 耳机用耳垫 | ear pads for headphones | 090818 |
 | 157 | 扩音器 | megaphones | 090341 |
-| 158 | 内置盒式录像机的便携式摄像机 | portable video camera with a built-in vcr |  |
+| 158 | 内置盒式录像机的便携式摄像机 | portable video cameras with built-in video cassette recorders |  |
 | 159 | 电及电子视频监控设备 | electric and electronic video surveillance equipment |  |
 | 160 | 抹音磁头 | erase head |  |
 | 161 | 配有集成放大器的混音器 | mixer equipped with an integrated amplifier |  |
 | 162 | 声音信息的无线传送装置 | wireless transmission device for audio information |  |
 | 163 | 与语音传输设备连用的个人耳机 | personal headset for use with voice transmission devices |  |
-| 164 | 监视和检查核电站设备用摄像机 | cctv cameras for monitoring and inspecting equipment in nuclear power stations |  |
+| 164 | 监视和检查核电站设备用摄像机 | cameras for monitoring and inspecting equipment in nuclear power plants |  |
 | 165 | 移动电话用耳机 | headset for mobile phones |  |
-| 166 | 预录制的健身DVD盘 | pre-recorded fitness DVD disc |  |
+| 166 | 预录制的健身DVD盘 | pre-recorded fitness DVDs |  |
 | 167 | 电话用耳机 | headsets for telephones |  |
 | 168 | 预先录制好的音乐音频磁带 | pre-recorded music audio tapes |  |
-| 169 | 预先录制好的音乐录像带 | pre-recorded music video |  |
+| 169 | 预先录制好的音乐录像带 | pre-recorded music videotapes |  |
 | 170 | 预先录制好的音乐视频磁带 | pre-recorded music video tape |  |
 | 171 | 视频信号接收机 | video signal receiver |  |
 | 172 | 音频扬声器外壳 | audio speaker housing |  |
 | 173 | 放映用电视机 | TV for screenings |  |
-| 174 | 电视接收器（电视成套器具） | TV receiver (TV set-top box) |  |
-| 175 | 视频录制播放器 | video recording player |  |
+| 174 | 电视接收器（电视成套器具） | television receivers [television sets] |  |
+| 175 | 视频录制播放器 | video recorders and players |  |
 | 176 | 个人语音传输耳机 | personal voice transmission headphones |  |
 | 177 | 盒式磁带录音机 | cassette tape recorder |  |
 | 178 | 光盘（音像） | optical discs (audio-video) | C090039 |
 | 179 | 已录制的音频光盘 | recorded audio CD |  |
 | 180 | 薄膜式扬声器 | thin film speakers | 090857 |
-| 181 | 带扬声器的无线麦克风 | wireless speaker microphones | 090858 |
+| 181 | 带扬声器的无线麦克风 | wireless microphones with speakers | 090858 |
 | 182 | 视频游戏用头戴式耳麦 | headsets for playing video games | 090869 |
 | 183 | 作为音频接口的乐器数字接口控制器 | musical instrument digital interface controllers being audio interfaces | 090878 |
 | 184 | 吉他效果器踏板 | effects pedals for guitars | 090893 |
@@ -1378,17 +1395,17 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 188 | 盒式磁带播放机 | cassette players | 090631 |
 | 189 | CD播放器 | CD player |  |
 | 190 | 振动膜（音响） | diaphragms [acoustics] | 090182 |
-| 191 | 自动电唱机（音乐） | automatic turntable (music) |  |
+| 191 | 自动电唱机（音乐） | musical jukeboxes |  |
 | 192 | 摄像机用镜头 | camera lenses |  |
 | 193 | 音响设备 | audio equipment |  |
 | 194 | 自动广告机 | automatic advertising machine | C090034 |
 | 195 | 等离子电视 | plasma TV |  |
-| 196 | 话筒挑杆 | microphone pole |  |
+| 196 | 话筒挑杆 | microphone boom poles |  |
 | 197 | 通信设备用拾音器 | microphones for communication equipment |  |
 | 198 | 手提式扩音器 | portable loudspeakers |  |
 | 199 | 声音和图像载体用播放装置 | sound and image reproducing apparatus |  |
 | 200 | 声音和图像载体用录制装置 | sound and image recording apparatus |  |
-| 201 | 录有动画片的视频光盘 | video DVD containing animated cartoons |  |
+| 201 | 录有动画片的视频光盘 | video discs featuring animated cartoons |  |
 | 202 | 录有动画片的录像带 | videotape containing animated cartoons |  |
 | 203 | 运载工具用后视摄像头 | rearview cameras for vehicles | 090796 |
 | 204 | 音频接收器 | audio receiver |  |
@@ -1397,20 +1414,20 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 207 | 头戴式虚拟现实装置 | virtual reality headsets | 090776 |
 | 208 | 麦克风 | microphones | 090351 |
 | 209 | 便携式DVD播放机 | portable DVD player |  |
-| 210 | DVD盘刻录机 | DVD disc burner |  |
+| 210 | DVD盘刻录机 | DVD burners |  |
 | 211 | 通信设备用麦克风 | microphone for communication equipment |  |
-| 212 | 预录制的运动锻炼DVD盘 | pre-recorded exercise DVD disc |  |
-| 213 | 低音扬声器 | subwoofer |  |
+| 212 | 预录制的运动锻炼DVD盘 | pre-recorded exercise DVDs |  |
+| 213 | 低音扬声器 | woofers |  |
 | 214 | 车载磁带播放器 | in-car cassette player |  |
 | 215 | 远程通信设备用麦克风 | microphone for remote communication devices |  |
-| 216 | 声耦合装置 | sound coupling device |  |
+| 216 | 声耦合装置 | acoustic coupling devices |  |
 | 217 | 智能音箱 | smart speakers | 090849 |
 | 218 | 虚拟现实眼镜 | virtual reality glasses |  |
 | 219 | 户外监控摄像机 | outdoor surveillance cameras |  |
 | 220 | 数字多媒体广播电视机 | digital multimedia broadcasting television sets |  |
 | 221 | 电子音频设备减振器 | vibration dampers for electronic audio equipment |  |
 | 222 | 超高清电视机 | ultra-high definition television |  |
-| 223 | 影碟播放机 | DVD player |  |
+| 223 | 影碟播放机 | video disc players |  |
 | 224 | 耳机 | headphones | C090037 |
 | 225 | 便携式媒体播放机专用屏幕保护膜 | screen protector specifically designed for portable media players |  |
 | 226 | 电视显示器 | TV monitor |  |
@@ -1418,11 +1435,11 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 228 | 唱机针 | needles for record players | 090462 |
 | 229 | 便携式音箱 | portable speakers | 090889 |
 | 230 | 电唱机 | record players | 090192 |
-| 231 | 蓝牙耳机 | bluetooth headphones |  |
+| 231 | 蓝牙耳机 | Bluetooth headphones |  |
 | 232 | 机顶盒（数字信号接收器） | set-top box (digital signal receiver) |  |
 | 233 | 便携式盒式录像摄像机 | portable cassette video camera |  |
-| 234 | 无线电设备用布制滤音器 | fabric-made soundproofing filter for radio equipment |  |
-| 235 | 耳机插孔防尘塞 | headphone jack dustproof plug |  |
+| 234 | 无线电设备用布制滤音器 | fabric sound filters for radio equipment |  |
+| 235 | 耳机插孔防尘塞 | dust plugs for headphone jacks |  |
 | 236 | 扬声器用信号处理器 | signal processor for speakers |  |
 | 237 | 固态硬盘录像机 | solid-state drive video recorder |  |
 | 238 | 双路立体声录音麦克风 | two-channel stereo recording microphone |  |
@@ -1432,26 +1449,26 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 242 | 声导管 | acoustic conduits | 090015 |
 | 243 | 配音设备 | voiceover equipment |  |
 | 244 | 婴儿监控器 | baby monitors | 090721 |
-| 245 | 音乐CD盘 | music CD disc |  |
+| 245 | 音乐CD盘 | music CDs |  |
 | 246 | 工业用内窥镜摄像头 | industrial endoscope camera |  |
-| 247 | 电子教学学习机 | electronic teaching learning machines | C090129 |
+| 247 | 电子教学学习机 | electronic teaching and learning devices | C090129 |
 | 248 | 个人录像机 | personal video recorder |  |
 | 249 | 扬声器喇叭 | horns for loudspeakers | 090575 |
 | 250 | 便携式媒体播放器 | portable media players | 090702 |
 | 251 | 行车记录仪 | dashboard cameras | 090944 |
 | 252 | 混音器 | audio mixers | 090779 |
 | 253 | 壁挂式无线音箱 | wall-mounted wireless speakers |  |
-| 254 | 音频数字转换器 | audio digital converter |  |
+| 254 | 音频数字转换器 | audio digitisers |  |
 | 255 | 电视接收器（电视机） | television receiver (television set) |  |
 | 256 | 磁头清洗带 | head cleaning tapes [recording] | 090535 |
 | 257 | 等离子显示屏电视 | plasma display television |  |
 | 258 | 带有图书的电子发声装置 | electronic sound device with books | C090130 |
 | 259 | 掌上型电视 | handheld TV |  |
-| 260 | 数码录音器 | digital recorder |  |
+| 260 | 数码录音器 | digital audio recorders |  |
 | 261 | 环绕扬声器 | surround speakers |  |
 | 262 | 汽车扬声器 | car speakers |  |
 | 263 | 太阳能收音机 | solar-powered radio |  |
-| 264 | 已录制视频光盘 | recorded video dvds |  |
+| 264 | 已录制视频光盘 | prerecorded video discs |  |
 | 265 | DVD播放机 | DVD players | 090685 |
 | 266 | 运载工具用平视显示装置 | head-up display apparatus for vehicles | 090848 |
 | 267 | 穿戴式扬声器 | wearable speakers | 090852 |
@@ -1465,25 +1482,27 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 275 | 磁带录音机用空白磁带 | blank tapes for tape recorders |  |
 | 276 | 音乐磁带 | music tapes |  |
 | 277 | 磁带抹音器 | tape erasers |  |
-| 278 | 低音喇叭 | subwoofers | 090771 |
+| 278 | 低音喇叭 | woofers | 090771 |
 | 279 | 数字声音处理器 | digital audio processors |  |
-| 280 | 磁带录像机 | video recorders |  |
-| 281 | 无线蓝牙耳机 | wireless bluetooth headphones |  |
+| 280 | 磁带录像机 | video tape recorders |  |
+| 281 | 无线蓝牙耳机 | wireless Bluetooth headphones |  |
 | 282 | 视频游戏用头戴式虚拟现实装置 | virtual reality headsets for video games |  |
 | 283 | 手机用头戴式耳麦 | headsets for mobile phones |  |
 | 284 | 唱机用唱针 | needles for record players | 090462 |
-| 285 | 便携式摄像机用防水罩 | waterproof case for portable cameras |  |
+| 285 | 便携式摄像机用防水罩 | waterproof covers for portable video cameras |  |
 | 286 | 音频切换器 | audio switcher |  |
-| 287 | 活页式CD包 | loose-leaf CD package |  |
+| 287 | 活页式CD包 | loose-leaf CD binders |  |
 | 288 | 音频传送器 | audio transmitter |  |
 | 289 | 数码摄像机 | digital video camera |  |
 | 290 | 电话耳机 | telephone headset |  |
 
 ### 0909 — 摄影、电影用具及仪器
 
+[Browse group 0909 and check cross-search notes](https://china-trademark.net/classification/0909.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 照相机用快门线 | camera shutter cable |  |
+| 1 | 照相机用快门线 | shutter release cables for cameras |  |
 | 2 | 照相机用快门 | camera shutter |  |
 | 3 | 电影编辑机 | movie editing machine |  |
 | 4 | 液晶投影机 | LCD projector |  |
@@ -1494,7 +1513,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 9 | 照相取景器 | viewfinders, photographic | 090392 |
 | 10 | 照相机套 | camera case |  |
 | 11 | 干燥架（摄影） | drying racks [photography] | 090122 |
-| 12 | 相机镜头盖防丢扣 | anti-loss buckle for camera lens cover |  |
+| 12 | 相机镜头盖防丢扣 | camera lens cap keepers |  |
 | 13 | 红外照相机 | infrared camera |  |
 | 14 | 摄影用曝光表 | exposure meter for photography |  |
 | 15 | 热成像相机 | thermal imaging cameras | 090760 |
@@ -1503,7 +1522,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 18 | 赤道式望远镜 | equatorial telescope |  |
 | 19 | 影片录制装置 | movie recording device |  |
 | 20 | 影片复制装置 | movie copying device |  |
-| 21 | 影片接片机 | movie splicing machine |  |
+| 21 | 影片接片机 | film splicers |  |
 | 22 | 照片晒印用上光装置 | glazing apparatus for photographic prints | 090283 |
 | 23 | 数字投影仪 | digital projector |  |
 | 24 | 胶卷卷轴（照相） | spools [photography] | 090233 |
@@ -1517,9 +1536,9 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 32 | 快速成像相机 | instant cameras |  |
 | 33 | 35毫米照相机 | 35mm camera |  |
 | 34 | 摄影器具包 | photographic equipment bag | C090042 |
-| 35 | 平板相机 | flat camera |  |
+| 35 | 平板相机 | plate cameras |  |
 | 36 | 自动调焦投影仪 | autofocus projector |  |
-| 37 | 自动计时器（照相机用） | auto timer (for camera) |  |
+| 37 | 自动计时器（照相机用） | camera self-timers |  |
 | 38 | 幻灯片框架装置 | slide frame device |  |
 | 39 | 照相装置用曝光表 | exposure meter for photographic equipment |  |
 | 40 | 测距仪（照相机用） | rangefinder (for camera) |  |
@@ -1528,13 +1547,13 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 43 | 多帧大画幅相机 | multi-frame large-format camera |  |
 | 44 | 滤光镜（相机用） | filter (for camera) |  |
 | 45 | 透镜罩（相机用） | lens hood (for camera) |  |
-| 46 | 照相机漏光防护罩 | leakage protection cover for camera |  |
+| 46 | 照相机漏光防护罩 | lightproof covers for cameras |  |
 | 47 | 摄影器材用箱 | cases for photographic equipment |  |
 | 48 | 闪光灯（照相机用） | flash (for camera) |  |
 | 49 | 取景器（照相机用） | viewfinder (for camera) |  |
 | 50 | 工业用数码相机 | industrial digital camera |  |
 | 51 | 相机用倾斜头 | tilt head for camera |  |
-| 52 | 套片机 | enlarger | C090040 |
+| 52 | 套片机 | film conforming machines | C090040 |
 | 53 | 智能手机用闪光灯 | flash lamps for smartphones | 090855 |
 | 54 | 智能手机用环形自拍补光灯 | selfie ring lights for smartphones | 090861 |
 | 55 | 照相机（摄影） | cameras [photography] | 090184 |
@@ -1561,14 +1580,14 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 76 | 摄影投影机 | photography projector |  |
 | 77 | 随身照相机 | compact camera |  |
 | 78 | 全息投影仪 | holographic projection apparatus | 090925 |
-| 79 | 照相器材专用包 | camera equipment dedicated bag |  |
+| 79 | 照相器材专用包 | bags specially adapted for photographic equipment |  |
 | 80 | 摄影用闪光灯 | flash for photography |  |
 | 81 | 轮廓投影仪 | profile projector |  |
-| 82 | 显微照相机 | microscopic camera |  |
+| 82 | 显微照相机 | photomicrographic cameras |  |
 | 83 | 相机镜头 | camera lens |  |
 | 84 | 照相制版用屏 | screens for photoengraving | 090286 |
 | 85 | 暗室灯（摄影） | darkroom lamps [photography] | 090318 |
-| 86 | 数码单反相机 | dslr camera |  |
+| 86 | 数码单反相机 | digital single-lens reflex (DSLR) cameras |  |
 | 87 | 放大设备（摄影） | enlarging apparatus [photography] | 090021 |
 | 88 | 闪光灯泡（摄影） | flash-bulbs [photography] | 090206 |
 | 89 | 幻灯 | magic lanterns | 090321 |
@@ -1577,14 +1596,14 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 92 | 特制摄影设备和器具箱 | cases especially made for photographic apparatus and instruments | 090246 |
 | 93 | 电影剪辑机 | movie editing machine |  |
 | 94 | 测速仪（照相） | speed measuring apparatus [photography] | 090345 |
-| 95 | 照相机快门线（摄影） | shutter releases [photography] | 090174 |
-| 96 | 电影胶片显影机 | movie film developer |  |
+| 95 | 照相机快门线（摄影） | shutter release cables [photography] | 090174 |
+| 96 | 电影胶片显影机 | motion picture film developing machines |  |
 | 97 | 一次性照相机 | disposable camera |  |
 | 98 | 幻灯片用定中心设备 | centering apparatus for photographic transparencies | 090183 |
 | 99 | 冲洗盘（摄影） | washing trays [photography] | 090390 |
 | 100 | 数码照相机用稳定器 | gimbals for digital cameras | 090921 |
 | 101 | 相机镜头转接环 | camera lens adapter ring |  |
-| 102 | 微缩胶卷阅读器 | miniature film reader |  |
+| 102 | 微缩胶卷阅读器 | microfilm readers |  |
 | 103 | 相机镜头卡口 | camera lens mount |  |
 | 104 | 相机镜头转接器 | camera lens adapter |  |
 | 105 | 摄影用紫外线滤光镜 | filters for ultraviolet rays, for photography | 090574 |
@@ -1596,7 +1615,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 111 | 胶片切割装置 | film cutting apparatus | 090262 |
 | 112 | 电影胶片剪辑设备 | apparatus for editing cinematographic film | 090124 |
 | 113 | 电影机器和设备 | movie equipment and devices |  |
-| 114 | 安装聚光灯用电轨 | electrified rails for mounting spot lights | 090635 |
+| 114 | 安装聚光灯用电轨 | electrified tracks for mounting spotlights | 090635 |
 | 115 | 智能手机或相机用自拍单脚架 | selfie monopod for smartphones or cameras |  |
 | 116 | 照相机三脚架 | camera tripod |  |
 | 117 | 照相机遮光罩 | camera lens hood |  |
@@ -1604,11 +1623,11 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 119 | 视频投影机 | video projectors | 090840 |
 | 120 | 电影摄影机 | cinematographic cameras | 090107 |
 | 121 | 暗板托架（摄影） | carriers for dark plates [photography] | 090309 |
-| 122 | 闪光灯（摄影） | flashlights [photography] | 090639 |
+| 122 | 闪光灯（摄影） | photographic flash units | 090639 |
 | 123 | 摄影用反光镜 | reflector for photography |  |
 | 124 | 智能手机照相镜头 | smartphone camera lens |  |
 | 125 | 摄影用滤干器 | drainers for use in photography | 090212 |
-| 126 | 照相制版装置 | heliographic apparatus | 090290 |
+| 126 | 照相制版装置 | photographic platemaking apparatus | 090290 |
 | 127 | 暗室（摄影） | darkrooms [photography] | 090117 |
 | 128 | 自拍镜头 | selfie lenses | 090803 |
 | 129 | 曝光表（照度计） | exposure meters [light meters] | 090251 |
@@ -1628,6 +1647,8 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 143 | 自显影胶片照相机 | self-developing film camera |  |
 
 ### 0910 — 测量仪器仪表，实验室用器具，电测量仪器，科学仪器
+
+[Browse group 0910 and check cross-search notes](https://china-trademark.net/classification/0910.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -1654,7 +1675,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 21 | 丝径测量装置 | wire diameter measuring device |  |
 | 22 | 移动侦测器 | motion detector |  |
 | 23 | 实验室用液相色谱仪 | liquid chromatograph for laboratories |  |
-| 24 | 实验室用长颈瓶 | erlenmeyer flask for laboratories |  |
+| 24 | 实验室用长颈瓶 | long-necked laboratory flasks |  |
 | 25 | 地下管线探测仪 | underground pipeline detector |  |
 | 26 | 实验室用移液器吸头 | laboratory pipette tips |  |
 | 27 | DNA微阵列 | DNA microarray |  |
@@ -1662,9 +1683,9 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 29 | 空间氧气监测仪 | space oxygen monitor |  |
 | 30 | 车辆用超声波物体探测器 | ultrasonic object detector for vehicles |  |
 | 31 | 频率计 | frequency meters | 090268 |
-| 32 | 分度玻璃器皿 | measuring glassware | 090285 |
+| 32 | 分度玻璃器皿 | graduated glassware | 090285 |
 | 33 | 回旋加速器 | cyclotrons | 090172 |
-| 34 | 测量用激光器 | laser measuring device |  |
+| 34 | 测量用激光器 | lasers for measuring purposes |  |
 | 35 | 用于检测基因序列的实验室设备 | laboratory equipment for detecting gene sequences |  |
 | 36 | 非医用示温标签 | temperature indicator labels, not for medical purposes | 090716 |
 | 37 | 教学仪器 | teaching apparatus | 090440 |
@@ -1676,7 +1697,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 43 | 激光指示器 | laser pointer |  |
 | 44 | 不透明度监测器 | opacity monitors |  |
 | 45 | 精密测量仪器 | precision measuring apparatus | 090346 |
-| 46 | 升（量器） | litre (unit of volume) |  |
+| 46 | 升（量器） | one-litre measures |  |
 | 47 | 浓度计 | concentration meter |  |
 | 48 | X射线荧光分析仪 | X-ray fluorescence analyzer |  |
 | 49 | 漏水检测器 | water leak detectors |  |
@@ -1692,7 +1713,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 59 | 曲颈瓶 | retorts | 090157 |
 | 60 | 燃气泄漏探测器 | gas leak detectors |  |
 | 61 | 工业用内窥镜检查设备 | industrial endoscopic inspection equipment |  |
-| 62 | 示波器 | oscillographs | 090374 |
+| 62 | 示波器 | oscilloscopes | 090374 |
 | 63 | X光全身扫描安检仪 | X-ray full-body scanning security devices |  |
 | 64 | 二氧化碳探测器 | carbon dioxide detectors |  |
 | 65 | 实验室用玻璃搅拌棒 | laboratory glass stirring rods |  |
@@ -1705,7 +1726,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 72 | 实验室用玻璃干燥管 | glass drying tubes for laboratories |  |
 | 73 | 实验室用玻璃刻度吸管 | glass graduated pipettes for laboratories |  |
 | 74 | 实验室用玻璃制长颈漏斗 | glass long-necked funnels for laboratories |  |
-| 75 | 实验室用燃烧匙 | burning pins for laboratories |  |
+| 75 | 实验室用燃烧匙 | combustion spoons for laboratory use |  |
 | 76 | 航海设备和仪器 | nautical equipment and instruments |  |
 | 77 | 吊线坠 | plumb bob |  |
 | 78 | 热量计 | calorimeters | 090743 |
@@ -1716,13 +1737,13 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 83 | 粉尘测量仪 | dust measuring apparatus | 090936 |
 | 84 | 节拍器 | metronomes | 090139 |
 | 85 | 转数表 | revolution counters | 090485 |
-| 86 | 扭力计 | torsion testers |  |
+| 86 | 扭力计 | torque meters |  |
 | 87 | 非医用温度计 | thermometers, not for medical purposes | 090429 |
 | 88 | 实验室用离心机 | laboratory centrifuges | 090698 |
 | 89 | 高频仪器 | high-frequency apparatus | 090267 |
 | 90 | 观测仪器 | observation instruments | 090366 |
 | 91 | 灌装液位检测仪 | fill level detectors |  |
-| 92 | 烟气分析仪 | smoke gas analyzers |  |
+| 92 | 烟气分析仪 | flue gas analysers |  |
 | 93 | 气体压力指示器 | gas pressure indicators |  |
 | 94 | 流变仪 | rheometers |  |
 | 95 | 实验室用移液管架 | laboratory pipette racks |  |
@@ -1733,7 +1754,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 100 | 实验室用坩埚 | laboratory crucibles |  |
 | 101 | 实验室用恒温培养箱 | laboratory constant temperature incubators |  |
 | 102 | 测试仪器 | testing instruments |  |
-| 103 | 测力计 | ergometers | 090239 |
+| 103 | 测力计 | force gauges | 090239 |
 | 104 | 气泡水平仪 | bubble level gauges |  |
 | 105 | 细粉尘分析仪 | fine dust analyzers |  |
 | 106 | 细粉尘测量仪 | fine dust measurement devices |  |
@@ -1767,14 +1788,14 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 134 | 罗盘仪针 | needles for surveying compasses | 090754 |
 | 135 | 数字天气预报仪 | digital weather stations | 090764 |
 | 136 | 温差比重计 | thermo-hygrometers | 090773 |
-| 137 | 实验室用滴管 | laboratory pipettes |  |
+| 137 | 实验室用滴管 | laboratory droppers |  |
 | 138 | 酒精灯 | alcohol burners | C090056 |
-| 139 | 增压表 | pressure gauges |  |
-| 140 | 微孔板检测仪 | microplate detectors |  |
-| 141 | 放射性测量仪器 | radioactive measurement instruments |  |
+| 139 | 增压表 | boost gauges |  |
+| 140 | 微孔板检测仪 | microplate readers |  |
+| 141 | 放射性测量仪器 | instruments for measuring radioactivity |  |
 | 142 | 乳浊度计 | turbidity meters |  |
 | 143 | 出租车计价器 | taximeters | 090300 |
-| 144 | 曲颈瓶座 | retorts' stands | 090158 |
+| 144 | 曲颈瓶座 | retort stands | 090158 |
 | 145 | 瓦特计 | wattmeters |  |
 | 146 | 电压检测器 | voltage detectors |  |
 | 147 | 基因扩增仪 | gene amplifiers |  |
@@ -1786,13 +1807,13 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 153 | 实验室用电解装置 | electrolysis apparatus for laboratory use | 090871 |
 | 154 | 科学研究用细胞培养生物反应器 | bioreactors for cell culturing for scientific research | 090880 |
 | 155 | 实验室用毛细管 | capillary tubes for laboratory use | 090109 |
-| 156 | 科学研究用具有人工智能的人形机器人 | scientific research-grade humanoid robots with artificial intelligence |  |
+| 156 | 科学研究用具有人工智能的人形机器人 | humanoid robots with artificial intelligence for scientific research |  |
 | 157 | 汽车诊断用扫描设备 | scanners [apparatus] for performing automotive diagnostics | 090859 |
 | 158 | 乳汁浓度计 | lactodensimeters | 090316 |
 | 159 | 伏特计 | voltmeters | 090500 |
 | 160 | 压力显示器 | pressure displays |  |
 | 161 | 咖啡浓度测试仪 | coffee concentration testers |  |
-| 162 | 安时计 | amperemeters |  |
+| 162 | 安时计 | ampere-hour meters |  |
 | 163 | 水源探测棒 | rods for water diviners | 090072 |
 | 164 | 运载工具用恒温器 | thermostats for vehicles | 090481 |
 | 165 | 红外探测器 | infrared detectors | 090756 |
@@ -1802,13 +1823,13 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 169 | 被动红外探测器 | passive infrared detectors |  |
 | 170 | 压力指示器 | pressure indicators | 090410 |
 | 171 | 空燃比计 | air-fuel ratio meters |  |
-| 172 | 防冻液检测仪 | antifreeze fluid detectors |  |
+| 172 | 防冻液检测仪 | antifreeze testers |  |
 | 173 | 实验室用层流柜 | laboratory laminar flow cabinets |  |
 | 174 | 手持式安检仪 | handheld security scanners |  |
 | 175 | 闪烁计数器 | scintillation counters |  |
-| 176 | 非医用高压氧舱 | non-medical high-pressure oxygen chambers |  |
+| 176 | 非医用高压氧舱 | hyperbaric oxygen chambers for non-medical use |  |
 | 177 | 实验室用蒸馏塔 | laboratory distillation towers |  |
-| 178 | 四轮定位仪 | wheel alignment meters | 090914 |
+| 178 | 四轮定位仪 | four-wheel alignment equipment | 090914 |
 | 179 | 非医用皮肤水分测试仪 | non-medical skin moisture testers |  |
 | 180 | 量料桶 | material-measurement tanks |  |
 | 181 | 实验室用光化学反应器 | laboratory photochemical reactors |  |
@@ -1818,20 +1839,20 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 185 | 胎压测量器 | tire pressure gauges |  |
 | 186 | 实验室用气化装置 | laboratory vaporization devices |  |
 | 187 | 装有科学或研究用解剖器械的箱 | cases containing anatomical instruments for scientific or research purposes |  |
-| 188 | 电子工业用方铅晶体探测器 | electronics-industry lead crystal detectors |  |
+| 188 | 电子工业用方铅晶体探测器 | galena crystal detectors for the electronics industry |  |
 | 189 | 运载工具驾驶训练模拟器 | vehicle driving training simulators |  |
-| 190 | 风向袋（风标） | wind direction bags (weathervanes) |  |
-| 191 | 风向袋（风向标） | wind direction bags (wind vanes) |  |
+| 190 | 风向袋（风标） | windsocks [wind direction indicators] |  |
+| 191 | 风向袋（风向标） | windsocks [wind direction indicators] |  |
 | 192 | 焊丝直径测量设备 | welding wire diameter measurement equipment |  |
 | 193 | 酸度分析仪 | acidity analyzers |  |
 | 194 | 轮胎低压自动指示器 | automatic tire low-pressure indicators |  |
-| 195 | 驾驶或控制运载工具用模拟器 | driving or control simulators |  |
+| 195 | 驾驶或控制运载工具用模拟器 | simulators for driving or controlling vehicles |  |
 | 196 | 聚乙烯量杯 | polyethylene measuring cups |  |
-| 197 | 墙柱螺钉磁性探测器 | magnetic detectors for wall and column screws |  |
+| 197 | 墙柱螺钉磁性探测器 | magnetic detectors for screws in wall studs |  |
 | 198 | 测试食物用诊断设备 | diagnostic equipment for food testing |  |
 | 199 | 用于检测研究用生物样品中的病原体和毒素的实验室仪器 | laboratory instruments for detecting pathogens and toxins in biological samples for research purposes |  |
 | 200 | 用于测试印刷电路板的测试适配器 | test adapters for printed circuit boards |  |
-| 201 | 用于测试印刷电路板的测试针 | test needles for printed circuit boards |  |
+| 201 | 用于测试印刷电路板的测试针 | test probes for printed circuit boards |  |
 | 202 | 轴间隙测试仪 | shaft clearance testers |  |
 | 203 | 用于测试印刷电路板的测试装置 | test devices for printed circuit boards |  |
 | 204 | 纺织品测试机 | textile testing machines |  |
@@ -1844,7 +1865,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 211 | 螺纹测量机器和器械 | thread measuring machines and instruments |  |
 | 212 | 回声测深设备 | echo sounders |  |
 | 213 | 电工测振仪 | electric vibration detectors |  |
-| 214 | 装载量探测器 | loading quantity detectors |  |
+| 214 | 装载量探测器 | load detectors |  |
 | 215 | 航空器飞行模拟器 | aircraft flight simulators |  |
 | 216 | 速度计测试仪 | speedometer testers |  |
 | 217 | 实验室用玻璃烘干器 | laboratory glass dryers |  |
@@ -1854,10 +1875,10 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 221 | 牛奶质量参数测量仪器 | milk quality parameter measurement instrument |  |
 | 222 | 飞行测试设备 | flight test equipment |  |
 | 223 | 自行车测速计 | bicycle speedometer |  |
-| 224 | 日式升（量器） | Japanese-style litre (measuring vessel) |  |
+| 224 | 日式升（量器） | traditional Japanese shō measures |  |
 | 225 | 光频计量装置 | optical frequency measurement device |  |
-| 226 | 水平测量仪（测量用） | horizontal measuring instrument (for measurement) |  |
-| 227 | 水准尺（测量用） | level (for measurement) |  |
+| 226 | 水平测量仪（测量用） | surveying levels |  |
+| 227 | 水准尺（测量用） | levelling staffs for surveying |  |
 | 228 | 木材测试机 | wood testing machine |  |
 | 229 | 磁性罗盘（测量用） | magnetic compass (for measurement) |  |
 | 230 | 气体和固体物质温度和湿度测量装置 | gas and solid material temperature and humidity measurement device |  |
@@ -1866,10 +1887,10 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 233 | 数字式扭力计 | digital torque gauge |  |
 | 234 | 水位仪 | water level indicators | 090204 |
 | 235 | 实验室用动物精子分析仪 | laboratory animal sperm analyzer |  |
-| 236 | 高尔夫运动用测距仪 | golf distance meter |  |
-| 237 | 电子捕获检测器 | electronic capture detector |  |
+| 236 | 高尔夫运动用测距仪 | golf rangefinders |  |
+| 237 | 电子捕获检测器 | electron capture detectors |  |
 | 238 | X射线荧光光谱仪分析器 | X-ray fluorescence spectrometer analyzer |  |
-| 239 | 出租车电子计程器 | taxi electronic meter |  |
+| 239 | 出租车电子计程器 | electronic taximeters |  |
 | 240 | 精密经纬仪 | precision theodolite |  |
 | 241 | 斜度指示器 | slope indicators | 090299 |
 | 242 | 绝缘电阻表 | insulation resistance meter |  |
@@ -1890,7 +1911,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 257 | 联机手环（测量仪器） | connected bracelets [measuring instruments] | 090739 |
 | 258 | 激光测速仪 | laser speedometer |  |
 | 259 | 飞行模拟器 | flight simulator |  |
-| 260 | 测角器 | slope indicators | 090299 |
+| 260 | 测角器 | goniometers | 090299 |
 | 261 | 真空计 | vacuum gauges | 090302 |
 | 262 | 方位仪 | azimuth instruments | 090512 |
 | 263 | 光电子能谱分析仪（非医用） | photoelectron spectrometer (non-medical use) |  |
@@ -1906,27 +1927,27 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 273 | 计算机化的运载工具引擎分析仪 | computerized vehicle engine analyzer |  |
 | 274 | 非医用纤维镜 | non-medical fiberscope |  |
 | 275 | 非医用二氧化碳电子监测仪 | non-medical carbon dioxide electronic monitor |  |
-| 276 | 电气测量用稳压器 | stabilizers for electrical measurements | C090060 |
+| 276 | 电气测量用稳压器 | voltage stabilisers for electrical measurements | C090060 |
 | 277 | X射线衍射分析仪 | X-ray diffraction analyzer |  |
-| 278 | 电子运动训练模拟器 | electronic training simulation device |  |
+| 278 | 电子运动训练模拟器 | electronic sports training simulators |  |
 | 279 | 比较仪 | comparators | 090067 |
 | 280 | 铅垂线 | plumb lines | 090258 |
 | 281 | 铅锤 | plumb bobs | 090257 |
 | 282 | 化学仪器和器具 | chemistry apparatus and instruments | 090549 |
 | 283 | 烤钵（实验室用） | crucibles [laboratory] | 090170 |
-| 284 | 风向袋（用于标明风向） | wind socks for indicating wind direction | 090678 |
+| 284 | 风向袋（用于标明风向） | windsocks for indicating wind direction | 090678 |
 | 285 | 六分仪 | sextants | 090444 |
 | 286 | 气量计（计量仪器） | gasometers [measuring instruments] | 090279 |
 | 287 | 自行车码表 | bicycle speedometer |  |
 | 288 | 水准仪 | levelling instruments | 090363 |
 | 289 | 原子射线仪器 | atomic radiation instruments | C090062 |
 | 290 | 水温计 | water temperature gauge |  |
-| 291 | 运动训练电子模拟器 | electronic training simulation device |  |
+| 291 | 运动训练电子模拟器 | electronic simulators for sports training |  |
 | 292 | 湿度表 | hygrometers | 090292 |
 | 293 | 量角规 | protractor |  |
 | 294 | 非医用诊断设备 | diagnostic apparatus, not for medical purposes | 090633 |
 | 295 | 实验室用气体混合器 | laboratory gas mixer |  |
-| 296 | 细菌培养器 | incubators for bacteria culture | 090556 |
+| 296 | 细菌培养器 | incubators for bacterial cultures | 090556 |
 | 297 | 运载工具轮胎低压自动指示器 | automatic indicators of low pressure in vehicle tyres | 090069 |
 | 298 | 实验室用特制家具 | furniture especially made for laboratories | 090315 |
 | 299 | 辐射探测器 | radiation detector |  |
@@ -1936,15 +1957,15 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 303 | 海水深度探测器 | marine depth finders | 090668 |
 | 304 | 里程计 | odometer |  |
 | 305 | 相位计 | phase meter |  |
-| 306 | 工具测量仪器 | tool measurement instrument |  |
+| 306 | 工具测量仪器 | instruments for measuring tools |  |
 | 307 | 水龙头用电子计量装置 | electronic metering device for faucets |  |
 | 308 | 射频功率计 | RF power meter |  |
 | 309 | 运载工具用电压调节器 | voltage regulators for vehicles | 090498 |
 | 310 | 航海罗盘 | marine compasses | 090133 |
-| 311 | 水泥检测器 | cement detector |  |
+| 311 | 水泥检测器 | cement testing instruments |  |
 | 312 | 量杯 | measuring cup |  |
 | 313 | 半导体测试设备 | semiconductor testing equipment |  |
-| 314 | 灰尘测量仪 | dust measurement device |  |
+| 314 | 灰尘测量仪 | dust meters |  |
 | 315 | 计量仪器 | gauges | 090242 |
 | 316 | 酒精测试仪 | alcohol tester |  |
 | 317 | 电阻测量仪器 | resistance measuring instrument |  |
@@ -1952,7 +1973,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 319 | 光密度计 | densitometer |  |
 | 320 | 土壤取样仪 | soil sampling devices | C090046 |
 | 321 | 皮托管 | Pitot tubes | 090713 |
-| 322 | 油压计 | hydraulic gauge |  |
+| 322 | 油压计 | oil pressure gauges |  |
 | 323 | 实验室用吸量管 | laboratory pipettes | 090398 |
 | 324 | 视听教学仪器 | audiovisual teaching apparatus | 090061 |
 | 325 | 生物芯片 | biochips | 090774 |
@@ -1961,7 +1982,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 328 | 非医用光密度计 | densitometers, not for medical purposes | 090532 |
 | 329 | 实验室用磁板 | laboratory magnetic board |  |
 | 330 | 万用表 | multimeter |  |
-| 331 | 液面指示器（水平仪） | level indicator (level gauge) |  |
+| 331 | 液面指示器（水平仪） | liquid level indicators [level gauges] |  |
 | 332 | 运载工具驾驶和控制模拟器 | simulators for the steering and control of vehicles | 090448 |
 | 333 | 实验室用蒸馏器 | stills for laboratory experiments | 090504 |
 | 334 | 内燃机仪表 | internal combustion engine instruments | C090047 |
@@ -1971,13 +1992,13 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 338 | 非医用磁共振成像（MRI）装置 | magnetic resonance imaging [MRI] apparatus, not for medical purposes | 090808 |
 | 339 | 实验室用过滤器 | laboratory filters |  |
 | 340 | 实验室用色谱柱 | laboratory chromatography column |  |
-| 341 | 盖革计数器 | geiger counter |  |
+| 341 | 盖革计数器 | Geiger counters |  |
 | 342 | 分光荧光计 | spectrofluorometer |  |
 | 343 | 声级计 | sound level meter |  |
-| 344 | 蛋白质序列分析设备（实验室装置） | protein sequence analysis equipment (laboratory device) |  |
+| 344 | 蛋白质序列分析设备（实验室装置） | protein sequencers for laboratory use |  |
 | 345 | 高尔夫球挥杆速度测量装置 | golf swing speed measurement device |  |
 | 346 | 红外探测装置 | infrared detection device |  |
-| 347 | 基因组信息分析仪 | genome information analyzer |  |
+| 347 | 基因组信息分析仪 | genomic data analysers |  |
 | 348 | 科学用核酸测序仪 | scientific nucleic acid sequencer |  |
 | 349 | 离心机（实验室装置） | centrifuge (laboratory device) |  |
 | 350 | 数码酸碱计 | digital pH meter |  |
@@ -1985,16 +2006,16 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 352 | 磁力计 | magnetometer |  |
 | 353 | 核原子发电站控制系统 | nuclear power station control systems | C090061 |
 | 354 | 实验室机器人 | laboratory robots | 090787 |
-| 355 | 人造卫星 | satellite |  |
+| 355 | 人造卫星 | artificial satellites |  |
 | 356 | 磁性罗盘 | magnetic compass |  |
-| 357 | 计量仪表 | counters | 090138 |
+| 357 | 计量仪表 | meters | 090138 |
 | 358 | 玻璃量器 | glass measuring device |  |
 | 359 | 核子仪器 | nuclear instruments | C090063 |
-| 360 | 发酵装置（实验室装置） | fermentation device (laboratory device) |  |
+| 360 | 发酵装置（实验室装置） | laboratory fermenters |  |
 | 361 | 海水盐度测试仪 | seawater salinity tester |  |
 | 362 | 日光辐射计 | actinometers | 090018 |
 | 363 | 运载工具用自动转向装置 | steering apparatus, automatic, for vehicles | 090396 |
-| 364 | 制动液检测器 | brake fluid detector |  |
+| 364 | 制动液检测器 | brake fluid testers |  |
 | 365 | 理化试验和成分分析用仪器和量器 | instruments and measuring devices for physical and chemical testing and component analysis | C090054 |
 | 366 | 织物密度分析镜 | thread counters | 090136 |
 | 367 | 流量表 | flow meter |  |
@@ -2007,21 +2028,21 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 374 | 科学卫星 | satellites for scientific purposes | 090437 |
 | 375 | 声学测量仪表 | acoustic measurement instrument |  |
 | 376 | 电度表 | electricity meters | C090057 |
-| 377 | 电测量仪器 | measuring devices, electric | 090214 |
+| 377 | 电测量仪器 | electrical measuring instruments | 090214 |
 | 378 | 金属硬度测试仪 | metal hardness tester |  |
 | 379 | 测缝计 | crack gauge |  |
 | 380 | 电池用测酸计 | acidimeters for batteries | 090010 |
 | 381 | 运载工具用测速仪 | speed checking apparatus for vehicles | 090152 |
-| 382 | 风压表 | anemometers | C090048 |
+| 382 | 风压表 | wind pressure gauges | C090048 |
 | 383 | 科学用探测器 | probes for scientific purposes | 090436 |
-| 384 | 试电笔 | electricity testers | C090058 |
+| 384 | 试电笔 | voltage tester pens | C090058 |
 | 385 | 水银水平仪 | mercury levels | 090344 |
 | 386 | 坐标测量装置 | coordinate measurement device |  |
 | 387 | 计量勺 | measuring spoons | 090641 |
 | 388 | 物理学设备和仪器 | apparatus and instruments for physics | 090395 |
 | 389 | 深度计 | depth gauge |  |
-| 390 | 实验室用自动离子交换层析设备 | laboratory automatic ion exchange chromatography equipment |  |
-| 391 | 液面指示器 | level indicator |  |
+| 390 | 实验室用自动离子交换层析设备 | automated ion-exchange chromatography apparatus for laboratory use |  |
+| 391 | 液面指示器 | liquid surface level indicators |  |
 | 392 | 实验室用磁力搅拌器 | laboratory magnetic stirrer |  |
 | 393 | 测压仪器 | pressure measuring apparatus | 090409 |
 | 394 | 密度计 | densimeters | 090175 |
@@ -2035,34 +2056,34 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 402 | 气体分析仪器 | gas analyzers |  |
 | 403 | 阀门压力指示栓 | pressure indicator plugs for valves | 090090 |
 | 404 | 光通量计 | luminous flux meter |  |
-| 405 | 急救训练用人体模型（教学器具） | resuscitation mannequins [teaching apparatus] | 090680 |
+| 405 | 急救训练用人体模型（教学器具） | first aid training manikins [teaching aids] | 090680 |
 | 406 | 磁性物体探测器 | magnetic object detector |  |
 | 407 | 实验室用烧瓶 | flasks for laboratory use | 090959 |
 | 408 | 测绘仪器 | surveying instruments | 090055 |
 | 409 | 科学用磁力分离器 | scientific magnetic separator |  |
-| 410 | 测量罗盘针 | measurement compass needle |  |
+| 410 | 测量罗盘针 | compass needles for surveying |  |
 | 411 | 校准用臭氧发生器 | ozonizers for calibration purposes | 090919 |
 | 412 | 非医用定量分配器（测量装置） | dosage dispensers, not for medical use [measuring apparatus] | 090902 |
 | 413 | X光安检机 | X-ray security scanner |  |
 | 414 | 实验室用气相色谱仪 | laboratory gas chromatograph |  |
-| 415 | 飞行参数检查仪 | flight parameter inspection device |  |
-| 416 | 熬糖用温度计 | sugar boiling thermometer |  |
+| 415 | 飞行参数检查仪 | flight parameter testers |  |
+| 416 | 熬糖用温度计 | confectionery thermometers for boiling sugar |  |
 | 417 | 医学培训模拟器 | medical training simulators | 090949 |
 | 418 | 气体流量监测器 | gas flow monitor |  |
-| 419 | 高压压力表 | high-pressure pressure gauge |  |
+| 419 | 高压压力表 | gauges for measuring high pressure |  |
 | 420 | 运载工具刹车测试仪 | vehicle brake tester |  |
 | 421 | 运载工具变速器测试仪 | vehicle transmission tester |  |
 | 422 | 导弹控制盒 | missile control boxes | C090064 |
-| 423 | 汽油压力计 | petrol gauges | 090243 |
+| 423 | 汽油压力计 | petrol pressure gauges | 090243 |
 | 424 | 科学研究用具有人工智能的拟人机器人 | humanoid robots with artificial intelligence for use in scientific research | 090778 |
 | 425 | 科学装置用隔膜 | diaphragms for scientific apparatus | 090439 |
 | 426 | 测杆（勘测仪器） | levelling staffs [surveying instruments] | 090281 |
-| 427 | 实验室用培养皿 | laboratory petri dish |  |
+| 427 | 实验室用培养皿 | Petri dishes for laboratory use |  |
 | 428 | 测量装置 | measuring apparatus | 090202 |
-| 429 | 检查飞行参数用设备 | flight parameter inspection equipment |  |
+| 429 | 检查飞行参数用设备 | apparatus for checking flight parameters |  |
 | 430 | 测量水平仪 | surveyors' levels | 090333 |
 | 431 | 煤气表 | gas meters | C090051 |
-| 432 | 工业用电子感应加速器 | industrial electronic induction accelerator |  |
+| 432 | 工业用电子感应加速器 | electron induction accelerators for industrial use |  |
 | 433 | 陀螺罗盘 | gyrocompass |  |
 | 434 | 速度指示器 | speed indicators | 090303 |
 | 435 | 球径计 | spherometers | 090458 |
@@ -2077,16 +2098,16 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 444 | 实验室用层析设备 | chromatography apparatus for laboratory use | 090585 |
 | 445 | 实验室用发酵装置 | fermentation apparatus for laboratory use | 090253 |
 | 446 | 偏振计 | polarimeters | 090404 |
-| 447 | 液位指示器 | level indicator |  |
+| 447 | 液位指示器 | liquid level indicators |  |
 | 448 | 酒精比重计 | alcoholmeters | 090027 |
 | 449 | 酸性液体比重计 | acid hydrometers | 090387 |
-| 450 | 燃料电池检测装置 | fuel cell detection device |  |
+| 450 | 燃料电池检测装置 | fuel cell testing apparatus |  |
 | 451 | 材料检验仪器和机器 | material testing instruments and machines | 090240 |
 | 452 | 运载工具用里程表 | mileage recorders for vehicles | 090232 |
 | 453 | 尿比重计 | urinometers | 090492 |
 | 454 | 食物分析仪器 | food analysis apparatus | 090029 |
 | 455 | 剂量计 | dosimeters | 090565 |
-| 456 | 电池检测器 | battery detector |  |
+| 456 | 电池检测器 | battery testers |  |
 | 457 | 质谱仪 | mass spectrometer |  |
 | 458 | 教学仪器和设备 | teaching instruments and equipment |  |
 | 459 | 高度计 | altimeters | 090033 |
@@ -2103,13 +2124,13 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 470 | 非医用测试仪 | testing apparatus not for medical purposes | 090249 |
 | 471 | 坡度指示器 | slope indicators | 090299 |
 | 472 | 地震仪 | seismographs | C090044 |
-| 473 | 倾角计 | slope indicators | 090299 |
+| 473 | 倾角计 | inclinometers | 090299 |
 | 474 | 亚硫酸盐测计 | sulfitometers | 090463 |
 | 475 | 实验室用炉 | furnaces for laboratory use | 090568 |
-| 476 | 电池检测设备 | battery detection equipment |  |
-| 477 | 半导体检测机 | semiconductor detection machines |  |
+| 476 | 电池检测设备 | battery testing equipment |  |
+| 477 | 半导体检测机 | semiconductor inspection machines |  |
 | 478 | 欧姆计 | ohmmeters | 090368 |
-| 479 | 气体检测仪 | gas testing instruments | 090278 |
+| 479 | 气体检测仪 | gas detectors | 090278 |
 | 480 | 电化学测试设备 | electrochemical testing equipment |  |
 | 481 | 水平仪（测水平线仪器） | levels [instruments for determining the horizontal] | 090362 |
 | 482 | 压力计 | pressure gauges | 090336 |
@@ -2123,9 +2144,9 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 490 | 重力计 | gravity meters |  |
 | 491 | 轮胎压力计 | tire pressure gauges |  |
 | 492 | 电损耗指示器 | electric loss indicators | 090213 |
-| 493 | 量油尺 | oil level gauges |  |
+| 493 | 量油尺 | oil dipsticks |  |
 | 494 | 雨量计 | rain gauges |  |
-| 495 | 实验室用烘箱 | furnaces for laboratory use | 090568 |
+| 495 | 实验室用烘箱 | laboratory ovens | 090568 |
 | 496 | 测深锤 | sounding leads | 090454 |
 | 497 | 科学或研究用解剖器械 | anatomical instruments for scientific or research purposes |  |
 | 498 | 用于实验室科学研究的基因扩增装置 | gene amplification apparatus for scientific research in laboratories | 090964 |
@@ -2135,13 +2156,19 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 502 | 水表保护罩 | water meter protective cover |  |
 | 503 | 针孔摄像头探测器 | pinhole camera detector |  |
 | 504 | 实验室用高通量筛选设备 | high-throughput screening equipment for laboratories |  |
+| 505 | 运载工具用酒精气敏点火自锁装置 | alcohol-sensitive ignition interlock devices for vehicles | 090973 |
+| 506 | 儿童教学用时间认识钟面 | instructional clock faces for teaching children to tell time | 090967 |
+| 507 | 实验室用杜瓦瓶 | Dewar flasks for laboratory use | 090972 |
+| 508 | 质量检测机器人 | quality inspection robots | 090971 |
 
 ### 0911 — 光学仪器
+
+[Browse group 0911 and check cross-search notes](https://china-trademark.net/classification/0911.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 目镜 | eyepieces | 090134 |
-| 2 | 贴附在电子产品显示器上的用于调节视野角度的光学膜 | optical film attached to electronic product displays for adjusting field of view angle |  |
+| 2 | 贴附在电子产品显示器上的用于调节视野角度的光学膜 | optical films applied to electronic displays to adjust the viewing angle |  |
 | 3 | 天体摄谱仪 | astronomical spectrograph |  |
 | 4 | 长柄望远镜 | long-handled telescope |  |
 | 5 | 金相显微镜 | metallographic microscope |  |
@@ -2150,17 +2177,17 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 8 | 单筒望远镜支架 | monocular telescope mount |  |
 | 9 | 反射式望远镜 | reflector telescopes |  |
 | 10 | 偏光显微镜 | polarizing microscope |  |
-| 11 | 珠宝专用放大镜 | jewelry-specific magnifying glass |  |
-| 12 | 修表匠用放大镜 | watchmaker's magnifying glass |  |
-| 13 | 折射望远镜 | refractors | 090424 |
+| 11 | 珠宝专用放大镜 | jewellers' loupes |  |
+| 12 | 修表匠用放大镜 | watchmakers' loupes |  |
+| 13 | 折射望远镜 | refracting telescopes | 090424 |
 | 14 | 观测镜 | observation lens |  |
 | 15 | 聚光器 | optical condensers | 090592 |
 | 16 | 显微镜镜筒（透镜镜筒） | microscope tubes (lens tubes) |  |
-| 17 | 枪支望远瞄准器 | gun telescopic sights |  |
+| 17 | 枪支望远瞄准器 | telescopic sights for guns |  |
 | 18 | 光学镜头 | optical lenses | 090324 |
 | 19 | 二色镜 | dichroic mirrors |  |
 | 20 | 潜望镜 | periscopes | 090337 |
-| 21 | 复径计（光学） | optical microscope |  |
+| 21 | 复径计（光学） | apertometers [optics] |  |
 | 22 | 活组织显微镜 | live tissue microscope |  |
 | 23 | 放大镜 | magnifying glass |  |
 | 24 | 小望远镜 | small telescopes |  |
@@ -2176,10 +2203,10 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 34 | 夜视镜 | night vision goggles |  |
 | 35 | 立体视镜 | stereoscopes | 090460 |
 | 36 | 火器用瞄准望远镜 | sighting telescopes for firearms | 090509 |
-| 37 | 增透镜片 | anti-reflection lenses |  |
+| 37 | 增透镜片 | anti-reflective lenses |  |
 | 38 | 光学装置用滤光器 | filters for optical devices |  |
 | 39 | 显微镜载玻片盒 | containers for microscope slides | 090128 |
-| 40 | 摄谱仪 | spectrograph apparatus | 090457 |
+| 40 | 摄谱仪 | spectrographs | 090457 |
 | 41 | 三棱镜（光学） | prisms [optics] | 090365 |
 | 42 | 折射计 | refractometers | 090250 |
 | 43 | 科学用三棱镜 | scientific prisms |  |
@@ -2198,26 +2225,26 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 56 | 光学镜片坯料 | optical lens blank |  |
 | 57 | 光度计 | photometers | 090393 |
 | 58 | 定天镜 | coelostat |  |
-| 59 | 光谱仪 | spectrograph |  |
+| 59 | 光谱仪 | spectrometers |  |
 | 60 | 镜（光学） | mirrors [optics] | 090354 |
 | 61 | 光纤潜望镜 | fiber optic periscope |  |
 | 62 | 望远镜 | telescopes | 090476 |
 | 63 | 天体照相机镜头 | lenses for astrophotography | 090059 |
 | 64 | 显微镜镜头 | microscope lens |  |
-| 65 | 射箭用箭弓瞄准望远镜 | archery targeting telescope |  |
-| 66 | 贴附在电子产品显示器上的用于调节成像清晰度的光学膜 | optical film attached to electronic product displays for adjusting imaging clarity |  |
+| 65 | 射箭用箭弓瞄准望远镜 | telescopic sights for archery bows |  |
+| 66 | 贴附在电子产品显示器上的用于调节成像清晰度的光学膜 | optical films applied to electronic displays to adjust image sharpness |  |
 | 67 | 立体视器械 | stereoscopic apparatus | 090461 |
 | 68 | 电视用防眩滤光片 | anti-glare filter for televisions |  |
 | 69 | 望远式瞄准镜 | telescopic sights |  |
 | 70 | 显微镜照明装置 | microscope lighting device |  |
 | 71 | 显微镜 | microscopes | 090193 |
-| 72 | 液晶显示器的彩色滤光片 | color filter for LCD displays |  |
+| 72 | 液晶显示器的彩色滤光片 | colour filters for liquid crystal displays |  |
 | 73 | 单筒望远镜 | monocular telescope |  |
 | 74 | 天文望远镜 | astronomical telescope |  |
-| 75 | 光反射镜 | light reflector |  |
+| 75 | 光反射镜 | mirrors for reflecting light |  |
 | 76 | LED显微镜 | LED microscopes |  |
 | 77 | 照度计 | illuminometer |  |
-| 78 | 武器用瞄准望远镜 | telescopic sights for artillery | 090735 |
+| 78 | 武器用瞄准望远镜 | telescopic sights for weapons | 090735 |
 | 79 | 电子显微镜 | electron microscope |  |
 | 80 | 光学棱镜 | optical prism |  |
 | 81 | 变焦显微镜 | zoom microscope |  |
@@ -2226,25 +2253,27 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 84 | 扫描电子显微镜 | scanning electron microscope |  |
 | 85 | 天顶望远镜 | zenith telescope |  |
 | 86 | 显微镜的物镜 | microscope objective lens |  |
-| 87 | 狩猎用双筒望远镜 | hunting binocular telescope |  |
+| 87 | 狩猎用双筒望远镜 | binoculars for hunting |  |
 | 88 | 棱镜（显微镜用） | prism (for microscopy) |  |
 | 89 | 棱镜（望远镜用） | prism (for telescopes) |  |
-| 90 | 防反射镜头 | anti-reflection lens |  |
+| 90 | 防反射镜头 | anti-reflective lenses for optical instruments |  |
 | 91 | 数值孔径计 | apertometers [optics] | 090050 |
 | 92 | 放大镜（光学） | magnifying glasses [optics] | 090328 |
 | 93 | 荧光显微镜 | fluorescence microscope |  |
 | 94 | 光学玻璃 | optical glass | 090371 |
 | 95 | 望远式步枪瞄准镜 | telescopic rifle scope |  |
 | 96 | 天文学仪器及装置 | apparatus and instruments for astronomy | 090384 |
-| 97 | 中星仪（天体测量用） | astrometer (for celestial measurement) |  |
+| 97 | 中星仪（天体测量用） | transit instruments for astrometry |  |
 | 98 | 显微镜集光器 | microscope condensers |  |
 | 99 | 显微镜反射镜 | microscope reflectors |  |
 | 100 | 望远镜反射镜 | telescope reflectors |  |
 | 101 | 子午仪 | meridian circle |  |
-| 102 | 小型双眼望远镜 | compact binocular telescope |  |
+| 102 | 小型双眼望远镜 | compact binoculars |  |
 | 103 | 光学器械和仪器 | optical apparatus and instruments | 090370 |
 
 ### 0912 — 光电传输材料
+
+[Browse group 0912 and check cross-search notes](https://china-trademark.net/classification/0912.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -2270,7 +2299,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 20 | 视频线 | video cable |  |
 | 21 | 跨接起动电缆 | jump-start cables |  |
 | 22 | 柔性扁平电缆 | flexible flat cable |  |
-| 23 | 带塑料包层的电线 | wire with a plastic coating |  |
+| 23 | 带塑料包层的电线 | plastic-coated electrical wires |  |
 | 24 | 光缆 | optical cable |  |
 | 25 | 电话线 | telephone wires | 090572 |
 | 26 | 电缆 | cables, electric | 090215 |
@@ -2299,7 +2328,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 49 | 强电流架空电缆 | high-current overhead cable |  |
 | 50 | 光导纤维连接套筒 | fiber-optic connection sleeve |  |
 | 51 | 光学信号传输用缆 | cable for optical signal transmission |  |
-| 52 | 电线和电缆 | wire and cable |  |
+| 52 | 电线和电缆 | electrical wires and cables |  |
 | 53 | 耳机转接线 | headphone adapter cable |  |
 | 54 | 绝缘铜线 | copper wire, insulated | 090558 |
 | 55 | 接地电缆 | grounding cable |  |
@@ -2312,10 +2341,10 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 62 | 电导线 | electrical conductor |  |
 | 63 | 电缆连接套筒 | junction sleeves for electric cables | 090626 |
 | 64 | 电缆包皮层 | sheaths for electric cables | 090098 |
-| 65 | 矿物绝缘电缆 | mineral insulated cable |  |
-| 66 | 磁线 | magnetic wires | 090256 |
+| 65 | 矿物绝缘电缆 | mineral-insulated cables |  |
+| 66 | 磁线 | magnet wire | 090256 |
 | 67 | 带橡胶包层的电线 | wire with rubber sheathing |  |
-| 68 | 电缆用金属螺纹接头 | metal threaded joint for cable |  |
+| 68 | 电缆用金属螺纹接头 | threaded metal fittings for cables |  |
 | 69 | 输电线路接头 | power line joint |  |
 | 70 | 传送和接收有线电视信号用电缆 | cable for transmitting and receiving cable TV signals |  |
 | 71 | 手机用USB线 | USB cable for mobile phones |  |
@@ -2324,11 +2353,13 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 
 ### 0913 — 电器用晶体及碳素材料，电子、电气通用元件
 
+[Browse group 0913 and check cross-search notes](https://china-trademark.net/classification/0913.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 光敏电阻 | photocells |  |
+| 1 | 光敏电阻 | photoresistors |  |
 | 2 | LED驱动器 | LED drivers |  |
-| 3 | 炭精块 | carbon paste block | C090074 |
+| 3 | 炭精块 | carbon blocks for electrical use | C090074 |
 | 4 | 压力变送器 | pressure transmitters |  |
 | 5 | 电子芯片 | electronic chip | C090131 |
 | 6 | 电连接器 | connectors [electricity] | 090144 |
@@ -2337,8 +2368,8 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 9 | 温度传感器 | temperature sensors |  |
 | 10 | 无源极板 | passive electrode plate | C090083 |
 | 11 | 移动式插座 | portable sockets |  |
-| 12 | 曲面视频显示屏 | surface video display screen |  |
-| 13 | 电路闭路器 | circuit breaker |  |
+| 12 | 曲面视频显示屏 | curved video displays |  |
+| 13 | 电路闭路器 | electrical circuit closers |  |
 | 14 | 变送器 | transmitter |  |
 | 15 | 电压调节器 | voltage regulator |  |
 | 16 | 温控器 | thermostat |  |
@@ -2349,9 +2380,9 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 21 | 电极 | electrode |  |
 | 22 | 保险丝（电信设备用） | fuse (for telecommunications equipment) |  |
 | 23 | 工业用磁铁 | industrial magnet |  |
-| 24 | 门磁开关 | door magnetic switch |  |
-| 25 | 恒湿器 | humidifier |  |
-| 26 | 电源切换开关 | power switches |  |
+| 24 | 门磁开关 | magnetic door switches |  |
+| 25 | 恒湿器 | humidistats |  |
+| 26 | 电源切换开关 | power transfer switches |  |
 | 27 | 功率半导体构件 | power semiconductor components |  |
 | 28 | 水银整流器阴极 | mercury rectifier cathode | C090084 |
 | 29 | 单晶硅 | monocrystalline silicon | C090065 |
@@ -2373,7 +2404,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 45 | 碳素材料 | carbon material | C090071 |
 | 46 | 配电模块 | distribution modules |  |
 | 47 | 电动执行器 | electric actuators | 090899 |
-| 48 | 炭精粒 | carbon paste granules | C090077 |
+| 48 | 炭精粒 | carbon granules for electrical use | C090077 |
 | 49 | 中央空调温控器 | central air conditioning temperature controllers |  |
 | 50 | 扩音器用变送器 | transmitters for loudspeakers |  |
 | 51 | 尿素传感器 | urea sensors |  |
@@ -2420,7 +2451,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 92 | 闭路器 | circuit closers | 090143 |
 | 93 | 振动传感器 | vibration sensors |  |
 | 94 | 光伏逆变器 | photovoltaic inverters |  |
-| 95 | LED发光二极管 | LED light-emitting diodes |  |
+| 95 | LED发光二极管 | light-emitting diodes (LEDs) |  |
 | 96 | 电力的电压调节器 | voltage regulators for electricity |  |
 | 97 | 立体声放大器 | stereo amplifiers |  |
 | 98 | 压电传感器 | piezoelectric sensors | 090824 |
@@ -2430,21 +2461,21 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 102 | 轮胎压力传感器 | tire pressure sensors |  |
 | 103 | 整流模块 | rectifier modules |  |
 | 104 | 芯片组 | chipsets |  |
-| 105 | 电抗器 | reactors |  |
+| 105 | 电抗器 | electrical reactors |  |
 | 106 | 微控制器 | microcontrollers |  |
-| 107 | 互感器 | transformer | C090096 |
+| 107 | 互感器 | instrument transformers | C090096 |
 | 108 | 电阻器（电信设备用） | resistors (for telecommunications devices) |  |
 | 109 | 电气设备用电枢 | armatures for electrical equipment |  |
 | 110 | 天线用滤波器 | antenna filters |  |
 | 111 | 显示器用偏光膜 | polarizing films for displays | 090947 |
 | 112 | 显示器用透明导电薄膜 | transparent conductive films for displays | 090948 |
-| 113 | 单片陶瓷电容器 | single-chip ceramic capacitors |  |
-| 114 | 家用遥控器 | home remote control | C090101 |
+| 113 | 单片陶瓷电容器 | monolithic ceramic capacitors |  |
+| 114 | 家用遥控器 | remote controls for household use | C090101 |
 | 115 | 光纤适配器 | fiber optic adapters |  |
 | 116 | 微芯片 | microchips |  |
 | 117 | 插头、插座和其他接触器（电连接） | plugs, sockets, and other contacts (electrical connections) |  |
 | 118 | LED屏幕 | LED screens |  |
-| 119 | 电感线圈支架 | holders for electric coils | 090514 |
+| 119 | 电感线圈支架 | supports for inductor coils | 090514 |
 | 120 | 调光器（电） | light dimmers [regulators], electric | 090606 |
 | 121 | 闸盒（电） | switchboxes [electricity] | 090131 |
 | 122 | 硅外延片 | epitaxial silicon wafer | C090066 |
@@ -2454,7 +2485,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 126 | 半导体器件 | semiconductor devices | C090093 |
 | 127 | 陶滤波器 | ceramic filter | C090095 |
 | 128 | 停车场显示屏 | parking lot display screens |  |
-| 129 | 液位变送器 | level transmitters |  |
+| 129 | 液位变送器 | liquid level transmitters |  |
 | 130 | 电压监控模块 | voltage monitoring modules |  |
 | 131 | 电开关柜 | electric switch cabinets |  |
 | 132 | 电线连接物 | connections for electric lines | 090219 |
@@ -2472,19 +2503,19 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 144 | 方铅晶体（检波器） | galena crystals [detectors] | 090271 |
 | 145 | 插头联接器 | plug connectors |  |
 | 146 | 接地端子 | grounding terminals |  |
-| 147 | 硒堆和硒片 | selénium stack and selénium wafer | C090069 |
-| 148 | 炭精粉 | carbon paste powder | C090079 |
+| 147 | 硒堆和硒片 | selenium stacks and selenium plates | C090069 |
+| 148 | 炭精粉 | carbon powder for electrical use | C090079 |
 | 149 | 功率放大器 | power amplifiers |  |
 | 150 | 电流换向器 | commutators | 090132 |
 | 151 | 绝缘电连接器 | insulated electrical connectors |  |
 | 152 | 电视遥控器 | TV remote controls |  |
-| 153 | 炭精棒 | carbon paste rod | C090078 |
+| 153 | 炭精棒 | carbon rods for electrical use | C090078 |
 | 154 | 石英晶体 | quartz crystal | C090067 |
 | 155 | 低压电源 | low-voltage power supply | C090103 |
-| 156 | 交流/直流逆变器 | ac/dc inverters |  |
+| 156 | 交流/直流逆变器 | AC/DC inverters |  |
 | 157 | 断路器开关 | circuit breaker switches |  |
 | 158 | 电子管阳极 | electron tube anode | C090085 |
-| 159 | 限幅器 | limiting amplifiers |  |
+| 159 | 限幅器 | signal limiters |  |
 | 160 | 转接插头 | adaptor plugs |  |
 | 161 | 阴极射线管 | cathode ray tubes |  |
 | 162 | 温度开关 | temperature switches |  |
@@ -2493,7 +2524,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 165 | 配电箱 | electric distribution boxes |  |
 | 166 | 脑机接口芯片 | brain-computer interface chips |  |
 | 167 | 稳压器 | voltage regulators |  |
-| 168 | 直流电转换器 | dc converters |  |
+| 168 | 直流电转换器 | DC converters |  |
 | 169 | 电阻材料 | resistive material | C090070 |
 | 170 | 伺服放大器 | servo amplifiers |  |
 | 171 | 继电器（电） | relays, electric | 090222 |
@@ -2501,16 +2532,16 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 173 | 计算机芯片组 | computer chipsets |  |
 | 174 | 示波管 | oscilloscope tube | C090091 |
 | 175 | 电缆连接器 | cable connectors |  |
-| 176 | 发射管 | launch tube | C090087 |
-| 177 | 可变电感器 | variometers | 090493 |
+| 176 | 发射管 | transmitting tubes | C090087 |
+| 177 | 可变电感器 | variable inductors | 090493 |
 | 178 | 浪涌电压抑制器 | surge voltage suppressors |  |
 | 179 | 触摸屏传感器 | touchscreen sensors |  |
-| 180 | 太阳能晶片 | solar chips |  |
+| 180 | 太阳能晶片 | solar cell wafers |  |
 | 181 | 柔性印刷电路板 | flexible printed circuit boards |  |
-| 182 | 舞台灯光调节器 | stage lighting regulators | 090682 |
+| 182 | 舞台灯光调节器 | stage lighting dimmers | 090682 |
 | 183 | 激光二极管 | laser diodes |  |
-| 184 | 调压器 | pressure regulator | C090099 |
-| 185 | 漏电保护器 | leakage protection devices |  |
+| 184 | 调压器 | voltage regulators | C090099 |
+| 185 | 漏电保护器 | earth leakage protection devices |  |
 | 186 | 计算机电源供应器 | computer power supplies |  |
 | 187 | 热敏电阻 | thermistors |  |
 | 188 | 断路器 | circuit breakers | 090191 |
@@ -2522,7 +2553,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 194 | 磁芯 | magnetic core |  |
 | 195 | 退磁器 | demagnetizer |  |
 | 196 | 运载工具报警器用遥控器 | remote control for vehicle alarms |  |
-| 197 | 电阻器 | resistances, electric | 090427 |
+| 197 | 电阻器 | electrical resistors | 090427 |
 | 198 | 集成电路用晶片 | wafers for integrated circuits | 090584 |
 | 199 | 物位变送器 | level transmitter |  |
 | 200 | 计算机显示屏 | computer display screen |  |
@@ -2532,12 +2563,12 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 204 | 显示数字用电子显示屏 | electronic digital displays | 090786 |
 | 205 | 整流管 | rectifier tube |  |
 | 206 | 接线盒（电） | junction boxes [electricity] | 090145 |
-| 207 | 减压器（电源） | pressure reducer (power supply) |  |
+| 207 | 减压器（电源） | voltage reducers for power supplies |  |
 | 208 | 电源连接器 | power connector |  |
 | 209 | 电子闪光器开关 | electronic flash switch |  |
 | 210 | 真空电子管（无线电） | vacuum tubes [radio] | 090491 |
 | 211 | 熔丝 | fuses | 090269 |
-| 212 | 电力调压器 | power regulator |  |
+| 212 | 电力调压器 | power supply voltage regulators |  |
 | 213 | 带有集成电路的电路板 | circuit board with integrated circuit |  |
 | 214 | 电子半导体 | electronic semiconductor |  |
 | 215 | 电变压器 | electrical transformers |  |
@@ -2556,7 +2587,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 228 | 变压器 | transformer |  |
 | 229 | 非线性光学纤维 | nonlinear optical fiber |  |
 | 230 | 变流器 | converters, electric | 090153 |
-| 231 | 电池开关（电） | cell switches [electricity] | 090168 |
+| 231 | 电池开关（电） | electric battery switches | 090168 |
 | 232 | 液晶显示模块 | liquid crystal display module |  |
 | 233 | 降压变压器 | step-down transformer |  |
 | 234 | 光电传感器 | photoelectric sensor |  |
@@ -2571,7 +2602,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 243 | 二极管 | diode |  |
 | 244 | 合金线（保险丝） | alloy wire (fuse) |  |
 | 245 | 磁性材料和器件 | magnetic materials and devices | C090094 |
-| 246 | 交流/直流转换器 | ac/dc converters |  |
+| 246 | 交流/直流转换器 | AC/DC converters |  |
 | 247 | 配电盘（电） | distribution boards [electricity] | 090197 |
 | 248 | 导管（电） | ducts [electricity] | 090216 |
 | 249 | 电平转换器 | level converter |  |
@@ -2584,13 +2615,13 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 256 | 光纤连接器 | fiber optic connector |  |
 | 257 | 电视屏幕 | TV screen |  |
 | 258 | 感应器（电） | inductors [electricity] | 090304 |
-| 259 | 压敏电阻器 | pressure-sensitive resistor |  |
+| 259 | 压敏电阻器 | varistors [voltage-dependent resistors] |  |
 | 260 | 压电执行器 | piezoelectric actuator |  |
 | 261 | 电子振荡器 | electronic oscillators | 090945 |
 | 262 | 发光二极管 | light-emitting diode |  |
 | 263 | 电容箱 | capacitor box |  |
 | 264 | 电控制面板 | electric control panel |  |
-| 265 | 判决电路 | judgment circuit |  |
+| 265 | 判决电路 | decision circuits |  |
 | 266 | 遥控装置 | remote controls | 090470 |
 | 267 | 冷却液温度传感器 | coolant temperature sensor |  |
 | 268 | 投影仪用遥控器 | remote control for projectors |  |
@@ -2631,15 +2662,15 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 303 | 电枢（电） | armatures [electricity] | 090305 |
 | 304 | 圆插头连接器 | round plug connectors |  |
 | 305 | 电动调节装置 | regulating apparatus, electric | 090150 |
-| 306 | 机油位置传感器 | oil level sensors |  |
-| 307 | 油位传感器 | oil level indicators |  |
+| 306 | 机油位置传感器 | engine oil level sensors |  |
+| 307 | 油位传感器 | oil level sensors |  |
 | 308 | 光纤阵列 | fiber optic arrays |  |
 | 309 | 车辆用泊车传感器 | parking sensors for vehicles | 090836 |
 | 310 | 恒温控制阀 | thermostatic control valves |  |
 | 311 | 光电管 | photoelectric cells |  |
 | 312 | 熔断器 | fuse | C090106 |
 | 313 | 振荡器 | oscillators |  |
-| 314 | 电量变送器 | power transmitters |  |
+| 314 | 电量变送器 | electrical measurement transducers |  |
 | 315 | 逆变器（电） | inverters [electricity] | 090310 |
 | 316 | 音频放大器 | audio amplifiers |  |
 | 317 | 集成电路 | integrated circuits | 090538 |
@@ -2650,7 +2681,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 322 | 电接线板 | electrical wiring boards |  |
 | 323 | 母线槽 | busbar trunking | C090107 |
 | 324 | 晶闸管 | thyristors |  |
-| 325 | 电动器械用电枢 | electric motor armatures |  |
+| 325 | 电动器械用电枢 | armatures for electrically operated apparatus |  |
 | 326 | 电气设备用扼流圈 | chokes for electrical equipment |  |
 | 327 | 传送高能电子束的导波管 | waveguides for transmitting high-energy electron beams |  |
 | 328 | 无线电电子管 | radio tubes |  |
@@ -2659,7 +2690,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 331 | 电视和计算机显示器用防眩光过滤器 | anti-glare filters for TV and computer displays |  |
 | 332 | 电流用保险丝 | current fuses |  |
 | 333 | 无线电和电视设备用继电器 | relays for radio and TV equipment |  |
-| 334 | 牛角连接器（电） | electrical horn connectors |  |
+| 334 | 牛角连接器（电） | ejector header connectors [electrical] |  |
 | 335 | 端接器（电） | terminators (for electrical use) |  |
 | 336 | 强电流电路 | high-current circuits |  |
 | 337 | 偏振保持光纤 | polarization-maintaining optical fibers |  |
@@ -2668,11 +2699,11 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 340 | 电容器（电信设备用） | capacitors (for telecommunications equipment) |  |
 | 341 | 电器接线盒 | electrical junction boxes |  |
 | 342 | 变压器（电信设备用） | transformers (for telecommunications equipment) |  |
-| 343 | 声电转换器 | acoustic-electric converters |  |
+| 343 | 声电转换器 | acoustoelectric transducers |  |
 | 344 | 汽车用电子控制单元 | electronic control units for automobiles |  |
 | 345 | 高速电动马达用电子变频器 | electronic frequency converters for high-speed electric motors |  |
-| 346 | 结构化半导体晶片 | structured semiconductor chips |  |
-| 347 | 超辐射激光二极管 | super-radiation laser diodes |  |
+| 346 | 结构化半导体晶片 | structured semiconductor wafers |  |
+| 347 | 超辐射激光二极管 | superluminescent laser diodes |  |
 | 348 | 无线电抗干扰滤波器 | radio interference filters |  |
 | 349 | 等离子显示面板用滤光器 | filters for plasma display panels |  |
 | 350 | 测位置用传感器 | position sensors |  |
@@ -2681,7 +2712,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 353 | 测温度用传感器 | temperature sensors |  |
 | 354 | 电信号衰减器 | electrical signal attenuators |  |
 | 355 | 警报器用传感器 | sensors for alarms |  |
-| 356 | 环形器（电子元件） | ring oscillators (electronic components) |  |
+| 356 | 环形器（电子元件） | circulators [electronic components] |  |
 | 357 | 传输声音和图像用光纤 | fiber optics for transmitting sound and images |  |
 | 358 | 微芯片（计算机硬件） | microchips (computer hardware) |  |
 | 359 | 晶体管（电子） | transistors [electronic] | 090624 |
@@ -2696,19 +2727,19 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 368 | 伺服电机用控制器 | controllers for servo motors | 090897 |
 | 369 | 电动线性执行器 | electric linear actuators | 090900 |
 | 370 | 不间断电源 | uninterruptible power supplies |  |
-| 371 | 数字温控器 | climate control digital thermostats | 090823 |
+| 371 | 数字温控器 | digital temperature controllers | 090823 |
 | 372 | 集成电路模块 | integrated circuit modules |  |
 | 373 | 电源插头转换器 | power plug converter | C090148 |
 | 374 | LED户外广告显示屏 | LED outdoor advertising displays |  |
 | 375 | 电子显示面板 | electronic display panels |  |
 | 376 | 差动开关 | differential switches |  |
-| 377 | 电子管 | vacuum tube | C090092 |
+| 377 | 电子管 | electron tubes | C090092 |
 | 378 | 变流器（电） | power converters |  |
 | 379 | 储能用超级电容器 | supercapacitors for energy storage |  |
 | 380 | 半导体芯片 | semiconductor chips |  |
 | 381 | 电插座 | electrical sockets |  |
 | 382 | 半导体光放大器 | semiconductor optical amplifiers |  |
-| 383 | 高压倍增器 | high-voltage doublers |  |
+| 383 | 高压倍增器 | high-voltage multipliers |  |
 | 384 | 电导体 | conductors, electric | 090141 |
 | 385 | 电流控制装置 | current control devices |  |
 | 386 | 自动定时开关 | time switches, automatic | 090353 |
@@ -2716,7 +2747,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 388 | 反激式变压器 | flyback transformers |  |
 | 389 | 集电器 | collectors, electric | 090129 |
 | 390 | 配电控制台（电） | distribution consoles [electricity] | 090198 |
-| 391 | 通信装置用转换开关 | conversion switches for communication devices |  |
+| 391 | 通信装置用转换开关 | changeover switches for communications equipment |  |
 | 392 | 电子集成电路 | electronic integrated circuits |  |
 | 393 | 碳管 | carbon tube | C090080 |
 | 394 | 磁铁 | magnets | 090023 |
@@ -2730,31 +2761,31 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 402 | OLED（有机发光二极管）显示面板 | OLED (organic light-emitting diode) display panels |  |
 | 403 | 稳压电源 | regulated power supply | C090100 |
 | 404 | 电子束管 | electron beam tube | C090089 |
-| 405 | 交流器（电） | ac converters |  |
+| 405 | 交流器（电） | AC converters |  |
 | 406 | 电气开关板 | electrical switchboards |  |
 | 407 | 电路板 | circuit boards |  |
 | 408 | 减压器（电） | cell switches [electricity] | 090168 |
 | 409 | 室内温控器 | indoor temperature controllers |  |
 | 410 | 电焊变压器 | welding transformers |  |
 | 411 | 量子点发光二极管（QLED） | quantum dot light-emitting diodes [QLED] | 090826 |
-| 412 | 炭精片 | carbon paste sheet | C090076 |
+| 412 | 炭精片 | carbon plates for electrical use | C090076 |
 | 413 | 电压浪涌抑制器 | voltage surge suppressors |  |
 | 414 | 石墨电极 | graphite electrode | C090073 |
-| 415 | 转换插头 | conversion plugs |  |
+| 415 | 转换插头 | plug adapters |  |
 | 416 | 光纤合束器 | fiber optic combiners |  |
 | 417 | 有机发光二极管（OLED） | organic light-emitting diodes [OLED] | 090825 |
 | 418 | 电子调速器 | electronic speed regulators |  |
-| 419 | 无功补偿装置（电） | power compensation devices |  |
+| 419 | 无功补偿装置（电） | reactive power compensation devices |  |
 | 420 | 尿素选择性催化还原用水位传感器 | water level sensors for urea selective catalytic reduction |  |
 | 421 | 感应电压调整器 | inductive voltage regulators |  |
 | 422 | 电阻丝 | resistive wires |  |
 | 423 | 雾化片 | aerosolizing chip | C090132 |
 | 424 | 空调用遥控器 | air conditioner remote controls |  |
-| 425 | 电导率/电阻率变送器 | conductivity/resistance transmitters |  |
+| 425 | 电导率/电阻率变送器 | conductivity and resistivity transmitters |  |
 | 426 | 智能手机用显示屏 | smartphone displays |  |
 | 427 | 频率合成器 | frequency synthesizers |  |
 | 428 | 系统级芯片 | system-on-chip (SoC) |  |
-| 429 | 电源适配器 | electrical adapters | 090730 |
+| 429 | 电源适配器 | power adapters | 090730 |
 | 430 | 薄膜晶体管液晶显示面板 | thin film transistor liquid crystal display panel |  |
 | 431 | 位移变送器 | displacement transducer |  |
 | 432 | 移动电话显示屏 | mobile phone display screen |  |
@@ -2763,10 +2794,10 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 435 | 定时传感器 | timing sensor |  |
 | 436 | 变阻器 | rheostats | 090432 |
 | 437 | 照明开关 | lighting switch |  |
-| 438 | 调相器 | phaser |  |
+| 438 | 调相器 | phase modulators |  |
 | 439 | 电子谐振器 | electronic resonators | 090946 |
 | 440 | 温度变送器 | temperature transmitter |  |
-| 441 | 液位传感器 | level sensor |  |
+| 441 | 液位传感器 | liquid level sensors |  |
 | 442 | 运动传感器 | motion sensors |  |
 | 443 | 吉他放大器 | guitar amplifiers |  |
 | 444 | 高压变压器 | high-voltage transformers |  |
@@ -2774,7 +2805,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 446 | 碳电极 | carbon electrode | C090072 |
 | 447 | 高频开关电源 | high-frequency switching power supplies |  |
 | 448 | 湿度调节器 | humidity regulators |  |
-| 449 | 石墨炭精块 | graphite carbon paste block | C090075 |
+| 449 | 石墨炭精块 | graphite blocks for electrical use | C090075 |
 | 450 | 光学纤维（光导纤维） | optical fibres [light conducting filaments] | 090571 |
 | 451 | 液晶面板 | LCD panels |  |
 | 452 | 有机发光二极管显示面板 | organic light-emitting diode (OLED) display panels |  |
@@ -2783,7 +2814,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 455 | 浊度变送器 | turbidity transmitters |  |
 | 456 | 电流转换器 | current converters |  |
 | 457 | 香蕉插头 | banana plugs |  |
-| 458 | 类脑视觉互补芯片 | brain-like visual complementary chip |  |
+| 458 | 类脑视觉互补芯片 | complementary brain-inspired vision chips |  |
 | 459 | 量子芯片 | quantum chips |  |
 | 460 | 脑机芯片 | brain-computer chip |  |
 | 461 | 旋转变流器 | rotary converter |  |
@@ -2805,22 +2836,27 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 477 | 半导体处理器芯片 | semiconductor processor chips |  |
 | 478 | 同轴继电器 | coaxial relay |  |
 | 479 | 双向触发二极管 | bi-directional trigger diodes |  |
+| 480 | 闪存芯片 | flash memory chips | 090969 |
+| 481 | 半导体图像传感器 | semiconductor image sensors | 090970 |
+| 482 | 显示器导光板 | light guide plates for display screens | 090968 |
 
 ### 0914 — 电器成套设备及控制装置
 
+[Browse group 0914 and check cross-search notes](https://china-trademark.net/classification/0914.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 高压防爆配电装置 | high-pressure explosion-proof power distribution equipment | C090108 |
+| 1 | 高压防爆配电装置 | explosion-proof high-voltage power distribution equipment | C090108 |
 | 2 | 供热管理用电气控制设备 | electric control equipment for heating management |  |
 | 3 | 用于金属加工机械的数字控制装置 | digital control devices for metal processing machinery |  |
 | 4 | 电站自动化装置 | power station automation devices | C090109 |
 | 5 | 供热管理用电控制设备 | electric control equipment for heating management |  |
 | 6 | 热调节装置 | heat regulating apparatus | 090116 |
-| 7 | 直流屏 | dc screen |  |
-| 8 | 避雷装置 | thunderbolt protection device |  |
+| 7 | 直流屏 | DC power supply panels |  |
+| 8 | 避雷装置 | lightning protection devices |  |
 | 9 | 工业遥控操作用电气设备 | electric installations for the remote control of industrial operations | 090130 |
 | 10 | 远距离点火用电子点火装置 | igniting apparatus, electric, for igniting at a distance | 090030 |
-| 11 | 整流用电力装置 | electric apparatus for commutation | 090163 |
+| 11 | 整流用电力装置 | electrical apparatus for rectification | 090163 |
 | 12 | 避雷针 | lightning conductors | 090381 |
 | 13 | 遥控铁路道岔用电动装置 | electro-dynamic apparatus for the remote control of railway points | 090022 |
 | 14 | 避雷器 | lightning arresters | 090955 |
@@ -2828,11 +2864,15 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 
 ### 0915 — 电解装置
 
+[Browse group 0915 and check cross-search notes](https://china-trademark.net/classification/0915.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 非空气、非水处理用电离设备 | ionization apparatus not for the treatment of air or water | 090311 |
 
 ### 0916 — 灭火器具
+
+[Browse group 0916 and check cross-search notes](https://china-trademark.net/classification/0916.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -2851,6 +2891,8 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 
 ### 0918 — 工业用X光机械设备
 
+[Browse group 0918 and check cross-search notes](https://china-trademark.net/classification/0918.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | X射线衍射仪 | X-ray diffractometers |  |
@@ -2863,28 +2905,30 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 
 ### 0919 — 安全救护器具
 
+[Browse group 0919 and check cross-search notes](https://china-trademark.net/classification/0919.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 非医用呼吸装置 | breathing apparatus, not for medical purposes | 090431 |
 | 2 | 非医用X光防护装置 | protection devices against X-rays, not for medical purposes | 090422 |
-| 3 | 坠落防护用安全气囊 | airbags for safety purposes for fall protection | 090887 |
+| 3 | 坠落防护用安全气囊 | airbags for fall protection | 090887 |
 | 4 | 具有空气净化功能的防尘口罩 | dust masks incorporating air purification | 090898 |
 | 5 | 防事故用手套 | gloves for protection against accidents | 090274 |
 | 6 | 体育用保护头盔 | protective helmets for sports | 090656 |
-| 7 | 非人工呼吸用呼吸面具 | non-artificial respiratory masks |  |
+| 7 | 非人工呼吸用呼吸面具 | respiratory masks other than for artificial respiration |  |
 | 8 | 安全网 | safety nets | 090260 |
 | 9 | 消防人员用石棉挡板 | asbestos screens for firefighters | 090689 |
 | 10 | 防事故用石棉手套 | asbestos gloves for protection against accidents | 090034 |
 | 11 | 飞行员防护服 | protective suits for aviators | 090070 |
 | 12 | 滑板用头盔 | skateboard helmets |  |
-| 13 | 防撞头盔 | anti-collision helmets |  |
+| 13 | 防撞头盔 | crash helmets |  |
 | 14 | 护目镜 | goggles | C090115 |
 | 15 | 非医用防护面罩 | protective masks, not for medical purposes | 090338 |
 | 16 | 救护用防水油布 | safety tarpaulins | 090261 |
-| 17 | 救生网 | safety nets | 090260 |
+| 17 | 救生网 | life-saving nets | 090260 |
 | 18 | 航空氧气面罩 | aviation oxygen masks |  |
 | 19 | 非医用过滤空气用呼吸器 | respirators for filtering air, not for medical purposes | 090430 |
-| 20 | 防事故、防辐射、防火用面罩 | anti-accident, anti-radiation, and fire-resistant masks |  |
+| 20 | 防事故、防辐射、防火用面罩 | face masks for protection against accidents, radiation and fire |  |
 | 21 | 橄榄球头盔用下巴带 | chin straps for football helmets |  |
 | 22 | 非医用X光射线防护装置 | non-medical X-ray protection devices |  |
 | 23 | 泳镜 | swimming goggles |  |
@@ -2894,12 +2938,12 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 27 | 工人用防护面罩 | protective face shields for workers | 090210 |
 | 28 | 作为安全头盔的头戴物 | headgear being protective helmets | 090832 |
 | 29 | 火星防护罩 | spark-guards | 090245 |
-| 30 | 氧气转储装置 | oxygen transvasing apparatus | 090377 |
+| 30 | 氧气转储装置 | oxygen transfer apparatus | 090377 |
 | 31 | 耐酸手套 | acid-resistant gloves | C090113 |
 | 32 | 游泳用护目镜 | swimming goggles |  |
 | 33 | 防动物咬伤用防护服 | protective clothing against animal bites |  |
 | 34 | 防止工业捕鱼工人受伤用防切割手套 | cut-resistant gloves for protecting industrial fishing workers from injury |  |
-| 35 | 防止工业捕鱼工人受伤用防刺穿手套 | puncture-resistant gloves for preventing industrial fishing workers from getting injured |  |
+| 35 | 防止工业捕鱼工人受伤用防刺穿手套 | puncture-resistant gloves for the protection of commercial fishing workers |  |
 | 36 | 工业虫害防治用防受伤手套 | protective gloves against injury for industrial pest control |  |
 | 37 | 虫害防治用防受伤手套 | protective gloves against injury for pest control |  |
 | 38 | 养蜂用防受伤手套 | protective gloves against injury for beekeeping |  |
@@ -2909,18 +2953,18 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 42 | 潜水用配重带 | weighted belts for diving |  |
 | 43 | 防事故用网 | nets for protection against accidents | 090259 |
 | 44 | 水肺潜水用面具 | scuba diving masks |  |
-| 45 | 拳击牙套 | boxing mouthpieces |  |
+| 45 | 拳击牙套 | mouthguards for boxing |  |
 | 46 | 棒球击球手头盔 | baseball batting helmets |  |
 | 47 | 防雾安全护目镜 | anti-fog safety goggles |  |
 | 48 | 橄榄球用头盔 | football helmets |  |
-| 49 | 防护头盔用防护面罩 | protective masks for helmets |  |
+| 49 | 防护头盔用防护面罩 | face shields for protective helmets |  |
 | 50 | 潜水呼吸器 | breathing apparatus for underwater swimming | 090355 |
 | 51 | 湿式潜水衣 | wet suits | 090905 |
 | 52 | 头盔用面罩 | visors for helmets | 090047 |
 | 53 | 防事故、防辐射、防火用服装 | clothing for protection against accidents, irradiation and fire | 090005 |
 | 54 | 潜水用鼻夹 | nose clips for divers | 090655 |
 | 55 | 反光安全背心 | reflective safety vests | 090745 |
-| 56 | 防事故和防火灾用鞋 | anti-accident and fire-resistant shoes |  |
+| 56 | 防事故和防火灾用鞋 | footwear for protection against accidents and fire |  |
 | 57 | 救生带 | life belts | 090547 |
 | 58 | 体育用护目镜 | goggles for sports | 090654 |
 | 59 | 防暴盾牌 | riot shields | 090956 |
@@ -2936,7 +2980,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 69 | 救生衣 | life jackets | 090546 |
 | 70 | 潜水用加重带 | weighted belts for diving |  |
 | 71 | 摩托车头盔 | motorcycle helmets |  |
-| 72 | 防毒面具用过滤器 | anti-toxic gas masks with filters |  |
+| 72 | 防毒面具用过滤器 | filters for gas masks |  |
 | 73 | 安全帽 | safety helmets |  |
 | 74 | 防尘面罩 | dust masks |  |
 | 75 | 防护面具 | protective masks |  |
@@ -2955,22 +2999,22 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 88 | 防事故或防伤害用绝缘服装 | insulated clothing for preventing accidents or injuries |  |
 | 89 | 消防员用石棉制防护屏 | asbestos protective screens for firefighters |  |
 | 90 | 工业安全靴 | industrial safety boots |  |
-| 91 | 水下呼吸式潜水用面罩 | underwater breathing diving masks |  |
-| 92 | 海上救生服 | marine life jackets |  |
+| 91 | 水下呼吸式潜水用面罩 | diving masks for breathing underwater |  |
+| 92 | 海上救生服 | marine survival suits |  |
 | 93 | 防火飞行服 | fire-resistant flight suits |  |
 | 94 | 非运载工具座椅用、非体育设备用安全带 | safety restraints, other than for vehicle seats and sports equipment | 090621 |
 | 95 | 防火手套 | fire-resistant gloves |  |
 | 96 | 潜水员手套 | gloves for divers | 090275 |
 | 97 | 游泳训练用呼吸管 | breathing tubes for swimming training |  |
-| 98 | 潜水员用浮力补偿装置 | floatation compensation devices for divers |  |
+| 98 | 潜水员用浮力补偿装置 | buoyancy compensators for divers |  |
 | 99 | 游泳面罩 | swimming masks |  |
-| 100 | 浮潜呼吸管 | snorkeling breathing tubes |  |
+| 100 | 浮潜呼吸管 | snorkels for snorkelling |  |
 | 101 | 耐酸胶鞋 | acid-resistant rubber shoes | C090117 |
-| 102 | 防毒面具 | anti-gas masks |  |
-| 103 | 焊接用头盔 | solderers' helmets | 090114 |
+| 102 | 防毒面具 | gas masks |  |
+| 103 | 焊接用头盔 | welding helmets | 090114 |
 | 104 | 紧急冲淋器 | emergency drench showers | 090962 |
 | 105 | 雪地护目镜 | snow goggles |  |
-| 106 | 牙齿保护器 | teeth protectors | 090414 |
+| 106 | 牙齿保护器 | mouthguards | 090414 |
 | 107 | 水肺潜水用调节器 | regulators for scuba diving |  |
 | 108 | 潜水用水下通气管 | snorkels | 090800 |
 | 109 | 防护面罩用镜片 | lenses for protective masks |  |
@@ -2990,7 +3034,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 123 | 潜水用呼吸调节器 | regulators for diving | 090963 |
 | 124 | 自行车头盔 | bicycle helmets |  |
 | 125 | 救生器械和设备 | life-saving apparatus and equipment | 090295 |
-| 126 | 防事故或防伤害用防护鞋 | anti-accident or fire-resistant protective shoes |  |
+| 126 | 防事故或防伤害用防护鞋 | protective footwear for preventing accidents or injuries |  |
 | 127 | 防事故用绝缘手套 | insulating gloves for protection against accidents | 090901 |
 | 128 | 干式潜水衣 | dry suits | 090903 |
 | 129 | 潜水水母衣 | dive skins | 090904 |
@@ -3002,7 +3046,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 135 | 工业安全鞋 | industrial safety shoes |  |
 | 136 | 游泳护目镜 | swimming goggles |  |
 | 137 | 潜水服 | diving suits | 090162 |
-| 138 | 非运载工具座椅、非体育设备用安全带 | non-vehicle seats and non-sports equipment safety belts |  |
+| 138 | 非运载工具座椅、非体育设备用安全带 | safety belts other than for vehicle seats or sports equipment |  |
 | 139 | 防事故、防伤害用摩托车手防护服 | motorcyclists' clothing for protection against accident or injury | 090932 |
 | 140 | 可折叠安全头盔 | foldable safety helmets |  |
 | 141 | 滑雪护目镜 | ski goggles |  |
@@ -3015,6 +3059,8 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 148 | 骑摩托车用头盔 | motorcycle helmets |  |
 
 ### 0920 — 警报装置，电铃
+
+[Browse group 0920 and check cross-search notes](https://china-trademark.net/classification/0920.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -3032,7 +3078,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 12 | 煤气警报器 | gas alarm |  |
 | 13 | 煤气探测器 | gas detector |  |
 | 14 | 车辆用电锁 | electric locks for vehicles |  |
-| 15 | 电铃按钮 | push buttons for bells | 090093 |
+| 15 | 电铃按钮 | push buttons for electric bells | 090093 |
 | 16 | 电子防盗报警器 | electronic anti-theft alarms |  |
 | 17 | 防盗报警装置 | antitheft alarm device |  |
 | 18 | 门窥视孔（广扩镜） | peepholes [magnifying lenses] for doors | 090312 |
@@ -3047,11 +3093,11 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 27 | 联锁门用电子门禁装置 | electronic access control systems for interlocking doors | 090759 |
 | 28 | 火警报警器 | fire alarms | 090068 |
 | 29 | 电锁 | locks, electric | 090443 |
-| 30 | 无线电频率控制锁 | radio frequency control lock |  |
+| 30 | 无线电频率控制锁 | radio-frequency-controlled locks |  |
 | 31 | 数字门锁 | digital door locks |  |
 | 32 | 防盗报警器 | anti-theft warning apparatus | 090511 |
 | 33 | 警笛 | sirens | 090449 |
-| 34 | 电子防盗装置 | theft prevention installations, electric | 090497 |
+| 34 | 电子防盗装置 | electronic anti-theft devices | 090497 |
 | 35 | 烟雾探测器 | smoke detectors | 090623 |
 | 36 | 汽笛报警器 | whistle alarms | 090013 |
 | 37 | 电子锁 | electronic lock |  |
@@ -3064,23 +3110,25 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 
 ### 0922 — 电池，充电器
 
+[Browse group 0922 and check cross-search notes](https://china-trademark.net/classification/0922.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | N型隧穿氧化层钝化接触太阳能电池 | n-type tunnel oxide layer passivation contact solar cells |  |
+| 1 | N型隧穿氧化层钝化接触太阳能电池 | n-type tunnel oxide passivated contact (TOPCon) solar cells |  |
 | 2 | 叠层电池 | laminated battery |  |
 | 3 | 核电池 | nuclear batteries | 090957 |
-| 4 | 原电池组 | galvanic batteries | 090272 |
+| 4 | 原电池组 | primary battery packs | 090272 |
 | 5 | 发电用太阳能电池板 | solar panels for the production of electricity | 090733 |
 | 6 | 车载手机电池充电器 | in-car mobile phone battery charger |  |
 | 7 | 电池引线 | battery leads |  |
 | 8 | 锂蓄电池 | lithium storage battery |  |
 | 9 | 汽车用蓄电池 | automotive batteries |  |
 | 10 | 阴极反腐蚀装置 | cathodic anti-corrosion apparatus | 090412 |
-| 11 | 蓄电池箱 | battery boxes | 090009 |
-| 12 | 原电池 | galvanic cells | 090218 |
+| 11 | 蓄电池箱 | storage battery boxes | 090009 |
+| 12 | 原电池 | primary cells | 090218 |
 | 13 | 手电筒用电池 | batteries for flashlights |  |
 | 14 | 阳极 | anodes | 090043 |
-| 15 | 电动汽车用充电桩 | charging stations for electric vehicles |  |
+| 15 | 电动汽车用充电桩 | charging posts for electric cars |  |
 | 16 | 备用电池组 | spare battery pack |  |
 | 17 | 原子能电池 | atomic energy battery |  |
 | 18 | 电池 | batteries, electric | 090360 |
@@ -3093,15 +3141,15 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 25 | 电池箱 | battery boxes | 090009 |
 | 26 | 无线充电器 | wireless charger |  |
 | 27 | 手机电池 | cell phone battery |  |
-| 28 | 镍镉蓄电池 | ni-cd rechargeable battery |  |
+| 28 | 镍镉蓄电池 | rechargeable nickel-cadmium batteries |  |
 | 29 | 光伏电池 | photovoltaic cells | 090531 |
-| 30 | 聚合物锂电池 | polymer lithium battery |  |
+| 30 | 聚合物锂电池 | lithium polymer batteries |  |
 | 31 | 阳极电池 | anode batteries | 090044 |
 | 32 | 移动电话电池 | mobile phone battery |  |
 | 33 | 干电池 | dry batteries |  |
-| 34 | 蓄电池充电装置 | battery charging device |  |
-| 35 | 光电池 | photovoltaic cell |  |
-| 36 | 蓄电池用充电器 | battery chargers |  |
+| 34 | 蓄电池充电装置 | charging apparatus for storage batteries |  |
+| 35 | 光电池 | photoelectric cells |  |
+| 36 | 蓄电池用充电器 | chargers for storage batteries |  |
 | 37 | 平板电脑用电池充电器 | battery charger for tablets |  |
 | 38 | 电子香烟电池充电器 | electronic cigarette battery charger |  |
 | 39 | 无线电池充电器 | wireless battery charger |  |
@@ -3113,11 +3161,11 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 45 | 与汽车点烟器连用的USB充电器 | USB charger for use in conjunction with a car cigarette lighter |  |
 | 46 | 电子烟用充电器 | chargers for electronic cigarettes | 090738 |
 | 47 | 电子烟用电池 | batteries for electronic cigarettes | 090780 |
-| 48 | 高压电池 | anode batteries | 090044 |
+| 48 | 高压电池 | high-voltage batteries | 090044 |
 | 49 | 对阴极 | anticathodes | 090507 |
-| 50 | 太阳能电池组件 | solar battery modules |  |
+| 50 | 太阳能电池组件 | solar cell modules |  |
 | 51 | 金属空气电池 | metal air battery |  |
-| 52 | 蓄电池隔板 | battery separator |  |
+| 52 | 蓄电池隔板 | separators for storage batteries |  |
 | 53 | 太阳能充电电池 | solar-powered rechargeable battery |  |
 | 54 | 电池充电器 | battery chargers | 090266 |
 | 55 | 可充电电池 | rechargeable battery |  |
@@ -3134,10 +3182,10 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 66 | 为电动车辆提供动力的充电电池 | rechargeable batteries for powering electric vehicles |  |
 | 67 | 运载工具用电池 | batteries, electric, for vehicles | 090007 |
 | 68 | 电池端子 | battery terminals |  |
-| 69 | 三元锂电池 | three-element lithium battery |  |
-| 70 | 运载工具用蓄电池 | batteries, electric, for vehicles | 090007 |
+| 69 | 三元锂电池 | ternary lithium-ion batteries |  |
+| 70 | 运载工具用蓄电池 | storage batteries for vehicles | 090007 |
 | 71 | 电池组 | battery pack |  |
-| 72 | 电池铅板 | grids for batteries | 090287 |
+| 72 | 电池铅板 | lead plates for batteries | 090287 |
 | 73 | 电子烟电池充电器 | electronic cigarette battery charger |  |
 | 74 | 电话用电池充电器 | battery charger for phones |  |
 | 75 | 钠离子电池 | sodium ion battery |  |
@@ -3156,11 +3204,11 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 88 | 汽车电池 | car battery |  |
 | 89 | 锂离子电池 | lithium-ion battery |  |
 | 90 | 手机电池充电器 | cell phone battery charger |  |
-| 91 | 电池应急启动器 | battery emergency starter |  |
+| 91 | 电池应急启动器 | emergency battery jump starters |  |
 | 92 | 光伏发电板 | photovoltaic solar panels |  |
 | 93 | 智能手机用无线充电器 | wireless charger for smartphones |  |
 | 94 | 电动运载工具用充电站 | charging stations for electric vehicles | 090765 |
-| 95 | 袖珍灯用电池 | pocket lamp powered by batteries |  |
+| 95 | 袖珍灯用电池 | batteries for pocket torches |  |
 | 96 | 移动电源（可充电电池） | power bank (rechargeable battery) | C090137 |
 | 97 | 家用视频游戏机用电池充电器 | battery charger for home video game consoles |  |
 | 98 | 电池模块 | battery modules |  |
@@ -3170,6 +3218,8 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 
 ### 0923 — 电影片，已曝光材料
 
+[Browse group 0923 and check cross-search notes](https://china-trademark.net/classification/0923.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 透明软片（照相） | transparencies [photography] | 090185 |
@@ -3177,20 +3227,23 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 3 | 已曝光的感光微缩胶片 | exposed photosensitive microfilm |  |
 | 4 | 已曝光的幻灯片胶片 | exposed slide film |  |
 | 5 | 非医用X光照片 | X-ray photographs, other than for medical purposes | 090625 |
-| 6 | 动画片 | animated cartoons | 090176 |
+| 6 | 动画片 | animated cartoons |  |
 | 7 | 已曝光的X光胶片 | X-ray films, exposed | 090573 |
 | 8 | 已曝光的照相机胶片 | exposed camera film |  |
-| 9 | 幻灯片（照相） | transparencies [photography] | 090185 |
+| 9 | 幻灯片（照相） | photographic slides | 090185 |
 | 10 | 已曝光的电影胶片 | cinematographic film, exposed | 090550 |
 | 11 | 曝光胶卷 | films, exposed | 090515 |
+| 12 | 胶片动画片 | animated films on film stock | 090176 |
 
 ### 0924 — 其他
+
+[Browse group 0924 and check cross-search notes](https://china-trademark.net/classification/0924.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 准备饮料用具有人工智能的类人机器人 | anthropomorphic robot with artificial intelligence for preparing beverages |  |
-| 2 | 冰箱装饰磁贴 | fridge decoration stickers |  |
-| 3 | 鸽笛 | dove flute |  |
+| 2 | 冰箱装饰磁贴 | decorative refrigerator magnets |  |
+| 3 | 鸽笛 | pigeon whistles |  |
 | 4 | 运动哨 | sports whistles | 090801 |
 | 5 | 叫狗哨子 | dog whistles | 090508 |
 | 6 | 宠物用全球定位系统跟踪项圈 | pet GPS tracking collars |  |
@@ -3198,8 +3251,8 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 8 | 训练动物用电子项圈 | electronic collars to train animals | 090746 |
 | 9 | 照蛋器 | egg-candlers | 090241 |
 | 10 | 冰箱贴（装饰磁铁） | fridge magnets (decorative magnets) |  |
-| 11 | 训练家畜用信号摇铃 | animal signalling rattles for directing livestock | 090839 |
-| 12 | 冰箱磁性贴 | refrigerator magnetic sticker |  |
+| 11 | 训练家畜用信号摇铃 | signal bells for training livestock | 090839 |
+| 12 | 冰箱磁性贴 | refrigerator magnets |  |
 | 13 | 便携式遥控阻车器 | portable remote-controlled vehicle stoppers | C090133 |
 | 14 | 宠物救生衣 | life jackets for pets | 090958 |
 | 15 | 犬用救生衣 | dog life jackets |  |
@@ -3215,4 +3268,4 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*Snapshot synced 18 November 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

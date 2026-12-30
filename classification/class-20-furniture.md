@@ -1,8 +1,8 @@
-# Class 20 — Furniture / 家具
+# Class 20 — 家具 / Furniture
 
 [← Class 19](class-19-non-metallic-building-materials.md) · [All 45 classes](README.md) · [Class 21 →](class-21-housewares-glass.md) · [Search in Class 20](search.md?class=20)
 
-> **Nice Classification, Class 20** — 14 similar groups (类似群) and **741 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 20** — 14 similar groups (类似群) and **747 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
@@ -23,28 +23,30 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 群组 | 类似群名称 | 商品项数 |
 |---|---|---|
 | 2001 | 家具 | 249 |
-| 2002 | 非金属容器及附件 | 94 |
+| 2002 | 非金属容器及附件 | 96 |
 | 2003 | 不属别类的工业、建筑配件 | 52 |
 | 2004 | 镜子、画框及部件 | 23 |
 | 2005 | 不属别类的竹、藤、棕、草制品 | 30 |
-| 2006 | 未加工或半加工的骨、角、牙、介及不属别类的工艺品 | 76 |
+| 2006 | 未加工或半加工的骨、角、牙、介及不属别类的工艺品 | 77 |
 | 2007 | 非金属牌照 | 16 |
 | 2008 | 食品用塑料装饰品 | 3 |
-| 2009 | 禽、畜等动物用制品 | 27 |
+| 2009 | 禽、畜等动物用制品 | 29 |
 | 2010 | 非金属制身份鉴别手环 | 1 |
 | 2011 | 非金属棺材及附件 | 4 |
 | 2012 | 非金属家具附件 | 33 |
 | 2013 | 垫，枕 | 48 |
-| 2014 | 非金属紧固件及门窗附件 | 85 |
+| 2014 | 非金属紧固件及门窗附件 | 86 |
 
 ## Goods and services (中英对照)
 
 ### 2001 — 家具
 
+[Browse group 2001 and check cross-search notes](https://china-trademark.net/classification/2001.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 折叠椅 | folding chairs |  |
-| 2 | 计算机架 | stands for calculating machines | 200212 |
+| 2 | 计算机架 | computer stands |  |
 | 3 | 金属座椅 | seats of metal | 200182 |
 | 4 | 藤制家具 | rattan furniture |  |
 | 5 | 装有脚轮的计算机架（家具） | trolleys for computers [furniture] | 200266 |
@@ -54,24 +56,24 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 9 | 毛巾架（家具） | towel stands [furniture] | 200276 |
 | 10 | 折叠桌 | folding tables |  |
 | 11 | 儿童家具 | children's furniture |  |
-| 12 | 软凳 | soft stools |  |
+| 12 | 软凳 | upholstered stools |  |
 | 13 | 尿布更换台 | diaper changing tables |  |
 | 14 | 床头柜 | nightstands |  |
 | 15 | 帽架 | hat stands | 200053 |
 | 16 | 休闲椅（家具） | leisure chairs (furniture) |  |
 | 17 | 有小脚轮的茶具台 | tea trolleys | 200082 |
-| 18 | 办公桌 | desks |  |
+| 18 | 办公桌 | office desks |  |
 | 19 | 木制家具 | wooden furniture |  |
 | 20 | 浴室凳 | bathroom stools | 200350 |
 | 21 | 金属桌 | tables of metal | 200188 |
 | 22 | 便携式书桌 | portable desks | 200339 |
 | 23 | 椅子（座椅） | chairs [seats] | 200050 |
 | 24 | 金属陈列柜 | metal display cabinets |  |
-| 25 | 餐边柜 | dining room cabinets |  |
-| 26 | 索引卡片柜（家具） | index cabinets [furniture] | 200043 |
+| 25 | 餐边柜 | sideboards |  |
+| 26 | 索引卡片柜（家具） | index card cabinets [furniture] | 200043 |
 | 27 | 客厅家具 | living room furniture |  |
-| 28 | 茶几 | tea table | C200006 |
-| 29 | 首饰展示架 | jewellery organizer displays | 200292 |
+| 28 | 茶几 | coffee tables | C200006 |
+| 29 | 首饰展示架 | jewellery display stands | 200292 |
 | 30 | 床护栏 | bed railings |  |
 | 31 | 立式书桌 | standing desks | 200152 |
 | 32 | 浴室用家具 | bathroom furniture |  |
@@ -108,27 +110,27 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 63 | 屏风（家具） | screens [furniture] | 200165 |
 | 64 | 浴室柜子（家具） | bathroom cabinets (furniture) |  |
 | 65 | 商品展示架（家具） | product display racks (furniture) |  |
-| 66 | 演示板（家具） | demo boards (furniture) |  |
+| 66 | 演示板（家具） | presentation boards [furniture] |  |
 | 67 | 文件柜用搁板 | shelves for file cabinets | 200062 |
 | 68 | 宴会椅 | banquet chairs |  |
 | 69 | 酒架 | wine racks |  |
-| 70 | 档案架（家具） | file cabinets (furniture) |  |
+| 70 | 档案架（家具） | filing racks [furniture] |  |
 | 71 | 办公室用座椅 | office chairs |  |
 | 72 | 定制的厨房家具 | customized kitchen furniture |  |
 | 73 | 豆袋沙发 | bean bag sofas |  |
 | 74 | 餐具柜（家具） | kitchen dressers [furniture] | 200351 |
 | 75 | 米柜 | rice cabinets |  |
-| 76 | 双人沙发 | double sofas |  |
+| 76 | 双人沙发 | two-seater sofas |  |
 | 77 | 箱型弹簧床垫 | box spring mattresses |  |
 | 78 | 便携式可折叠体育场座椅 | portable foldable stadium seats |  |
-| 79 | 摇篮 | bassinets | 200023 |
+| 79 | 摇篮 | cradles | 200023 |
 | 80 | 制图桌 | drafting tables | 200083 |
 | 81 | 吧椅 | bar chairs |  |
 | 82 | 床架（木制） | bedsteads of wood | 200026 |
 | 83 | 折叠床 | folding beds |  |
 | 84 | 搁板桌 | shelf tables |  |
 | 85 | 餐具架 | cutlery racks |  |
-| 86 | 送餐车（家具） | dinner wagons [furniture] | 200222 |
+| 86 | 送餐车（家具） | serving trolleys [furniture] | 200222 |
 | 87 | 非医用水压床 | non-medical hydraulic beds |  |
 | 88 | 婴儿用高椅 | high chairs for babies | 200257 |
 | 89 | 搁脚凳 | footstools | 200321 |
@@ -136,7 +138,7 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 91 | 办公用椅 | office chairs |  |
 | 92 | 办公家具 | office furniture | 200037 |
 | 93 | 金属搁架 | metal shelves |  |
-| 94 | 躺椅 | chaise longues | 200051 |
+| 94 | 躺椅 | chaises longues | 200051 |
 | 95 | 便携式婴儿摇床 | portable baby rocking cradles |  |
 | 96 | 长靠椅 | settees | 200184 |
 | 97 | 花盆台座 | flower-pot pedestals | 200116 |
@@ -148,12 +150,12 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 103 | 花架（家具） | flower-stands [furniture] | 200115 |
 | 104 | 绘图桌 | drawing desk | C200001 |
 | 105 | 浴室柜（家具） | bathroom vanities [furniture] | 200345 |
-| 106 | 食品橱 | meat safes | 200122 |
+| 106 | 食品橱 | food storage cupboards | 200122 |
 | 107 | 盥洗台（家具） | washstands [furniture] | 200137 |
 | 108 | 按摩用椅 | massage chairs |  |
 | 109 | 鞋柜 | shoe cabinets |  |
 | 110 | 床 | beds | 200102 |
-| 111 | 打字机架 | typing desks | 200095 |
+| 111 | 打字机架 | typewriter stands |  |
 | 112 | 搁架（家具） | furniture shelves | 200172 |
 | 113 | 写字台 | writing desks | 200180 |
 | 114 | 扶手椅 | armchairs | 200063 |
@@ -167,7 +169,7 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 122 | 理发座椅 | hairdressers' chairs | 200241 |
 | 123 | 植物搁架 | plant shelves |  |
 | 124 | 门廊秋千椅 | porch swing chairs |  |
-| 125 | 桌用计算机键盘托 | computer keyboard trays | 200375 |
+| 125 | 桌用计算机键盘托 | keyboard trays for desks | 200375 |
 | 126 | 座椅家具 | seating furniture |  |
 | 127 | 膝上桌 | lap desks | 200338 |
 | 128 | 学校用家具 | school furniture | 200094 |
@@ -186,11 +188,11 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 141 | 花盆架 | flowerpot stands |  |
 | 142 | 曲木家具 | bentwood furniture |  |
 | 143 | 软垫家具 | upholstered furniture |  |
-| 144 | 陈列架（家具） | display stand furniture | 200057 |
+| 144 | 陈列架（家具） | display stands [furniture] | 200057 |
 | 145 | 衣柜 | wardrobes | 200320 |
 | 146 | 衣架 | coat hangers | 200059 |
 | 147 | 头靠（家具） | head-rests [furniture] | 200052 |
-| 148 | 仿古家具 | antique furniture |  |
+| 148 | 仿古家具 | antique-style furniture |  |
 | 149 | 衣物架 | valet stands | 200310 |
 | 150 | 双层床 | bunk beds |  |
 | 151 | 有抽屉的橱 | chests of drawers | 200066 |
@@ -198,22 +200,22 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 153 | 无腿橱柜 | legless cabinets |  |
 | 154 | 柔韧木材制床垫 | mattresses made from flexible wood |  |
 | 155 | 陈列柜（家具） | showcases [furniture] | 200200 |
-| 156 | 座椅 | chairs [seats] | 200050 |
+| 156 | 座椅 | seats | 200050 |
 | 157 | 婴儿学步车 | infant walkers | 200258 |
 | 158 | 日式靠手 | Japanese armrests |  |
 | 159 | 日式无腿靠椅 | Japanese legless chairs |  |
 | 160 | 东方折壁式屏风 | oriental folding screens |  |
-| 161 | 东方单板屏风 | oriental veneer screens |  |
-| 162 | 美容用躺椅 | beauty massage chairs |  |
+| 161 | 东方单板屏风 | Oriental single-panel screens |  |
+| 162 | 美容用躺椅 | reclining chairs for beauty treatments |  |
 | 163 | 化妆台（梳妆台） | dressing tables (vanities) |  |
-| 164 | 斜靠背扶手椅 | reclining chairs with slanted backs |  |
+| 164 | 斜靠背扶手椅 | reclining armchairs |  |
 | 165 | 商品陈列用家具 | product display furniture |  |
 | 166 | 房屋、办公室和花园用家具 | furniture for homes, offices, and gardens |  |
 | 167 | 庭院用塑料家具 | plastic furniture for gardens |  |
 | 168 | 商品展示柜 | product display cabinets |  |
 | 169 | 梳妆台 | dressing tables | 200189 |
-| 170 | 固定式墙边桌 | console tables | 200308 |
-| 171 | 坐卧两用折椅 | folding chairs for sitting and lying |  |
+| 170 | 固定式墙边桌 | fixed wall tables | 200308 |
+| 171 | 坐卧两用折椅 | folding chairs convertible into loungers |  |
 | 172 | 带镜子的橱柜 | mirrored cabinets |  |
 | 173 | 琴凳 | piano stool | C200007 |
 | 174 | 阅览架 | reading racks |  |
@@ -226,7 +228,7 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 181 | 边桌 | side tables |  |
 | 182 | 餐椅 | dining chairs |  |
 | 183 | 脚凳 | footstools |  |
-| 184 | 服装架 | costume stands | 200038 |
+| 184 | 服装架 | clothes racks | 200038 |
 | 185 | 竹制家具 | bamboo furniture |  |
 | 186 | 大理石桌 | marble tables |  |
 | 187 | 手推车（家具） | trolleys [furniture] | 200254 |
@@ -243,8 +245,8 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 198 | 行李寄存柜 | luggage lockers | 200347 |
 | 199 | 凳子 | stools | 200235 |
 | 200 | 婴儿床 | cots for babies | 200316 |
-| 201 | 书桌 | desks | 200036 |
-| 202 | 打字台 | typing desks | 200095 |
+| 201 | 书桌 | writing desks | 200036 |
+| 202 | 打字台 | typing desks |  |
 | 203 | 搁物架（家具） | racks [furniture] | 200108 |
 | 204 | 餐具架（家具） | plate racks [furniture] | 200198 |
 | 205 | 浴室柜橱 | bathroom cabinets |  |
@@ -254,18 +256,18 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 209 | 金属储物柜 | metal lockers |  |
 | 210 | 充气家具 | inflatable furniture | 200288 |
 | 211 | 贮存架 | storage shelves |  |
-| 212 | 书架 | bookcases |  |
+| 212 | 书架 | bookshelves |  |
 | 213 | 按摩用床 | massage tables | 200229 |
 | 214 | 露营桌 | camping tables |  |
 | 215 | 可调床 | adjustable beds |  |
-| 216 | 长椅子 | long chairs |  |
+| 216 | 长椅子 | benches for seating |  |
 | 217 | 钥匙柜 | key cabinets |  |
 | 218 | 乳胶床垫 | latex mattresses |  |
 | 219 | 摇椅 | rocking chair | C200040 |
 | 220 | 露营家具 | camping furniture |  |
 | 221 | 衣服罩（衣柜） | covers for clothing [wardrobe] | 200129 |
 | 222 | 储物架 | shelves for storage | 200191 |
-| 223 | 便携式摇篮 | portable cribs |  |
+| 223 | 便携式摇篮 | portable cradles |  |
 | 224 | 运动场用长凳 | playground benches |  |
 | 225 | 用于坐式按摩的人体工学椅 | ergonomic chairs for seated massage | 200364 |
 | 226 | 纸板存放架 | racks for storing cardboard | 200366 |
@@ -277,7 +279,7 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 232 | 床架 | bed bases | 200185 |
 | 233 | 枪架 | gun racks | 200118 |
 | 234 | 金属橱柜 | metal cabinets |  |
-| 235 | 婴儿摇床 | bassinets | 200023 |
+| 235 | 婴儿摇床 | rocking cradles for babies | 200023 |
 | 236 | 美容柜（家具） | beauty cabinet (furniture) | C200002 |
 | 237 | 弹簧床垫 | spring mattresses |  |
 | 238 | 非医用充气床 | air beds, not for medical purposes | 200326 |
@@ -285,15 +287,17 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 240 | 家用神龛 | home shrines |  |
 | 241 | 木材替代品制家具 | furniture made from wood substitutes |  |
 | 242 | 芦苇制屏风 | reed screens |  |
-| 243 | 行动不便者用椅 | chairs for the disabled |  |
+| 243 | 行动不便者用椅 | chairs for people with reduced mobility |  |
 | 244 | 可升降的桌子 | height-adjustable desks |  |
 | 245 | 床垫 | mattresses | 200079 |
-| 246 | 婴儿玩耍用携带式围栏 | playpens for babies | 200022 |
+| 246 | 婴儿玩耍用携带式围栏 | portable playpens for babies | 200022 |
 | 247 | 木床 | wooden beds |  |
-| 248 | 图书架 | book shelves |  |
+| 248 | 图书架 | bookshelves |  |
 | 249 | 桌子 | tables | 200070 |
 
 ### 2002 — 非金属容器及附件
+
+[Browse group 2002 and check cross-search notes](https://china-trademark.net/classification/2002.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -303,7 +307,7 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 4 | 木制工业包装容器 | wooden industrial packaging containers |  |
 | 5 | 用于搬运非金属压缩气瓶的专用罩 | covers specially made for handling and transport of bottles, not of metal, for compressed gas | 200355 |
 | 6 | 非金属大桶 | vats, not of metal | 200081 |
-| 7 | 非金属、非砖石容器（储液或储气用） | reservoirs, not of metal nor of masonry | 200174 |
+| 7 | 非金属、非砖石容器（储液或储气用） | containers, not of metal or masonry, for storing liquids or gases | 200174 |
 | 8 | 食品包装用塑料托盘 | plastic trays for food packaging |  |
 | 9 | 瓶用非金属螺旋盖 | screw tops, not of metal, for bottles | 200285 |
 | 10 | 塑料盒 | plastic box |  |
@@ -313,7 +317,7 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 14 | 装卸用非金属货盘 | loading pallets, not of metal | 200054 |
 | 15 | 非金属密封盖 | sealing caps, not of metal | 200214 |
 | 16 | 家用非金属、非砖石水箱 | non-metallic and non-masonry water tanks for household use |  |
-| 17 | 非金属、非砖石蓄水池 | reservoirs, not of metal nor of masonry | 200174 |
+| 17 | 非金属、非砖石蓄水池 | water reservoirs, not of metal or masonry | 200174 |
 | 18 | 超市购物用非金属手提篮 | hand-held supermarket shopping baskets, not of metal | 200372 |
 | 19 | 非金属筐 | baskets, not of metal | 200243 |
 | 20 | 塑料储存容器 | plastic storage containers |  |
@@ -321,12 +325,12 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 22 | 存储和运输用非金属板条箱 | crates, not of metal [storage, transport] | 200128 |
 | 23 | 工业包装用木箱 | wooden boxes for industrial packaging |  |
 | 24 | 滗析葡萄酒用木桶 | casks of wood for decanting wine | 200017 |
-| 25 | 桶用非金属塞 | plugs, not of metal | 200213 |
+| 25 | 桶用非金属塞 | non-metallic bungs for barrels | 200213 |
 | 26 | 木桶板 | staves of wood | 200087 |
 | 27 | 工业用竹篮 | industrial bamboo baskets |  |
 | 28 | 液态燃料用非金属容器 | containers, not of metal, for liquid fuel | 200065 |
-| 29 | 非金属、非砖石信箱 | non-metallic, non-brick mailboxes |  |
-| 30 | 塑料周转箱 | plastic reusable boxes | C200009 |
+| 29 | 非金属、非砖石信箱 | mailboxes not made of metal or masonry |  |
+| 30 | 塑料周转箱 | reusable plastic crates | C200009 |
 | 31 | 玩具箱 | chests for toys | 200256 |
 | 32 | 软木瓶塞 | cork bottle stopper |  |
 | 33 | 非金属琵琶桶 | barrels, not of metal | 200210 |
@@ -344,41 +348,41 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 45 | 桶用非金属龙头 | taps, not of metal, for casks | 200042 |
 | 46 | 塑料贮存容器 | plastic storage containers |  |
 | 47 | 木制贮藏罐 | wooden storage tanks |  |
-| 48 | 邮寄用塑料卷筒 | plastic roll for mail delivery |  |
+| 48 | 邮寄用塑料卷筒 | plastic mailing tubes |  |
 | 49 | 非金属、非石制工业用贮水池 | non-metallic, non-stone industrial water tanks |  |
-| 50 | 非金属、非砖石制气体贮藏罐 | non-metallic, non-brick-stone gas storage tanks |  |
-| 51 | 工业包装容器用塑料瓶塞 | plastic bottle caps for industrial packaging containers |  |
+| 50 | 非金属、非砖石制气体贮藏罐 | gas storage tanks not made of metal or masonry |  |
+| 51 | 工业包装容器用塑料瓶塞 | plastic bottle stoppers for industrial packaging containers |  |
 | 52 | 工业包装容器用木制盖子 | wooden lids for industrial packaging containers |  |
-| 53 | 工业包装容器用木塞 | wooden corks for industrial packaging containers |  |
-| 54 | 非金属、非砖石贮液容器 | non-metallic, non-brick and stone liquid storage containers |  |
+| 53 | 工业包装容器用木塞 | wooden stoppers for industrial packaging containers |  |
+| 54 | 非金属、非砖石贮液容器 | liquid storage containers not made of metal or masonry |  |
 | 55 | 软木制塞 | cork stopper |  |
-| 56 | 仿软木制塞 | cork-like stopper |  |
+| 56 | 仿软木制塞 | stoppers of imitation cork |  |
 | 57 | 非金属、非砖石制贮存容器（贮液或贮气用） | non-metallic, non-masonry storage containers (for storing liquids or gases) |  |
 | 58 | 非金属制固定式毛巾分配器 | non-metallic fixed towel dispenser |  |
 | 59 | 运输用非金属货盘 | transport pallets, not of metal | 200145 |
 | 60 | 塑料包装容器 | packaging containers of plastic | 200100 |
 | 61 | 非金属制垃圾箱（非家用） | dustbins, not of metal, other than for household purposes | 200376 |
 | 62 | 非金属制垃圾桶（非家用） | dustbins, not of metal, other than for household purposes | 200376 |
-| 63 | 非金属制五加仑装汽油罐 | jerrycans, not of metal | 200311 |
+| 63 | 非金属制五加仑装汽油罐 | five-gallon petrol cans, not of metal | 200311 |
 | 64 | 木箱 | wooden box |  |
 | 65 | 瓶用非金属紧固塞 | bottle closures, not of metal | 200220 |
 | 66 | 装瓶用木箱 | bottle casings of wood | 200238 |
 | 67 | 木制或塑料制箱 | boxes of wood or plastic | 200315 |
 | 68 | 装压缩气体或液体空气用非金属容器 | containers, not of metal, for compressed gas or liquid air | 200348 |
 | 69 | 装压缩气体或液态空气用非金属瓶（容器） | bottles [containers], not of metal, for compressed gas or liquid air | 200349 |
-| 70 | 非金属制非医用户外垃圾箱 | waste dumpsters, not of metal, other than for medical use | 200358 |
+| 70 | 非金属制非医用户外垃圾箱 | outdoor waste bins, not of metal, other than for medical use | 200358 |
 | 71 | 非金属制回收箱 | recycling bins, not of metal | 200359 |
 | 72 | 非金属工具箱（空） | tool chests, not of metal, empty | 200302 |
 | 73 | 非金属工具箱（空的） | non-metallic toolbox (empty) |  |
 | 74 | 非金属桶架 | cask stands, not of metal | 200120 |
-| 75 | 面包店用面包筐 | bakers' bread baskets | 200163 |
-| 76 | 非金属瓶塞 | bottle closures, not of metal | 200220 |
+| 75 | 面包店用面包筐 | bakers' bread baskets |  |
+| 76 | 非金属瓶塞 | bottle stoppers, not of metal | 200220 |
 | 77 | 软木塞 | corks | 200030 |
 | 78 | 桶用非金属活嘴 | non-metallic taps for barrels |  |
 | 79 | 非金属工具盒（空） | tool boxes, not of metal, empty | 200301 |
 | 80 | 非金属桶 | casks, not of metal | 200119 |
 | 81 | 运输用非金属容器 | non-metallic containers for transportation |  |
-| 82 | 非金属、非砖石容器（贮液或贮气用） | non-metallic, non-brick containers (for storing liquids or gases) |  |
+| 82 | 非金属、非砖石容器（贮液或贮气用） | containers for storing liquids or gases, not of metal or masonry |  |
 | 83 | 木制琵琶桶 | wooden barrels |  |
 | 84 | 瓶用非玻璃、非金属、非橡胶塞子 | stoppers for bottles, not of glass, metal or rubber |  |
 | 85 | 鱼篮 | fishing baskets | 200021 |
@@ -391,8 +395,12 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 92 | 非金属、非砖石制气体储藏罐 | non-metallic, non-masonry gas storage tanks |  |
 | 93 | 非金属、非砖石储液容器 | non-metallic, non-masonry liquid storage containers |  |
 | 94 | 木制储藏罐 | wooden storage tanks |  |
+| 95 | 低温储存或运输用非金属制杜瓦瓶 | non-metallic Dewar flasks for cryogenic storage or transport | 200387 |
+| 96 | 面包发酵篮 | bread proofing baskets | 200163 |
 
 ### 2003 — 不属别类的工业、建筑配件
+
+[Browse group 2003 and check cross-search notes](https://china-trademark.net/classification/2003.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -402,14 +410,14 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 4 | 缆绳用非金属夹 | non-metallic clamps for cable ropes |  |
 | 5 | 刷子托座 | brush mountings | 200033 |
 | 6 | 塑料阀门（非机器部件） | valves of plastic, other than parts of machines | 200186 |
-| 7 | 挂钥匙用钥匙板 | keyboards for hanging keys | 200197 |
+| 7 | 挂钥匙用钥匙板 | key racks with hooks | 200197 |
 | 8 | 非金属挂包钩 | bag hangers, not of metal | 200304 |
 | 9 | 金属制钳工台 | metal workbench for metalworking |  |
 | 10 | 软管用非机械、非金属卷轴 | non-mechanical, non-metallic reel for hoses |  |
 | 11 | 非金属折梯 | non-metallic folding ladder |  |
 | 12 | 软管用非机械式、非金属卷盘 | reels, not of metal, non-mechanical, for flexible hoses | 200103 |
-| 13 | 花园浇水软管用手动式非金属卷盘 | manual non-metallic reel for watering the garden |  |
-| 14 | 码头用非金属制系缆角 | non-metallic mooring angle brackets for use at docks |  |
+| 13 | 花园浇水软管用手动式非金属卷盘 | manually operated non-metallic garden hose reels |  |
+| 14 | 码头用非金属制系缆角 | non-metallic mooring cleats for docks |  |
 | 15 | 车辆用塑料坡道 | plastic ramps for use with vehicles | 200328 |
 | 16 | 非金属制手持旗杆 | hand-held flagpoles, not of metal | 200333 |
 | 17 | 非金属花园用桩 | non-metallic garden stakes |  |
@@ -423,7 +431,7 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 25 | 塑料水管阀 | water-pipe valves of plastic | 200236 |
 | 26 | 洗涤槽用可拆卸的罩 | removable covers for sinks | 200099 |
 | 27 | 壁炉隔屏（家具） | screens for fireplaces [furniture] | 200046 |
-| 28 | 软梯 | soft ladders | C200041 |
+| 28 | 软梯 | rope ladders | C200041 |
 | 29 | 非金属喷嘴 | nozzles, not of metal | 200379 |
 | 30 | 工作台面 | worktop |  |
 | 31 | 袋子用塑料封口夹 | clips of plastic for sealing bags | 200313 |
@@ -451,40 +459,44 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 
 ### 2004 — 镜子、画框及部件
 
+[Browse group 2004 and check cross-search notes](https://china-trademark.net/classification/2004.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 浴室化妆镜 | bathroom makeup mirrors |  |
-| 2 | 画框托架 | picture frame brackets | 200226 |
+| 2 | 画框托架 | picture frame brackets |  |
 | 3 | 镀银玻璃（镜子） | silvered glass [mirrors] | 200013 |
 | 4 | 图画和相片用框 | picture and photo frames |  |
 | 5 | 个人随身化妆镜 | personal portable makeup mirrors |  |
-| 6 | 画框挂杆 | picture frame brackets | 200226 |
+| 6 | 画框挂杆 | picture hanging rods |  |
 | 7 | 画框 | picture frames | 200225 |
 | 8 | 相片框 | photo frames |  |
 | 9 | 画框边条 | mouldings for picture frames | 200190 |
-| 10 | 非贵金属制画框 | non-precious metal picture frames |  |
+| 10 | 非贵金属制画框 | picture frames not made of precious metal |  |
 | 11 | 皮革制画框 | leather picture frames |  |
 | 12 | 剃须镜 | shaving mirrors |  |
 | 13 | 相框边条 | mouldings for picture frames | 200190 |
 | 14 | 镜砖 | mirror tiles | 200261 |
 | 15 | 镜子（玻璃镜） | mirrors [looking glasses] | 200193 |
 | 16 | 贵金属制画框 | precious metal picture frames |  |
-| 17 | 镜框 | picture frames |  |
+| 17 | 镜框 | mirror frames |  |
 | 18 | 纸制画框 | paper picture frames |  |
 | 19 | 浴室镜 | bathroom mirrors |  |
 | 20 | 手持镜子（化妆镜） | hand-held mirrors [toilet mirrors] | 200274 |
 | 21 | 镜子 | mirrors |  |
-| 22 | 可转动穿衣镜 | rotating dressing mirrors |  |
+| 22 | 可转动穿衣镜 | swivelling full-length mirrors |  |
 | 23 | 装饰镜 | decorative mirrors |  |
 
 ### 2005 — 不属别类的竹、藤、棕、草制品
+
+[Browse group 2005 and check cross-search notes](https://china-trademark.net/classification/2005.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 半加工的藤 | semi-processed rattan |  |
 | 2 | 草工艺品 | grass crafts | C200043 |
 | 3 | 稻草编辫状物 | straw plaits | 200161 |
-| 4 | 藤编制品（不包括鞋、帽、席、垫） | rattan products (excluding shoes, hats, mats, and cushions) | C200015 |
+| 4 | 藤编制品（不包括鞋、帽、席、垫） | woven rattan goods, excluding footwear, hats, mats and cushions | C200015 |
 | 5 | 手持折扇 | handheld folding fans |  |
 | 6 | 草编织物（草席除外） | plaited straw, except matting | 200160 |
 | 7 | 未加工的藤 | unprocessed rattan |  |
@@ -499,13 +511,13 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 16 | 柳条制品 | wickerwork | 200199 |
 | 17 | 稻草制镶边 | straw edgings | 200162 |
 | 18 | 芦苇（编织用料） | reeds [plaiting materials] | 200178 |
-| 19 | 草编制品（不包括鞋、帽、席、垫） | straw products (excluding shoes, hats, mats, and cushions) | C200017 |
-| 20 | 藤条制小雕像 | rattan-made small statues |  |
+| 19 | 草编制品（不包括鞋、帽、席、垫） | woven straw goods, excluding footwear, hats, mats and cushions | C200017 |
+| 20 | 藤条制小雕像 | rattan figurines |  |
 | 21 | 藤（未加工或半加工原料） | rattan (unprocessed or semi-processed raw materials) |  |
 | 22 | 苇、藤或竹制遮光帘 | shade curtains made of reeds, rattan, or bamboo |  |
 | 23 | 未加工或半加工竹子 | bamboo, unworked or semi-worked | 200019 |
 | 24 | 竹编制品（不包括帽、席、垫） | bamboo woven products (excluding hats, mats, and cushions) | C200014 |
-| 25 | 草（编织原料） | grass (woven raw material) | C200042 |
+| 25 | 草（编织原料） | grass for plaiting | C200042 |
 | 26 | 个人用扇（非电动） | fans for personal use, non-electric | 200110 |
 | 27 | 竹制工艺品 | bamboo crafts |  |
 | 28 | 未加工或半加工的藤 | rattan, unworked or semi-worked | 200133 |
@@ -513,6 +525,8 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 30 | 麦秆工艺品 | wheat straw handicrafts | C200026 |
 
 ### 2006 — 未加工或半加工的骨、角、牙、介及不属别类的工艺品
+
+[Browse group 2006 and check cross-search notes](https://china-trademark.net/classification/2006.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -527,7 +541,7 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 9 | 动物爪 | animal claws | 200010 |
 | 10 | 软木工艺品 | cork crafts | C200025 |
 | 11 | 塑料雕塑 | plastic sculpture |  |
-| 12 | 木、蜡、石膏或塑料制半身雕像 | half-body statues made of wood, wax, plaster, or plastic |  |
+| 12 | 木、蜡、石膏或塑料制半身雕像 | busts of wood, wax, plaster or plastic |  |
 | 13 | 黄琥珀 | yellow amber | 200005 |
 | 14 | 裁缝用人体模型 | tailors' dummies | 200064 |
 | 15 | 木、蜡、石膏或塑料制小塑像 | figurines of wood, wax, plaster or plastic | 200239 |
@@ -554,15 +568,15 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 36 | 动物角 | animal horns | 200035 |
 | 37 | 未加工的或半加工鲸须 | whalebone, unworked or semi-worked | 200018 |
 | 38 | 玻璃钢工艺品 | fiberglass handicrafts | C200030 |
-| 39 | 人造琥珀条 | ambroid bars | 200203 |
+| 39 | 人造琥珀条 | ambroid bars |  |
 | 40 | 贝壳 | shells | 200233 |
 | 41 | 木雕 | wood carving |  |
 | 42 | 仿制玳瑁 | imitation tortoiseshell | 200045 |
 | 43 | 坚果壳制工艺品 | crafts made from nut shells |  |
 | 44 | 装饰珠帘 | bead curtains for decoration | 200167 |
-| 45 | 人体模型 | tailors' dummies | 200064 |
+| 45 | 人体模型 | mannequins | 200064 |
 | 46 | 牡蛎壳 | oyster shells | 200090 |
-| 47 | 石膏制小雕像 | small statues made of gypsum |  |
+| 47 | 石膏制小雕像 | plaster figurines |  |
 | 48 | 风铃（装饰） | wind chimes [decoration] | 200268 |
 | 49 | 石膏塑像 | plaster statue |  |
 | 50 | 人造琥珀板 | ambroid plates | 200204 |
@@ -570,30 +584,33 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 52 | 珍珠母（未加工或半加工的） | mother-of-pearl, unworked or semi-worked | 200153 |
 | 53 | 象牙棕榈 | corozo | 200076 |
 | 54 | 动物蹄 | animal hooves | 200179 |
-| 55 | 动物标本 | stuffed animals | 200006 |
+| 55 | 动物标本 | taxidermy specimens of animals | 200006 |
 | 56 | 琥珀小雕像 | small amber sculpture |  |
 | 57 | 木、蜡、石膏或塑料制塑像 | statues of wood, wax, plaster or plastic | 200187 |
-| 58 | 未加工或半加工角、牙、介制品 | unprocessed or semi-processed horn, bone and shell articles | C200022 |
-| 59 | 具有造型的手提电话（装饰） | ornamental mobile phone (decoration) | C200038 |
+| 58 | 未加工或半加工角、牙、介制品 | unworked or semi-worked articles of horn, animal teeth or shell | C200022 |
+| 59 | 具有造型的手提电话（装饰） | decoratively shaped mobile phones | C200038 |
 | 60 | 珊瑚 | coral | 200071 |
 | 61 | 蜡制艺术品 | wax artworks |  |
 | 62 | 塑料制塑像 | plastic statues |  |
 | 63 | 海泡石 | meerschaum | 200098 |
 | 64 | 木、蜡、石膏或塑料制奖杯 | prize cups of wood, wax, plaster or plastic | 200367 |
 | 65 | 泥塑工艺品 | clay sculpture crafts | C200029 |
-| 66 | 鸟类标本 | stuffed birds | 200156 |
+| 66 | 鸟类标本 | taxidermy specimens of birds | 200156 |
 | 67 | 木、蜡、石膏或塑料制雕像纪念杯 | commemorative statuary cups of wood, wax, plaster or plastic | 200365 |
 | 68 | 木制雕塑 | wooden sculpture |  |
 | 69 | 树皮画 | bark painting | C200028 |
 | 70 | 装饰风铃 | decorative wind chimes |  |
 | 71 | 贝壳（未加工或半加工的） | shells (unprocessed or semi-processed) |  |
-| 72 | 展示服装用人体模特模型 | display mannequin models for clothing |  |
+| 72 | 展示服装用人体模特模型 | mannequins for displaying clothes |  |
 | 73 | 捕梦网（装饰品） | dream catcher (decoration) |  |
 | 74 | 动物牙（未加工或半加工材料） | animal teeth (unprocessed or semi-processed materials) |  |
 | 75 | 塑料制艺术品 | plastic artworks |  |
 | 76 | 海螺壳 | conch shell |  |
+| 77 | 蜡、塑料或树脂制仿真食品模型 | imitation food models made of wax, plastic or resin | ‌200388 |
 
 ### 2007 — 非金属牌照
+
+[Browse group 2007 and check cross-search notes](https://china-trademark.net/classification/2007.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -601,11 +618,11 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 2 | 木制或塑料制招牌 | placards of wood or plastics | 200096 |
 | 3 | 塑料钥匙卡（未编码、非磁性） | plastic key cards, not encoded and not magnetic | 200260 |
 | 4 | 展示板 | display boards | 200002 |
-| 5 | 立式木制标志牌 | vertical wooden signage |  |
-| 6 | 立式塑料标志牌 | vertical plastic signage |  |
+| 5 | 立式木制标志牌 | freestanding wooden signs |  |
+| 6 | 立式塑料标志牌 | freestanding plastic signs |  |
 | 7 | 非金属制门铭牌 | non-metallic door nameplates |  |
 | 8 | 服装用塑料制缝制标签 | sew-on tags of plastic for clothing | 200360 |
-| 9 | 非金属身份牌 | nameplates, not of metal | 200154 |
+| 9 | 非金属身份牌 | identity plates, not of metal | 200154 |
 | 10 | 塑料标签 | labels of plastic | 200307 |
 | 11 | 木头或塑料标志牌 | signboards of wood or plastics | 200253 |
 | 12 | 广告气球 | advertising balloons |  |
@@ -616,6 +633,8 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 
 ### 2008 — 食品用塑料装饰品
 
+[Browse group 2008 and check cross-search notes](https://china-trademark.net/classification/2008.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 塑料制蛋糕装饰品 | plastic cake decorations |  |
@@ -624,16 +643,18 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 
 ### 2009 — 禽、畜等动物用制品
 
+[Browse group 2009 and check cross-search notes](https://china-trademark.net/classification/2009.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 非金属制狗便袋分配器 | dispensers, not of metal, for dog waste bags | 200295 |
-| 2 | 鸟巢 | birdhouses | 200312 |
+| 2 | 鸟巢 | nests for birds | 200312 |
 | 3 | 蜂箱 | beehives | 200001 |
 | 4 | 宠物靠垫 | pet cushions | 200271 |
 | 5 | 宠物美容台支臂 | pet grooming table arms |  |
 | 6 | 狗用床 | bed for dogs |  |
 | 7 | 宠物用充气床 | inflatable bed for pets |  |
-| 8 | 蜂箱用巢础 | nest foundation for beehives |  |
+| 8 | 蜂箱用巢础 | comb foundations for beehives |  |
 | 9 | 巢箱 | nesting boxes | 200109 |
 | 10 | 宠物美容台 | pet grooming table |  |
 | 11 | 宠物用沙发 | pet sofa |  |
@@ -650,17 +671,23 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 22 | 猫爬架 | cat trees | 200371 |
 | 23 | 饲料架 | fodder racks | 200117 |
 | 24 | 家养宠物用床 | beds for household pets | 200007 |
-| 25 | 家养宠物窝 | kennels for household pets | 200009 |
-| 26 | 狗窝 | dog kennels | 200058 |
+| 25 | 家养宠物窝 | kennels for household pets |  |
+| 26 | 狗窝 | dog kennels |  |
 | 27 | 猫用床 | bed for cats |  |
+| 28 | 宠物笼（家具） | pet cages [furniture] | 200009 |
+| 29 | 宠物窝（家具） | pet beds [furniture] | 200009 |
 
 ### 2010 — 非金属制身份鉴别手环
+
+[Browse group 2010 and check cross-search notes](https://china-trademark.net/classification/2010.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 非金属制身份鉴别手环 | identification bracelets, not of metal | 200221 |
 
 ### 2011 — 非金属棺材及附件
+
+[Browse group 2011 and check cross-search notes](https://china-trademark.net/classification/2011.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -671,31 +698,33 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 
 ### 2012 — 非金属家具附件
 
+[Browse group 2012 and check cross-search notes](https://china-trademark.net/classification/2012.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 装饰用木条 | wood ribbon | 200027 |
+| 1 | 装饰用木条 | decorative strips of wood | 200027 |
 | 2 | 抽屉（家具部件） | drawer (furniture component) |  |
 | 3 | 非金属制浴缸扶手 | bathtub grab bars, not of metal | 200290 |
 | 4 | 床用非金属脚轮 | bed casters, not of metal | 200139 |
-| 5 | 挂衣杆用非金属钩 | coathooks, not of metal | 200080 |
+| 5 | 挂衣杆用非金属钩 | non-metallic hooks for clothes rails |  |
 | 6 | 家具用非金属附件 | furniture fittings, not of metal | 200113 |
 | 7 | 抽屉隔断 | drawer partition |  |
 | 8 | 抽屉分格整理盒 | drawer organizers | 200353 |
 | 9 | 衣柜用分格收纳挂架 | hanging closet organizers | 200354 |
-| 10 | 球形非金属把手 | knobs, not of metal | 200277 |
+| 10 | 球形非金属把手 | spherical knobs, not of metal | 200277 |
 | 11 | 非金属球形把手 | non-metallic spherical handle |  |
 | 12 | 桌面 | table tops | 200169 |
-| 13 | 非金属衣钩 | non-metallic coat hangers |  |
+| 13 | 非金属衣钩 | non-metallic coat hooks |  |
 | 14 | 家具脚 | feet for furniture | 200319 |
 | 15 | 非金属挂衣钩 | coathooks, not of metal | 200080 |
 | 16 | 家具的抽屉 | drawers for furniture | 200346 |
-| 17 | 非金属的衣服挂钩 | clothes hooks, not of metal | 200166 |
+| 17 | 非金属的衣服挂钩 | clothes hooks, not of metal |  |
 | 18 | 家具的塑料缘饰 | edgings of plastic for furniture | 200173 |
 | 19 | 抽屉 | drawer |  |
 | 20 | 家具用非金属脚轮 | furniture casters, not of metal | 200149 |
 | 21 | 家具腿保护毡垫 | furniture leg protective felt pads |  |
 | 22 | 婴儿床栏用防撞条（非床用织品） | bumper guards for cots, other than bed linen | 200314 |
-| 23 | 家具用非金属角码 | brackets, not of metal, for furniture | 200306 |
+| 23 | 家具用非金属角码 | non-metallic corner brackets for furniture | 200306 |
 | 24 | 非金属挂帽钩 | non-metallic hanging hat hooks |  |
 | 25 | 球形木把手 | spherical wooden handle |  |
 | 26 | 木制球形门把手 | wooden spherical doorknobs |  |
@@ -703,16 +732,18 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 28 | 家具用防撞条 | anti-collision strips for furniture |  |
 | 29 | 家具腿 | legs for furniture | 200318 |
 | 30 | 家具门 | doors for furniture | 200170 |
-| 31 | 木制家具隔板 | furniture partitions of wood | 200148 |
-| 32 | 瓷制球形把手 | ceramic spherical handle |  |
+| 31 | 木制家具隔板 | furniture partitions of wood |  |
+| 32 | 瓷制球形把手 | spherical porcelain knobs |  |
 | 33 | 床用非金属附件 | bed fittings, not of metal | 200124 |
 
 ### 2013 — 垫，枕
 
+[Browse group 2013 and check cross-search notes](https://china-trademark.net/classification/2013.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 午睡垫 | nap mat |  |
-| 2 | 野营用睡垫 | sleeping pads | 200293 |
+| 2 | 野营用睡垫 | camping sleeping pads | 200293 |
 | 3 | 旅行枕头 | travel pillow |  |
 | 4 | 浴枕 | bath pillows | 200374 |
 | 5 | 哺乳用枕头 | breastfeeding pillow |  |
@@ -721,11 +752,11 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 8 | 野营床垫 | camping mattresses | 200327 |
 | 9 | 可重复使用的尿布更换垫 | reusable diaper changing pad |  |
 | 10 | 打坐用软垫 | meditation cushions | 200381 |
-| 11 | 瑜伽枕 | yoga cushions | 200382 |
+| 11 | 瑜伽枕 | yoga pillows | 200382 |
 | 12 | 瑜伽垫枕 | yoga bolsters | 200384 |
 | 13 | 垫枕 | bolsters | 200195 |
 | 14 | 蚕丝枕 | silk pillow |  |
-| 15 | 草垫 | straw mattresses | 200159 |
+| 15 | 草垫 | straw mattresses |  |
 | 16 | 颈枕 | neck pillow |  |
 | 17 | 孕妇用枕 | pillow for pregnant women |  |
 | 18 | 可重复使用的婴儿更换尿布用垫 | reusable baby changing mats | 200279 |
@@ -738,7 +769,7 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 25 | 用毛发填充的软垫 | cushion filled with hair |  |
 | 26 | 哺乳枕 | nursing pillows | 200377 |
 | 27 | 荞麦填充枕 | buckwheat-filled pillow |  |
-| 28 | U形枕 | u-shaped pillow |  |
+| 28 | U形枕 | U-shaped pillows |  |
 | 29 | 头部支撑枕 | head support pillow |  |
 | 30 | 非医用气垫 | non-medical air cushion |  |
 | 31 | 非医用充气垫 | non-medical inflatable mattresses |  |
@@ -752,15 +783,17 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 39 | 软垫 | cushions | 200078 |
 | 40 | 婴儿抱枕 | baby pillow |  |
 | 41 | 竹或草制凉席 | sleeping mats of bamboo or straw | 200368 |
-| 42 | 枕席 | sleeping mat | C200044 |
+| 42 | 枕席 | pillow mats | C200044 |
 | 43 | 磁疗枕 | magnetic therapy pillow | C200035 |
-| 44 | 抱枕 | cushion pillow |  |
+| 44 | 抱枕 | throw pillows |  |
 | 45 | 婴儿防滚垫 | anti-roll cushions for babies | 200331 |
 | 46 | 婴儿头部定型枕 | head positioning pillows for babies | 200332 |
 | 47 | 羽绒枕头 | down pillows | C200033 |
 | 48 | 非医用充气枕 | air pillows, not for medical purposes | 200158 |
 
 ### 2014 — 非金属紧固件及门窗附件
+
+[Browse group 2014 and check cross-search notes](https://china-trademark.net/classification/2014.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -781,7 +814,7 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 15 | 浴帘环 | shower curtain rings |  |
 | 16 | 非金属门环 | door knockers, not of metal | 200286 |
 | 17 | 非金属铆钉 | rivets, not of metal | 200216 |
-| 18 | 安装在墙上的窗帘钩 | wall-mounted curtain holders | 200101 |
+| 18 | 安装在墙上的窗帘钩 | wall-mounted curtain hooks | 200101 |
 | 19 | 非纺织品制窗帘扣 | curtain tie-backs, not of textile | 200177 |
 | 20 | 淋浴帘挂杆 | shower curtain hanging rod |  |
 | 21 | 塑料钥匙 | plastic keys | 200305 |
@@ -793,7 +826,7 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 27 | 窗用非金属附件 | window fittings, not of metal | 200123 |
 | 28 | 非金属制窗锁 | sash fasteners, not of metal, for windows | 200298 |
 | 29 | 非金属制帐篷地钉 | tent pegs, not of metal | 200168 |
-| 30 | 提拉窗用非金属滑轮 | window pulleys, not of metal | 200343 |
+| 30 | 提拉窗用非金属滑轮 | non-metallic pulleys for sash windows | 200343 |
 | 31 | 板条式室内遮帘 | slatted indoor blinds | 200136 |
 | 32 | 非金属、非橡胶制门挡 | door stops, not of metal or rubber | 200296 |
 | 33 | 非金属、非橡胶制窗挡 | window stops, not of metal or rubber | 200297 |
@@ -806,40 +839,40 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 40 | 非金属窗帘杆 | non-metallic curtain rods |  |
 | 41 | 非金属合页 | hinges, not of metal | 200056 |
 | 42 | 门用非金属附件 | door fittings, not of metal | 200125 |
-| 43 | 瓷制门把手 | ceramic doorknob |  |
+| 43 | 瓷制门把手 | porcelain door handles |  |
 | 44 | 非金属膨胀螺栓 | plugs [dowels], not of metal | 200232 |
 | 45 | 缆绳用非金属接线螺钉 | binding screws, not of metal, for cables | 200224 |
 | 46 | 室内软百叶帘 | indoor soft blinds |  |
 | 47 | 竹制室内遮帘 | bamboo indoor blinds |  |
-| 48 | 金属制室内百叶窗帘 | indoor metal louvered curtains |  |
+| 48 | 金属制室内百叶窗帘 | indoor metal Venetian blinds |  |
 | 49 | 非金属螺丝 | screws, not of metal | 200215 |
 | 50 | 运载工具用非金属锁 | locks, not of metal, for vehicles | 200181 |
 | 51 | 鞋用非金属钉 | shoe pegs, not of metal | 200322 |
 | 52 | 鞋用非金属销钉 | shoe dowels, not of metal | 200323 |
 | 53 | 窗用非金属滑轮 | window pulleys, not of metal | 200343 |
-| 54 | 非金属平头钉 | tacks, not of metal | 200370 |
+| 54 | 非金属平头钉 | flat-headed nails, not of metal | 200370 |
 | 55 | 非金属关门器（非电动） | door closers, not of metal, non-electric | 200335 |
-| 56 | 非金属制门弹簧（非电动） | door closers, not of metal, non-electric | 200335 |
-| 57 | 遮帘用塑料滑轮 | pulleys of plastics for blinds | 200262 |
+| 56 | 非金属制门弹簧（非电动） | non-electric door springs, not of metal | 200335 |
+| 57 | 遮帘用塑料滑轮 | pulleys of plastics for blinds |  |
 | 58 | 窗用木编织室内遮帘 | indoor window blinds of woven wood | 200269 |
 | 59 | 窗用室内遮帘（家具） | indoor window blinds [furniture] | 200272 |
 | 60 | 滑动门用非金属滑轨 | runners, not of metal, for sliding doors | 200336 |
 | 61 | 木编织百叶帘（家具） | wooden woven blinds (furniture) |  |
 | 62 | 室内窗用百叶帘（家具） | interior window blinds (furniture) |  |
-| 63 | 室内窗用遮光帘（家具） | shading curtains for indoor Windows (furniture) |  |
-| 64 | 纺织品制室内窗用百叶帘 | blinds made from textiles for indoor Windows |  |
-| 65 | 纸制百叶帘 | paper roller blinds |  |
+| 63 | 室内窗用遮光帘（家具） | shading curtains for indoor windows (furniture) |  |
+| 64 | 纺织品制室内窗用百叶帘 | blinds made from textiles for indoor windows |  |
+| 65 | 纸制百叶帘 | paper blinds |  |
 | 66 | 非金属扣钉 | non-metallic rivets |  |
 | 67 | 非金属闩 | latches, not of metal | 200140 |
-| 68 | 非金属门闩 | non-metallic latches |  |
+| 68 | 非金属门闩 | non-metallic door latches |  |
 | 69 | 塑料门把手 | plastic door handles |  |
 | 70 | 金属窗帘轨 | metal curtain track |  |
 | 71 | 非金属门插销 | door bolts, not of metal | 200280 |
-| 72 | 浴帘杆 | bathroom curtain rod |  |
+| 72 | 浴帘杆 | shower curtain rods |  |
 | 73 | 窗帘钩 | curtain hooks | 200176 |
 | 74 | 窗用纸制室内遮帘 | indoor window blinds of paper | 200281 |
 | 75 | 窗用纺织品制室内遮帘 | indoor window blinds of textile | 200282 |
-| 76 | 非金属双脚钉 | tacks, not of metal | 200370 |
+| 76 | 非金属双脚钉 | double-pronged nails, not of metal | 200370 |
 | 77 | 非金属螺母 | nuts, not of metal | 200097 |
 | 78 | 窗帘滚轴 | curtain rollers | 200121 |
 | 79 | 非金属螺纹钉 | non-metallic threaded nails |  |
@@ -847,8 +880,9 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 81 | 非金属开窗器（非电动） | window openers, not of metal, non-electric | 200341 |
 | 82 | 非金属关窗器（非电动） | window closers, not of metal, non-electric | 200342 |
 | 83 | 非金属挂锁（非电子） | padlocks, not of metal, other than electronic | 200344 |
-| 84 | 窗用室内百叶帘 | interior venetian blinds for Windows |  |
-| 85 | 浴帘挂钩 | bathroom curtain hook |  |
+| 84 | 窗用室内百叶帘 | interior venetian blinds for windows |  |
+| 85 | 浴帘挂钩 | shower curtain hooks |  |
+| 86 | 遮帘用滑轮 | pulleys for blinds | 200262 |
 
 ---
 
@@ -856,4 +890,4 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*Snapshot synced 18 November 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

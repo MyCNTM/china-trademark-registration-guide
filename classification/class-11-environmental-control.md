@@ -1,12 +1,12 @@
-# Class 11 — Environmental control apparatus / 灯具空调
+# Class 11 — 灯具空调 / Lighting, heating and cooling equipment
 
 [← Class 10](class-10-medical.md) · [All 45 classes](README.md) · [Class 12 →](class-12-vehicles.md) · [Search in Class 11](search.md?class=11)
 
-> **Nice Classification, Class 11** — 13 similar groups (类似群) and **1,032 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 11** — 13 similar groups (类似群) and **1,044 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
-| **灯具空调** | **Environmental control apparatus** |
+| **灯具空调** | **Lighting, heating and cooling equipment** |
 
 **Class heading (中文)**
 
@@ -22,23 +22,25 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 
 | 群组 | 类似群名称 | 商品项数 |
 |---|---|---|
-| 1101 | 照明用设备、器具（不包括汽灯、油灯） | 177 |
+| 1101 | 照明用设备、器具（不包括汽灯、油灯） | 179 |
 | 1103 | 汽灯，油灯 | 10 |
-| 1104 | 烹调及民用电气加热设备（不包括厨房用手工用具，食品加工机器） | 184 |
+| 1104 | 烹调及民用电气加热设备（不包括厨房用手工用具，食品加工机器） | 186 |
 | 1105 | 制冷、冷藏设备（不包括冷藏车） | 55 |
-| 1106 | 干燥、通风、空调设备（包括冷暖房设备） | 158 |
+| 1106 | 干燥、通风、空调设备（包括冷暖房设备） | 161 |
 | 1107 | 加温、蒸汽设备（包括工业用炉、锅炉，不包括机车锅炉、锅驼机锅炉、蒸汽机锅炉） | 156 |
-| 1108 | 水暖管件 | 68 |
+| 1108 | 水暖管件 | 69 |
 | 1109 | 卫生设备（不包括盥洗室用具） | 97 |
-| 1110 | 消毒和净化设备 | 79 |
+| 1110 | 消毒和净化设备 | 80 |
 | 1111 | 小型取暖器 | 36 |
 | 1112 | 不属别类的打火器具 | 5 |
 | 1113 | 核能反应设备 | 5 |
-| 1114 | 类似群 1114 | 2 |
+| 1114 | 类似群 1114 | 5 |
 
 ## Goods and services (中英对照)
 
 ### 1101 — 照明用设备、器具（不包括汽灯、油灯）
+
+[Browse group 1101 and check cross-search notes](https://china-trademark.net/classification/1101.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -46,22 +48,22 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 2 | 战术手电筒 | tactical flashlight |  |
 | 3 | 便携式探照灯 | portable searchlight |  |
 | 4 | 卤素灯泡 | halogen bulb |  |
-| 5 | 投影灯 | light projectors | 110369 |
+| 5 | 投影灯 | projection lamps | 110369 |
 | 6 | 照明设备 | lighting equipment |  |
 | 7 | 运载工具用灯 | lights for vehicles | 110027 |
 | 8 | 照相用回光灯 | photographic reflector lamp | C110002 |
 | 9 | 运载工具用照明装置 | lighting apparatus for vehicles | 110229 |
-| 10 | 节庆用电灯 | festival electric light |  |
-| 11 | 智能照明灯 | smart lighting lamp |  |
+| 10 | 节庆用电灯 | electric lights for festive occasions |  |
+| 11 | 智能照明灯 | smart lights |  |
 | 12 | 照明用放电管 | discharge tubes, electric, for lighting | 110111 |
-| 13 | 烫发用灯 | curling lamps | 110158 |
+| 13 | 烫发用灯 | lamps for perming hair | 110158 |
 | 14 | 照明灯（曳光管） | lighting lamp (tracer) |  |
 | 15 | 发光二极管手电筒 | light-emitting diode flashlight |  |
 | 16 | 安全灯 | safety lamps | 110182 |
 | 17 | 夜灯 | night light |  |
 | 18 | 电灯泡 | light bulbs, electric | 110022 |
 | 19 | 空气净化用杀菌灯 | germicidal lamps for purifying air | 110166 |
-| 20 | 植物生长灯 | phytolamps for growing plants | 110420 |
+| 20 | 植物生长灯 | plant grow lights | 110420 |
 | 21 | 自行车反光片 | bicycle reflector |  |
 | 22 | 发光二极管灯泡 | light-emitting diode bulb |  |
 | 23 | 无焰LED蜡烛 | flameless LED candle |  |
@@ -72,14 +74,14 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 28 | 脚踏车车灯 | bicycle lamp |  |
 | 29 | 发光二极管照明器具 | light-emitting diode luminaire |  |
 | 30 | 汽车前灯 | headlights for automobiles | 110031 |
-| 31 | 玻璃灯罩 | lamp glasses | 110091 |
+| 31 | 玻璃灯罩 | glass lampshades | 110091 |
 | 32 | 电子蜡烛 | electronic candle |  |
 | 33 | 立式纸灯笼 | standing paper lantern |  |
 | 34 | 照明用环形灯 | ring light for illumination |  |
 | 35 | 手电筒挂绳 | flashlight lanyard |  |
-| 36 | 节日装饰彩色小灯 | holiday decorative colored lights |  |
+| 36 | 节日装饰彩色小灯 | small coloured lights for festive decoration |  |
 | 37 | 弧光灯 | arc lamps | 110023 |
-| 38 | 紫外线卤素金属蒸气灯 | ultraviolet halogen metal vapor lamp |  |
+| 38 | 紫外线卤素金属蒸气灯 | ultraviolet metal halide lamps |  |
 | 39 | 手持式聚光灯 | handheld spotlight |  |
 | 40 | 潜水灯 | diving lights | 110322 |
 | 41 | 空中运载工具用照明设备 | lighting installations for air vehicles | 110007 |
@@ -90,9 +92,9 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 46 | 汽车转向指示器用灯 | lamp for automobile turn indicator |  |
 | 47 | 摩托车车灯 | motorcycle lights | 110110 |
 | 48 | 灯光反射镜 | lamp reflectors | 110183 |
-| 49 | 吊灯 | chandelier |  |
+| 49 | 吊灯 | pendant lights |  |
 | 50 | LED安全灯 | LED safety light |  |
-| 51 | 白炽灯 | incandescent burners | 110043 |
+| 51 | 白炽灯 | incandescent lamps | 110043 |
 | 52 | 轨道灯 | track light |  |
 | 53 | 太阳能提灯 | solar lantern |  |
 | 54 | 台灯 | desk lamp |  |
@@ -101,7 +103,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 57 | 聚光灯 | spotlight |  |
 | 58 | 车辆用照明设备 | vehicle lighting equipment |  |
 | 59 | 微型灯泡 | miniature bulb |  |
-| 60 | 可通过无线及蓝牙控制的智能灯泡 | smart bulb controllable via wireless and bluetooth |  |
+| 60 | 可通过无线及蓝牙控制的智能灯泡 | smart light bulbs with wireless and Bluetooth control |  |
 | 61 | 船用光反射镜 | marine light reflector |  |
 | 62 | 球形灯罩 | lamp globes | 110169 |
 | 63 | 电灯灯头 | sockets for electric lights | 110122 |
@@ -112,22 +114,22 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 68 | LED氛围灯 | LED ambient light |  |
 | 69 | 壁挂灯 | wall-mounted lamp |  |
 | 70 | 照明装置用滤光器 | filter for lighting apparatus |  |
-| 71 | 汽车灯 | lights for automobiles | 110256 |
+| 71 | 汽车灯 | lights for automobiles |  |
 | 72 | 探照灯 | searchlights | 110202 |
 | 73 | 手电筒 | electric torches | 110051 |
 | 74 | 遮光罩 | light shield |  |
 | 75 | 舞台灯具 | stage lighting fixture | C110001 |
-| 76 | 照明电筒 | lighting torch |  |
+| 76 | 照明电筒 | flashlights for illumination |  |
 | 77 | 运载工具尾灯 | vehicle tail light |  |
 | 78 | 电灯 | electric lamps | 110024 |
 | 79 | 头戴式手电筒 | head torches | 110346 |
-| 80 | 便携式头灯 | head torches | 110346 |
+| 80 | 便携式头灯 | portable headlamps | 110346 |
 | 81 | 自行车转向灯 | directional lights for bicycles | 110358 |
-| 82 | 落地灯 | standard lamps | 110367 |
+| 82 | 落地灯 | floor lamps | 110367 |
 | 83 | 照明器具 | luminaire |  |
 | 84 | 电灯丝 | filaments for electric lamps | 110145 |
 | 85 | 地下用安全灯 | underground safety lamp |  |
-| 86 | 弧光灯碳棒 | carbon for arc lamps | 110072 |
+| 86 | 弧光灯碳棒 | carbon rods for arc lamps | 110072 |
 | 87 | 电灯笼 | electric lantern |  |
 | 88 | 荧光灯泡 | fluorescent bulb |  |
 | 89 | 拖车车灯 | trailer lamp |  |
@@ -139,9 +141,9 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 95 | 运载工具用聚光灯 | spotlight for vehicles |  |
 | 96 | 照明设备和装置 | lighting apparatus and installations | 110130 |
 | 97 | 运载工具前灯 | vehicle headlights | 110200 |
-| 98 | 室内用强光灯 | indoor strong light lamp |  |
+| 98 | 室内用强光灯 | high-intensity lights for indoor use |  |
 | 99 | 迪斯科舞厅彩球灯 | disco ball light |  |
-| 100 | 灯笼 | Chinese lanterns | 110185 |
+| 100 | 灯笼 | lanterns | 110185 |
 | 101 | 运载工具用光反射镜 | vehicle reflectors | 110212 |
 | 102 | LED照明装置 | LED lighting apparatus |  |
 | 103 | 电夜灯 | electric night-lights | 110422 |
@@ -165,13 +167,13 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 121 | 枝形吊灯 | chandeliers | 110133 |
 | 122 | 太阳能路灯 | solar street light |  |
 | 123 | 照明装置 | lighting apparatus |  |
-| 124 | 节日装饰用彩色小灯 | fairy lights for festive decoration | 110344 |
+| 124 | 节日装饰用彩色小灯 | coloured fairy lights for festive decoration | 110344 |
 | 125 | 发光二极管（LED）灯泡 | light-emitting diode [LED] light bulbs | 110414 |
 | 126 | 舞台灯光设备 | stage lighting equipment |  |
 | 127 | 袖珍手电筒 | pocket flashlight |  |
 | 128 | 晒黑灯 | tanning lamp |  |
 | 129 | 智能灯泡 | smart light bulbs | 110402 |
-| 130 | 节日装饰用串灯 | fairy lights for festive decoration | 110344 |
+| 130 | 节日装饰用串灯 | string lights for festive decoration | 110344 |
 | 131 | 太阳灯 | sunlamp |  |
 | 132 | LED灯具 | LED lamp |  |
 | 133 | LED茶蜡 | LED tea light |  |
@@ -184,8 +186,8 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 140 | 化学荧光棒 | chemical glow stick |  |
 | 141 | 路灯 | street lamps | 110263 |
 | 142 | 红外照明装置 | infrared lighting device |  |
-| 143 | 船用航行照明灯 | marine navigation lighting lamp |  |
-| 144 | 美甲烤灯 | nail lamps | 110347 |
+| 143 | 船用航行照明灯 | navigation lights for boats |  |
+| 144 | 美甲烤灯 | nail curing lamps | 110347 |
 | 145 | 照明器械及装置 | lighting apparatus and devices |  |
 | 146 | 照明用发光管 | luminous tubes for lighting | 110189 |
 | 147 | 移动式照明塔 | mobile lighting tower |  |
@@ -195,16 +197,16 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 151 | 灯泡 | light bulbs | 110021 |
 | 152 | 红外灯 | infrared lamp |  |
 | 153 | 帐篷用灯 | tent lamp |  |
-| 154 | 使用电池的荧光棒 | lightsticks, battery-operated | 110384 |
-| 155 | 运载工具用示宽灯 | running lights for vehicles | 110394 |
+| 154 | 使用电池的荧光棒 | lightsticks, battery-operated |  |
+| 155 | 运载工具用示宽灯 | clearance lights for vehicles | 110394 |
 | 156 | 自行车车灯 | bicycle lights | 110045 |
 | 157 | 汽车防眩光装置（灯配件） | automobile anti-glare device (lamp accessory) |  |
 | 158 | 电动轨道照明设备 | motorized track lighting equipment |  |
 | 159 | 平板照明器械 | flat-panel lighting apparatus |  |
 | 160 | LED照明灯具 | LED lighting fixture |  |
-| 161 | 运载工具发电机灯 | vehicle generator light |  |
+| 161 | 运载工具发电机灯 | dynamo-powered lights for vehicles |  |
 | 162 | 灯罩座 | lampshade holders | 110238 |
-| 163 | 指甲油LED烘干器 | LED nail Polish dryer |  |
+| 163 | 指甲油LED烘干器 | LED nail polish dryer |  |
 | 164 | 吊扇灯 | ceiling fan light |  |
 | 165 | 手持探照灯 | handheld searchlight |  |
 | 166 | 运载工具用防眩光装置（灯配件） | anti-glare devices for vehicles [lamp fittings] | 110249 |
@@ -217,25 +219,31 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 173 | 实验室灯 | laboratory lamps | 110176 |
 | 174 | 诱鱼灯 | fish-attracting light |  |
 | 175 | 汽车用LED灯 | automotive LED light |  |
-| 176 | 笔形手电筒 | pen flashlight |  |
+| 176 | 笔形手电筒 | penlights |  |
 | 177 | 射灯 | spotlight |  |
+| 178 | 荧光棒 | glow sticks | 110384 |
+| 179 | 照明设备用导光板 | light guide plates for lighting apparatus | 110427 |
 
 ### 1103 — 汽灯，油灯
+
+[Browse group 1103 and check cross-search notes](https://china-trademark.net/classification/1103.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 油灯 | oil lamps | 110179 |
 | 2 | 可提油灯 | portable oil lamps |  |
-| 3 | 乙炔灯 | acetylene flares | 110005 |
+| 3 | 乙炔灯 | acetylene lamps | 110005 |
 | 4 | 瓷油灯 | porcelain oil lamp |  |
-| 5 | 油灯灯头 | burners for lamps | 110044 |
+| 5 | 油灯灯头 | burners for oil lamps | 110044 |
 | 6 | 煤气灯 | gas lamps | 110163 |
 | 7 | 煤油灯 | kerosene lamp |  |
 | 8 | 火炬 | flaming torches | 110148 |
-| 9 | 煤油灯罩 | lamp chimneys | 110092 |
-| 10 | 煤气灯罩 | lamp mantles | 110042 |
+| 9 | 煤油灯罩 | chimneys for kerosene lamps | 110092 |
+| 10 | 煤气灯罩 | gas lamp mantles | 110042 |
 
 ### 1104 — 烹调及民用电气加热设备（不包括厨房用手工用具，食品加工机器）
+
+[Browse group 1104 and check cross-search notes](https://china-trademark.net/classification/1104.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -278,14 +286,14 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 37 | 烧烤用烤架 | grill rack for barbecue |  |
 | 38 | 对流式烤箱 | convection oven |  |
 | 39 | 烤面包器 | bread toaster |  |
-| 40 | 无线电咖啡壶 | cordless coffee pot |  |
+| 40 | 无线电咖啡壶 | cordless electric coffee pots |  |
 | 41 | 燃气烤盘（烹饪设备） | gas griddle (cooking equipment) |  |
 | 42 | 面包烘焙机 | bread baking machine |  |
 | 43 | 烘箱 | drying oven |  |
 | 44 | 电热水壶 | kettles, electric | 110303 |
 | 45 | 汽油炉 | gasoline stove |  |
-| 46 | USB供电的电热杯 | usb-powered electric heating cup |  |
-| 47 | 电热翻转烤肉器 | electric rotating roaster |  |
+| 46 | USB供电的电热杯 | USB-powered heated mugs |  |
+| 47 | 电热翻转烤肉器 | electric rotisseries |  |
 | 48 | 电煮蛋机 | electric egg boiler |  |
 | 49 | 煤气灶 | gas stove |  |
 | 50 | 电炖锅 | electric stew pot |  |
@@ -296,16 +304,16 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 55 | 电动煮蛋器 | electric egg boiler |  |
 | 56 | 电压力锅（高压锅） | electric pressure cooker |  |
 | 57 | 加热展示柜 | heated display cabinets | 110335 |
-| 58 | 家用电豆浆机 | household electric soybean milk maker |  |
+| 58 | 家用电豆浆机 | electric soya milk makers for household use |  |
 | 59 | 烤饼炉 | cake baking oven | C110006 |
-| 60 | 煮拉面用电动炊具 | electric cooker for Ramen |  |
+| 60 | 煮拉面用电动炊具 | electric ramen cookers |  |
 | 61 | 烧烤炉用火山岩石 | lava rocks for use in barbecue grills | 110326 |
 | 62 | 烤面包片机 | bread toasters | 110171 |
 | 63 | 燃气烤肉架 | gas barbecue grill |  |
-| 64 | 奶瓶电温热器 | electric bottle warmer |  |
+| 64 | 奶瓶电温热器 | electric baby bottle warmers |  |
 | 65 | 灶环 | cooking rings | 110210 |
 | 66 | 无线电热水壶 | cordless electric kettle |  |
-| 67 | 野外烧烤用熏烤炉 | smoking oven for outdoor barbecue |  |
+| 67 | 野外烧烤用熏烤炉 | outdoor barbecue smokers |  |
 | 68 | 电铁锅 | electric iron pot | C110011 |
 | 69 | 工业用电炸锅 | industrial electric fryer |  |
 | 70 | 工业电饭煲 | industrial electric rice cooker |  |
@@ -317,12 +325,12 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 76 | 煤油炉 | kerosene stove | C110008 |
 | 77 | 蔬菜电蒸锅 | electric vegetable steamer |  |
 | 78 | 烤鱼炉 | fish roasting oven |  |
-| 79 | 烤架（烹饪设备） | roasting apparatus | 110172 |
+| 79 | 烤架（烹饪设备） | grills [cooking appliances] | 110172 |
 | 80 | 空气炸锅 | air fryers | 110356 |
 | 81 | 烤肉铁叉转动器 | roasting jacks | 110056 |
 | 82 | 电热泡茶机 | electric tea-brewing machine |  |
 | 83 | 制面包机 | bread-making machines | 110332 |
-| 84 | 台式烹饪炉 | hot plates | 110170 |
+| 84 | 台式烹饪炉 | countertop cooking stoves | 110170 |
 | 85 | 电咖啡机用空咖啡胶囊 | coffee capsules, empty, for electric coffee machines | 110374 |
 | 86 | 电饮料鼎 | beverage urns, electric | 110375 |
 | 87 | 炉用结构框架 | structural framework for ovens | 110025 |
@@ -334,16 +342,16 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 93 | 电煎蛋锅 | electric egg frypan |  |
 | 94 | 烹饪用炉 | cooking stoves | 110108 |
 | 95 | 烹饪灶具 | cooking range |  |
-| 96 | 野餐烧烤用火山岩石 | volcanic rock for picnic barbecue |  |
+| 96 | 野餐烧烤用火山岩石 | lava rocks for picnic barbecues |  |
 | 97 | 水果烘烤器 | fruit roasters | 110159 |
-| 98 | 便携式烤肉架 | barbecues | 110265 |
+| 98 | 便携式烤肉架 | portable barbecue grills | 110265 |
 | 99 | 电动制酸奶机 | electric yogurt maker |  |
-| 100 | 电茶壶 | electric tea kettle |  |
+| 100 | 电茶壶 | electric teapots |  |
 | 101 | 烘烤器具 | roasting apparatus | 110172 |
 | 102 | 电动咖啡机 | electric coffee machine |  |
 | 103 | 电烤面包片机 | electric bread toaster |  |
 | 104 | 比萨饼烤箱 | pizza oven |  |
-| 105 | 烤盘（烹饪设备） | roasting apparatus | 110172 |
+| 105 | 烤盘（烹饪设备） | griddles [cooking appliances] | 110172 |
 | 106 | 电开水器 | electric water boiler | C110056 |
 | 107 | 家用自动制面包机 | household automatic bread maker |  |
 | 108 | 电烤面包器 | electric bread toaster |  |
@@ -361,10 +369,10 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 120 | 咖啡豆烘烤炉 | coffee bean roasting oven |  |
 | 121 | 电动面包机 | electric bread machine |  |
 | 122 | 制墨西哥薄饼用电饼铛 | tortilla presses, electric | 110338 |
-| 123 | 电加压炊具 | autoclaves, electric, for cooking | 110254 |
+| 123 | 电加压炊具 | electric pressure cookers | 110254 |
 | 124 | 油炉专用炉芯 | wicks adapted for oil stoves | 110353 |
 | 125 | 电热食品脱水机 | food dehydrators, electric | 110363 |
-| 126 | USB供电的加热杯垫 | USB-powered cup heaters | 110365 |
+| 126 | USB供电的加热杯垫 | USB-powered heated coasters | 110365 |
 | 127 | 烤三明治机 | sandwich toaster |  |
 | 128 | 电灶 | electric stove |  |
 | 129 | 无油电炸锅 | oil-free electric fryer |  |
@@ -384,7 +392,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 143 | 烘蛋奶饼的电铁模 | waffle irons, electric | 110258 |
 | 144 | 电巧克力喷泉机 | chocolate fountains, electric | 110341 |
 | 145 | 加热烹调器 | cooking stoves | 110108 |
-| 146 | 烹饪用电高压锅 | autoclaves, electric, for cooking | 110254 |
+| 146 | 烹饪用电高压锅 | electric pressure cookers for cooking | 110254 |
 | 147 | 多功能电锅 | multicookers | 110336 |
 | 148 | 烹饪炉（家用） | cooking stove (household) |  |
 | 149 | 电炊具 | cooking utensils, electric | 110107 |
@@ -393,7 +401,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 152 | 家用电饭锅 | household electric rice cooker |  |
 | 153 | 家用电米糕机 | pounded rice cake making machines, electric, for household purposes | 110352 |
 | 154 | 可折叠电热水壶 | foldable electric kettle |  |
-| 155 | 家用电热保温烧水壶 | household electric thermal-insulated kettle |  |
+| 155 | 家用电热保温烧水壶 | insulated electric kettles with a keep-warm function for household use |  |
 | 156 | 电薄烤饼煎锅 | electric griddle for pancakes |  |
 | 157 | 电黄油锅 | electric butter cooker |  |
 | 158 | 平底电奶锅 | electric flat-bottom milk pan |  |
@@ -406,7 +414,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 165 | 电动咖啡豆烘烤机 | electric coffee bean roaster |  |
 | 166 | 家用电烹饪炉 | household electric cooking stove |  |
 | 167 | 电热俄式茶炊 | electric Russian samovar |  |
-| 168 | 电翻转烤肉器 | electric rotating roaster |  |
+| 168 | 电翻转烤肉器 | electric rotisseries |  |
 | 169 | 有过滤装置的电咖啡壶 | electric coffee pot with filter |  |
 | 170 | 电烤盘 | electric griddle |  |
 | 171 | 电热咖啡壶 | electric coffee pot |  |
@@ -423,8 +431,12 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 182 | 食物电保温器 | electric food warmer |  |
 | 183 | 室内电烤架 | indoor electric grill |  |
 | 184 | 电烤盘（烹饪工具） | electric griddle (cooking tool) |  |
+| 185 | 家用电炒菜机 | electric stir-frying machines for household use |  |
+| 186 | 电炒菜机 | electric stir-frying machines |  |
 
 ### 1105 — 制冷、冷藏设备（不包括冷藏车）
+
+[Browse group 1105 and check cross-search notes](https://china-trademark.net/classification/1105.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -435,17 +447,17 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 5 | 深冷柜 | deep-freeze cabinet |  |
 | 6 | 液体冷却装置 | cooling installations for liquids | 110188 |
 | 7 | 冷藏商品展示柜 | refrigerated merchandise display cabinet |  |
-| 8 | 大米专用冰箱 | rice-specific refrigerator |  |
+| 8 | 大米专用冰箱 | refrigerators for storing rice |  |
 | 9 | 制冰淇淋机 | ice-cream making machines | 110357 |
 | 10 | 冰箱 | refrigerators | 110274 |
 | 11 | 冷热饮料机（加热或制冷） | heating and cooling apparatus for dispensing hot and cold beverages | 110350 |
 | 12 | 制冰机 | ice maker |  |
-| 13 | 电动制冰块和冰淇淋机 | apparatus for making ices and ice cream, electric | 110386 |
-| 14 | 船运冷藏集装箱 | shipping refrigerated container |  |
-| 15 | 步入式冷藏室 | refrigerating chambers | 110156 |
+| 13 | 电动制冰块和冰淇淋机 | electric machines for making ice cubes and ice cream | 110386 |
+| 14 | 船运冷藏集装箱 | refrigerated shipping containers |  |
+| 15 | 步入式冷藏室 | walk-in cold rooms | 110156 |
 | 16 | 冷却装置和机器 | cooling installations and machines | 110209 |
 | 17 | 冷却装置和设备 | cooling apparatus and devices |  |
-| 18 | 化妆品专用冰箱 | cosmetics-specific refrigerator |  |
+| 18 | 化妆品专用冰箱 | refrigerators specially designed for cosmetics |  |
 | 19 | 家用冰箱 | household refrigerator |  |
 | 20 | 水冷却器 | water cooler |  |
 | 21 | 医学贮存用冰箱、冷却装置和冰柜 | refrigerators, cooling apparatus and freezers for medical storage |  |
@@ -453,7 +465,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 23 | 冷藏柜 | refrigerating cabinets | 110026 |
 | 24 | 电冷藏箱 | cool boxes, electric | 110168 |
 | 25 | 低温设备 | cryogenic apparatus | 110415 |
-| 26 | 雪炮 | snow-making machines | 110395 |
+| 26 | 雪炮 | snow cannons | 110395 |
 | 27 | 家用电冰箱 | household electric refrigerator |  |
 | 28 | 奶冷却装置 | milk cooling installations | 110177 |
 | 29 | 烟草冷却装置 | cooling installations for tobacco | 110227 |
@@ -463,16 +475,16 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 33 | 步入式冷藏间 | walk-in cold room |  |
 | 34 | 冷藏室 | refrigerating chambers | 110156 |
 | 35 | 燃气冰箱 | gas refrigerator |  |
-| 36 | 冷冻设备和装置 | refrigerating appliances and installations | 110213 |
+| 36 | 冷冻设备和装置 | freezing appliances and installations | 110213 |
 | 37 | 智能冰箱 | smart refrigerators | 110417 |
 | 38 | 冰箱除味器 | refrigerator deodorizer | C110014 |
 | 39 | 牛奶冷却装置 | milk cooling device |  |
-| 40 | 冰箱自动化霜器 | refrigerator automatic defroster | C110013 |
+| 40 | 冰箱自动化霜器 | automatic defrosters for refrigerators | C110013 |
 | 41 | 制冰机和设备 | ice machines and apparatus | 110167 |
 | 42 | 食品冷却装置 | food cooling device |  |
 | 43 | 玻璃钢冷却塔 | fiberglass cooling tower | C110046 |
 | 44 | 冷藏展示柜 | refrigerating display cabinets | 110330 |
-| 45 | 冷冻设备和机器 | refrigerating apparatus and machines | 110155 |
+| 45 | 冷冻设备和机器 | freezing apparatus and machines | 110155 |
 | 46 | 冰柜 | freezers | 110106 |
 | 47 | 低温冻结装置 | low-temperature freezing device |  |
 | 48 | 饮料冷却设备 | beverage cooling equipment |  |
@@ -486,11 +498,13 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 
 ### 1106 — 干燥、通风、空调设备（包括冷暖房设备）
 
+[Browse group 1106 and check cross-search notes](https://china-trademark.net/classification/1106.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 空调设备 | air conditioning equipment |  |
 | 2 | 吊扇 | ceiling fan |  |
-| 3 | 家用空间电冷却设备 | household electric spatial cooling equipment |  |
+| 3 | 家用空间电冷却设备 | electric space cooling equipment for household use |  |
 | 4 | 家用蒲团烘干机 | household futon dryer |  |
 | 5 | 汽车发动机预热器 | automobile engine preheater | C110048 |
 | 6 | 电动无叶风扇 | electric bladeless fan |  |
@@ -511,7 +525,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 21 | 涤气器（气体装置部件） | gas scrubbers [parts of gas installations] | 110160 |
 | 22 | 车载式空气净化器 | vehicle-mounted air purifier |  |
 | 23 | 工业用空气过滤机器 | industrial air filtering machine |  |
-| 24 | 空调扇 | air conditioner fan |  |
+| 24 | 空调扇 | air cooler fans |  |
 | 25 | 爬宠饲养箱用加湿器 | humidifier for reptile terrariums |  |
 | 26 | 文丘里洗涤器 | venturi scrubbers | 110400 |
 | 27 | 沼气洗涤装置 | biogas scrubbing device |  |
@@ -520,13 +534,13 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 30 | 运载工具用空气调节设备 | air conditioning equipment for vehicles |  |
 | 31 | 家用电动食品脱水器 | household electric food dehydrator |  |
 | 32 | 工业用排风扇 | industrial exhaust fan |  |
-| 33 | 烤烟机 | tobacco roasters | 110228 |
+| 33 | 烤烟机 | tobacco curing machines | 110228 |
 | 34 | 空气净化器用过滤器 | filter for air purifiers |  |
 | 35 | 烟囱用烟道 | chimney flues | 110093 |
 | 36 | 空气加湿装置 | air humidifying device |  |
 | 37 | 家用电热干鞋器 | household electric shoe dryer |  |
 | 38 | 空气净化装置 | air purification device |  |
-| 39 | 家用USB供电式加湿器 | household usb-powered humidifier |  |
+| 39 | 家用USB供电式加湿器 | household USB-powered humidifier |  |
 | 40 | 胶合板烘干机 | plywood dryer |  |
 | 41 | 气体发生用吸附装置 | adsorption apparatus for generating gas | 110388 |
 | 42 | 气体发生用膜装置 | membrane apparatus for generating gas | 110389 |
@@ -534,7 +548,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 44 | 空气干燥器 | air dryers | 110013 |
 | 45 | 运载工具用空调器 | air conditioners for vehicles | 110079 |
 | 46 | 涡轮通风器（通风装置） | turbine ventilator (ventilation device) |  |
-| 47 | 化学加工干燥装置 | chemical processing drying device |  |
+| 47 | 化学加工干燥装置 | drying apparatus for chemical processing |  |
 | 48 | 屋顶送风器 | roof air supply ventilator |  |
 | 49 | 抽气机罩用过滤器 | filter for exhaust hoods |  |
 | 50 | 气体净化机 | gas purifier |  |
@@ -545,7 +559,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 55 | 空调设备和装置 | air conditioning equipment and devices |  |
 | 56 | 空调设备（工业用） | air conditioning equipment (industrial) |  |
 | 57 | 空气净化器 | air purifier |  |
-| 58 | 空气处理电离设备 | air treatment ionization equipment |  |
+| 58 | 空气处理电离设备 | ionisers for air treatment |  |
 | 59 | 除湿器 | dehumidifiers | 110376 |
 | 60 | 空调器 | air conditioner |  |
 | 61 | 通风用气动叶轮 | pneumatic impeller for ventilation |  |
@@ -553,18 +567,18 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 63 | 工业用干碟机 | industrial dish dryer |  |
 | 64 | 日式被褥干燥器（家用） | Japanese-style futon dryer (household) |  |
 | 65 | 理发店用吹风机 | hair dryer for barbershops |  |
-| 66 | 风热式空间加热设备（工业用） | hot-air spatial heating equipment (industrial) |  |
-| 67 | 水热式空间加热设备（工业用） | water-heated spatial heating equipment (industrial) |  |
-| 68 | 电动空间冷却装置（家用） | electric spatial cooling device (household) |  |
-| 69 | 除油烟机（家用排烟罩） | oil-fume remover (household range hood) |  |
+| 66 | 风热式空间加热设备（工业用） | industrial hot-air space heaters |  |
+| 67 | 水热式空间加热设备（工业用） | industrial hot-water space heaters |  |
+| 68 | 电动空间冷却装置（家用） | electric space cooling units for household use |  |
+| 69 | 除油烟机（家用排烟罩） | extractor hoods for household kitchens |  |
 | 70 | 毛巾蒸汽挂烫机（理发用） | towel steamer (for barbershops) |  |
 | 71 | 车辆用除霜设备 | vehicle defrosting device |  |
 | 72 | 农业用干燥机 | agricultural dryer |  |
 | 73 | 屋顶扇 | roof fan |  |
-| 74 | 气体净化装置 | gas scrubbing apparatus | 110138 |
+| 74 | 气体净化装置 | gas purification installations | 110138 |
 | 75 | 织物蒸汽熨斗 | fabric steam iron |  |
 | 76 | 木材烘干机 | wood dryer |  |
-| 77 | 电热烘鞋器 | electric shoe warmer |  |
+| 77 | 电热烘鞋器 | electric shoe dryers |  |
 | 78 | 风扇（空气调节） | fans [air-conditioning] | 110065 |
 | 79 | 气体净化设备 | gas purification equipment |  |
 | 80 | 家用空调机组 | household air conditioning unit |  |
@@ -589,8 +603,8 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 99 | 汽车用空调 | automobile air conditioner |  |
 | 100 | 气体冷凝器（非机器部件） | gas condensers, other than parts of machines | 110294 |
 | 101 | 空气消毒器 | air sterilizers | 110245 |
-| 102 | 蒸汽挂烫机 | steam garment steamer |  |
-| 103 | USB供电的台式风扇 | usb-powered desk fan |  |
+| 102 | 蒸汽挂烫机 | garment steamers |  |
+| 103 | USB供电的台式风扇 | USB-powered desk fan |  |
 | 104 | 便携式蒸发式冷风扇 | portable evaporative cooling fan |  |
 | 105 | 运载工具用除霜器 | defrosters for vehicles | 110112 |
 | 106 | 电动干衣机 | electric clothes dryer |  |
@@ -602,7 +616,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 112 | 家用空气净化机器人 | household air purification robot |  |
 | 113 | 增湿器 | humidifier |  |
 | 114 | 家用空气净化器 | household air purifier |  |
-| 115 | 空气处理用电离设备 | electric ionization equipment for air treatment |  |
+| 115 | 空气处理用电离设备 | ionisation apparatus for air treatment |  |
 | 116 | 通风罩 | ventilation hoods | 110006 |
 | 117 | 空调用过滤器 | filters for air conditioning | 110011 |
 | 118 | 风扇（空调部件） | fans [parts of air-conditioning installations] | 110225 |
@@ -611,7 +625,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 121 | 运载工具窗户除霜加热器 | heating apparatus for defrosting vehicle windows | 110250 |
 | 122 | 化学纤维干燥设备 | chemical fiber drying equipment |  |
 | 123 | 空气过滤设备 | air filtering installations | 110015 |
-| 124 | 煤气净化器 | gas purifier | C110047 |
+| 124 | 煤气净化器 | coal gas purifiers | C110047 |
 | 125 | 炉灶通风罩 | stove ventilation hood |  |
 | 126 | 运载工具用通风装置（空气调节） | ventilation [air-conditioning] installations for vehicles | 110234 |
 | 127 | 碗碟烘干机 | dish dryer |  |
@@ -623,7 +637,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 133 | 空气处理器 | air handler |  |
 | 134 | 汽车用空气调节设备 | air conditioning equipment for automobiles |  |
 | 135 | 家用加湿器 | household humidifier |  |
-| 136 | 草料干燥装置 | drying apparatus for fodder and forage | 110141 |
+| 136 | 草料干燥装置 | forage drying apparatus | 110141 |
 | 137 | 空气清洁装置 | air cleaning device |  |
 | 138 | 用于吹干动物毛发的电吹风机 | electric hair dryer for drying animal fur |  |
 | 139 | 空气调节装置 | air-conditioning apparatus | 110099 |
@@ -640,14 +654,19 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 150 | 干衣机 | clothes dryer |  |
 | 151 | 排气风扇 | exhaust fan | C110017 |
 | 152 | 食余残渣脱水装置 | apparatus for dehydrating food waste | 110321 |
-| 153 | 空间冷却装置 | spatial cooling device |  |
-| 154 | 干燥器 | drying apparatus | 110097 |
+| 153 | 空间冷却装置 | space cooling units |  |
+| 154 | 干燥器 | drying apparatus |  |
 | 155 | 个人用电风扇 | electric fans for personal use | 110315 |
 | 156 | 工业用加湿器 | industrial humidifier |  |
 | 157 | 空气净化装置和机器 | air purifying apparatus and machines | 110207 |
 | 158 | 汽车用空气净化器 | air purifier for automobiles |  |
+| 159 | 风幕设备 | air curtain installations | 110425 |
+| 160 | 气体提纯设备 | gas purification apparatus | 110426 |
+| 161 | 洁净室空气吹淋器 | air showers for cleanrooms | 110433 |
 
 ### 1107 — 加温、蒸汽设备（包括工业用炉、锅炉，不包括机车锅炉、锅驼机锅炉、蒸汽机锅炉）
+
+[Browse group 1107 and check cross-search notes](https://china-trademark.net/classification/1107.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -661,26 +680,26 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 8 | 高炉 | blast furnace |  |
 | 9 | 焙烧炉 | calciner | C110059 |
 | 10 | 燃气取暖炉 | gas heating stove |  |
-| 11 | 水加热器用防止冷凝、渗漏和溢出的专用接水盘 | drip pan for water heaters to prevent condensation, leakage and overflow |  |
+| 11 | 水加热器用防止冷凝、渗漏和溢出的专用接水盘 | drip pans specially adapted for water heaters to collect condensation, leaks and overflow |  |
 | 12 | 化学加工用热交换器 | heat exchanger for chemical processing |  |
 | 13 | 加热元件 | heating elements | 110085 |
 | 14 | 自来水或煤气设备和管道的保险附件 | safety accessories for water or gas apparatus and pipes | 110217 |
 | 15 | 恒温阀（供暖装置部件） | thermostatic valves [parts of heating installations] | 110319 |
-| 16 | 洗衣房用煮衣锅 | laundry room boilers | 110063 |
+| 16 | 洗衣房用煮衣锅 | laundry boilers for boiling clothes | 110063 |
 | 17 | 窑具（支架） | kiln furniture [supports] | 110279 |
 | 18 | 油炉 | oil burners | 110199 |
 | 19 | 散热器盖 | radiator caps | 110050 |
-| 20 | 熔炉冷却槽 | coolers for furnaces | 110032 |
+| 20 | 熔炉冷却槽 | cooling tanks for furnaces | 110032 |
 | 21 | 锅炉（非机器部件） | boilers, other than parts of machines | 110047 |
 | 22 | 热气流调节器 | dampers [heating] | 110215 |
 | 23 | 工业用层析设备 | chromatography apparatus for industrial purposes | 110292 |
 | 24 | 烟雾机 | smoke machine |  |
-| 25 | 水箱液面控制阀 | level controlling valves in tanks | 110194 |
+| 25 | 水箱液面控制阀 | water level control valves for tanks | 110194 |
 | 26 | 供暖装置用锅炉管道（管） | boiler pipes [tubes] for heating installations | 110078 |
 | 27 | 工业用微波炉 | microwave ovens for industrial purposes | 110328 |
 | 28 | 水蒸馏装置 | water distillation device |  |
 | 29 | 工业用真空蒸馏塔 | industrial vacuum distillation column |  |
-| 30 | 暖气锅炉给水设备 | feeding apparatus for heating boilers | 110273 |
+| 30 | 暖气锅炉给水设备 | feedwater equipment for heating boilers | 110273 |
 | 31 | 游泳池用加热器 | heater for swimming pools |  |
 | 32 | 化学加工用蒸发器 | evaporator for chemical processing |  |
 | 33 | 蒸汽发生设备 | steam generating installations | 110232 |
@@ -699,20 +718,20 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 46 | 给水加热器（工业用） | feedwater heater (industrial) |  |
 | 47 | 煤气管道的调节附件 | regulating accessories for gas pipes |  |
 | 48 | 牙科用烘箱 | dental ovens | 110311 |
-| 49 | 供暖装置用锅炉 | boiler for heating devices |  |
+| 49 | 供暖装置用锅炉 | boilers for heating installations |  |
 | 50 | 回热器 | heat regenerators | 110069 |
 | 51 | 工业废气污染控制用催化焚烧炉 | catalytic incineration furnace for industrial waste gas pollution control |  |
 | 52 | 工业废气污染控制用直燃式焚烧炉 | direct-fired incineration furnace for industrial waste gas pollution control |  |
 | 53 | 冷却设备用散热器 | radiator for cooling equipment |  |
 | 54 | 通风设备用散热器 | radiator for ventilation equipment |  |
 | 55 | 坩埚 | crucible |  |
-| 56 | 煅烧窑（工业用） | calcinatory kiln (industrial) |  |
+| 56 | 煅烧窑（工业用） | industrial calcining kilns |  |
 | 57 | 加热锅炉用管道 | flues for heating boilers | 110264 |
 | 58 | 熔炉炉栅 | furnace grates | 110152 |
 | 59 | 壁炉炉床 | hearths | 110153 |
 | 60 | 焚化炉 | incinerators | 110173 |
 | 61 | 瞬时水加热器 | instantaneous water heater |  |
-| 62 | 炉膛灰渣自动输送装置 | ash conveyor installations, automatic | 110231 |
+| 62 | 炉膛灰渣自动输送装置 | automatic conveyors for furnace ash and slag | 110231 |
 | 63 | 工业用给水加热器 | industrial feedwater heater |  |
 | 64 | 恒温阀（加热装置部件） | thermostatic valve (component of heating device) |  |
 | 65 | 壁炉（家用） | fireplaces, domestic | 110267 |
@@ -729,13 +748,13 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 76 | 热交换器（非机器部件） | heat exchangers, other than parts of machines | 110129 |
 | 77 | 感应式水加热器 | induction water heater |  |
 | 78 | 工业用发酵装置 | fermentation apparatus for industrial purposes | 110391 |
-| 79 | 供热装置用聚丙烯耐热管 | heat-stabilized polypropylene pipes for heating installations | 110398 |
+| 79 | 供热装置用聚丙烯耐热管 | heat-resistant polypropylene pipes for heating installations | 110398 |
 | 80 | 回热式换热器 | regenerative heat exchanger |  |
 | 81 | 化学品加工用蒸烫机 | steaming machine for chemical processing |  |
 | 82 | 回转窑 | rotary kiln | C110058 |
 | 83 | 热风烘箱 | hot air ovens | 110008 |
 | 84 | 耐火炉 | refractory furnace |  |
-| 85 | 非科学用蒸馏装置 | distillation device (non-scientific) |  |
+| 85 | 非科学用蒸馏装置 | distillation apparatus other than for scientific purposes |  |
 | 86 | 垃圾处理焚化炉 | waste incineration furnace |  |
 | 87 | 锅炉报警器 | boiler alarm | C110021 |
 | 88 | 熔炉（工业用） | smelting furnace (industrial) |  |
@@ -769,7 +788,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 116 | 电加热装置 | heating apparatus, electric | 110082 |
 | 117 | 蒸馏装置 | distillation apparatus | 110120 |
 | 118 | 热风枪 | heat guns | 110340 |
-| 119 | 非实验室用烘箱 | furnaces, other than for laboratory use | 110150 |
+| 119 | 非实验室用烘箱 | ovens other than for laboratory use | 110150 |
 | 120 | 非实验室用炉 | furnaces, other than for laboratory use | 110150 |
 | 121 | 家用储水池加热器 | household water tank heater |  |
 | 122 | 工业用电炉 | industrial electric furnace |  |
@@ -785,9 +804,9 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 132 | 蒸汽供暖装置用气阀 | air valves for steam heating installations | 110205 |
 | 133 | 燃烧器 | burners | 110060 |
 | 134 | 石油工业用火炬塔 | flare stacks for use in the oil industry | 110059 |
-| 135 | 洗衣用铜锅 | laundry room boilers | 110063 |
+| 135 | 洗衣用铜锅 | copper boilers for laundry use | 110063 |
 | 136 | 加热板 | heating plates | 110201 |
-| 137 | 气体发生炉（工业用） | gas generator (industrial) |  |
+| 137 | 气体发生炉（工业用） | industrial gas producer furnaces |  |
 | 138 | 水加热器 | water heaters | 110052 |
 | 139 | 废金属提炼用熔炉 | smelting furnace for waste metal refining |  |
 | 140 | 熔化金属用熔炉 | furnace for melting metal |  |
@@ -810,22 +829,24 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 
 ### 1108 — 水暖管件
 
+[Browse group 1108 and check cross-search notes](https://china-trademark.net/classification/1108.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 水供暖装置 | heating installations [water] | 110076 |
 | 2 | 滴灌喷射器（灌溉设备配件） | drip irrigation emitters [irrigation fittings] | 110323 |
-| 3 | 水暖装置用管子水门 | pipe water valve for plumbing fixtures | C110039 |
+| 3 | 水暖装置用管子水门 | water valves for plumbing pipes | C110039 |
 | 4 | 水暖装置用管子箍 | pipe clamp for plumbing fixtures | C110044 |
 | 5 | 太阳能供暖装置 | solar heating device |  |
 | 6 | 自动浇水装置 | watering installations, automatic | 110001 |
 | 7 | 水暖装置用管子接头 | pipe joint for plumbing fixtures | C110043 |
 | 8 | 龙头 | taps | 110218 |
-| 9 | 水暖装置用管子水嘴 | pipe water spout for plumbing fixtures | C110040 |
+| 9 | 水暖装置用管子水嘴 | water spouts for plumbing installations | C110040 |
 | 10 | 水分配设备 | water distribution installations | 110096 |
 | 11 | 水龙头 | faucet |  |
 | 12 | 中央供暖装置用膨胀水箱 | expansion tanks for central heating installations | 110313 |
 | 13 | 管道龙头（栓） | pipe faucet (cock) |  |
-| 14 | 卫生设备用水管 | pipes [parts of sanitary installations] | 110103 |
+| 14 | 卫生设备用水管 | pipes [parts of sanitary installations] | 110423 |
 | 15 | 自动水龙头 | automatic faucet |  |
 | 16 | 节水水龙头 | water-saving faucet |  |
 | 17 | 水暖装置用管子补芯 | pipe bushing for plumbing fixtures | C110045 |
@@ -835,12 +856,12 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 21 | 龙头防溅喷嘴 | anti-splash tap nozzles | 110055 |
 | 22 | 散热器（供暖） | radiators [heating] | 110198 |
 | 23 | 水管用混水龙头 | mixer taps for water pipes | 110239 |
-| 24 | 农业用排灌机 | watering machines for agricultural purposes | 110327 |
+| 24 | 农业用排灌机 | agricultural irrigation and drainage machines | 110327 |
 | 25 | 水暖装置用管子补心 | pipe bushing for plumbing fixtures |  |
 | 26 | 进水装置 | water intake apparatus | 110276 |
 | 27 | 供暖装置 | heating installations | 110073 |
 | 28 | 水暖装置用管子气门 | pipe air valve for plumbing fixtures | C110038 |
-| 29 | 引水管道设备 | water conduits installations | 110104 |
+| 29 | 引水管道设备 | water conduit installations | 110104 |
 | 30 | 工业空气调节用散热器 | radiator for industrial air conditioning |  |
 | 31 | 地暖装置和设备 | underfloor heating apparatus and installations | 110371 |
 | 32 | 管道（卫生设备部件） | pipes [parts of sanitary installations] | 110103 |
@@ -849,12 +870,12 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 35 | 中央供暖散热器用增湿器 | humidifiers for central heating radiators | 110084 |
 | 36 | 地暖设备 | floor heating equipment |  |
 | 37 | 水龙头水量控制阀 | water flow control valve for faucets |  |
-| 38 | 管道旋塞（塞子） | pipe plug cock |  |
+| 38 | 管道旋塞（塞子） | plug valves for pipes |  |
 | 39 | 装饰喷泉 | ornamental fountains | 110175 |
 | 40 | 自来水设备的调节和安全附件 | regulating and safety accessories for water apparatus | 110241 |
 | 41 | 农业灌溉装置 | agricultural irrigation device |  |
 | 42 | 喷水器 | fountains | 110126 |
-| 43 | 灌溉施肥设备 | apparatus for fertilizer irrigation | 110392 |
+| 43 | 灌溉施肥设备 | fertigation equipment | 110392 |
 | 44 | 灌溉用喷洒器 | sprinkler for irrigation |  |
 | 45 | 坐浴盆用水龙头 | faucet for bidets |  |
 | 46 | 柔性管（水池管子装置部件） | flexible pipe (component of pool piping) |  |
@@ -863,7 +884,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 49 | 柔性管（洗涤槽管子装置部件） | flexible pipe (component of sink piping) |  |
 | 50 | 热水浴缸用喷水器 | sprayer for hot tubs |  |
 | 51 | 洗涤槽用单杆水龙头 | single-lever faucet for sinks |  |
-| 52 | 消防栓 | hydrants | 110049 |
+| 52 | 消防栓 | fire hydrants | 110049 |
 | 53 | 暖气片 | radiator | C110024 |
 | 54 | 农业用滴灌灌水器 | agricultural drip irrigation emitter |  |
 | 55 | 园林用滴灌灌水器 | garden drip irrigation emitter |  |
@@ -871,17 +892,20 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 57 | 地漏 | floor drain | C110025 |
 | 58 | 水塔 | water tower | C110023 |
 | 59 | 水龙头用节水起泡器 | water-saving aerator for faucets |  |
-| 60 | 喷泉式饮水器 | fountain-type drinking fountain |  |
+| 60 | 喷泉式饮水器 | drinking fountains |  |
 | 61 | 由连接室内外机的管道组成的暖通空调制冷剂管路套件 | HVAC refrigerant line sets consisting of pipes connecting indoor and outdoor units |  |
 | 62 | 水暖装置用管子四通 | pipe cross for plumbing fixtures | C110042 |
 | 63 | 龙头把手 | faucet handle |  |
 | 64 | 压力水箱 | pressure water tanks | 110127 |
 | 65 | 中央供暖装置用散热器 | central heating radiators | 110083 |
 | 66 | 龙头（管和管道用） | taps for pipes and pipelines | 110068 |
-| 67 | 旋塞（管和管道用） | taps for pipes and pipelines | 110068 |
+| 67 | 旋塞（管和管道用） | stopcocks for pipes and pipelines | 110068 |
 | 68 | 盥洗盆用水龙头 | faucet for washbasins |  |
+| 69 | 水流限制器 | water flow restrictors | 110424 |
 
 ### 1109 — 卫生设备（不包括盥洗室用具）
+
+[Browse group 1109 and check cross-search notes](https://china-trademark.net/classification/1109.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -890,7 +914,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 3 | 厨房洗涤槽 | kitchen sink |  |
 | 4 | 浴缸 | bathtub |  |
 | 5 | 澡盆 | bath tubs | 110033 |
-| 6 | 冷热柔巾机 | hot and cold soft towel machine | C110037 |
+| 6 | 冷热柔巾机 | machines for heating and cooling soft towels | C110037 |
 | 7 | 淋浴架 | shower rack |  |
 | 8 | 蹲便器 | squat toilet |  |
 | 9 | 抽水马桶水箱用浮球阀 | float valve for toilet cisterns |  |
@@ -902,7 +926,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 15 | 沐浴用设备 | bath fittings | 110037 |
 | 16 | 洗涤用热水器（煤气或电加热） | water heater for washing (gas or electric) | C110057 |
 | 17 | 太阳能热水器 | solar water heaters | C110027 |
-| 18 | 冷热湿巾机 | hot and cold wet towel machine | C110036 |
+| 18 | 冷热湿巾机 | machines for heating and cooling moist towels | C110036 |
 | 19 | 涡流式浴缸 | whirlpool bathtub |  |
 | 20 | 小便池（卫生设施） | urinals being sanitary fixtures | 110301 |
 | 21 | 马桶水箱 | toilet cistern |  |
@@ -910,23 +934,23 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 23 | 淋浴隔间 | shower cubicles | 110298 |
 | 24 | 空气能热水器 | air-source heat pump water heater |  |
 | 25 | 洗浴用微气泡发生器 | microbubble generators for baths | 110349 |
-| 26 | 水箱液面控制阀 | level controlling valves in tanks | 110194 |
-| 27 | 婴儿湿纸巾用电加热器 | electric heater for baby wet wipes |  |
+| 26 | 水箱液面控制阀 | water level control valves for tanks | 110194 |
+| 27 | 婴儿湿纸巾用电加热器 | electric baby wipe warmers |  |
 | 28 | 面部桑拿设备 | facial sauna device |  |
 | 29 | 便携式土耳其浴室 | portable Turkish bath |  |
 | 30 | 非医用电热石蜡浴装置 | non-medical electric paraffin bath device |  |
 | 31 | 马桶水箱球 | toilet cistern ball |  |
 | 32 | 太阳能收集器 | solar collector | C110051 |
 | 33 | 可移动盥洗室 | toilets, portable | 110064 |
-| 34 | 浴室用管子装置 | bath installations | 110039 |
+| 34 | 浴室用管子装置 | bathroom plumbing installations | 110039 |
 | 35 | 浴室装置 | bath installations | 110039 |
 | 36 | 蒸气浴装置 | steam bath device |  |
-| 37 | 抽水马桶 | toilets | 110105 |
+| 37 | 抽水马桶 | flush toilets | 110105 |
 | 38 | 浴霸 | bathroom heater | C110053 |
 | 39 | 马桶座圈 | toilet seats | 110236 |
 | 40 | 理发店用蒸汽焗油机 | steam hair treatment machine for barbershops |  |
 | 41 | 淋浴用站板 | shower standing board |  |
-| 42 | 非接触式手干燥装置 | non-contact hand drying device |  |
+| 42 | 非接触式手干燥装置 | touchless hand dryers |  |
 | 43 | 浴缸喷水口用儿童安全保护盖 | child safety cover for bathtub water jets |  |
 | 44 | 便携式电足浴盆 | portable electric foot bath tub |  |
 | 45 | 节水淋浴喷头 | water-saving shower head |  |
@@ -940,7 +964,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 53 | 洗涤槽 | sinks | 110299 |
 | 54 | 卫生器械和设备 | sanitary apparatus and installations | 110221 |
 | 55 | 抽水马桶水箱用浮球 | float ball for toilet cisterns |  |
-| 56 | 淋浴房底盘 | shower room base |  |
+| 56 | 淋浴房底盘 | shower trays |  |
 | 57 | 淋浴喷头 | shower head |  |
 | 58 | 水冲洗设备 | water flushing installations | 110272 |
 | 59 | 淋浴混合阀 | shower mixing valve |  |
@@ -955,14 +979,14 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 68 | 水疗池专用罩 | dedicated cover for hydrotherapy pools |  |
 | 69 | 装有集成台面的厨房水槽 | kitchen sinks incorporating integrated worktops | 110382 |
 | 70 | 浴盆喷嘴 | bathtub nozzle |  |
-| 71 | 日光浴机 | sunbathing machine |  |
-| 72 | 带有清洁水喷头的坐便器组合 | toilet combination with cleaning water spray head |  |
+| 71 | 日光浴机 | tanning machines |  |
+| 72 | 带有清洁水喷头的坐便器组合 | toilet units with built-in cleansing sprays |  |
 | 73 | 面部熏蒸仪 | facial steamers | 110278 |
 | 74 | 蒸脸仪 | facial steamers | 110278 |
 | 75 | 电动足浴盆 | electric foot bath tub |  |
 | 76 | 盥洗室用电动干手器 | electric hand dryer for restrooms |  |
 | 77 | 矿泉浴盆（容器） | spa baths [vessels] | 110291 |
-| 78 | 便携式蒸汽浴室 | Turkish bath cabinets, portable | 110036 |
+| 78 | 便携式蒸汽浴室 | portable steam bath cabins | 110036 |
 | 79 | 马桶用冲水手柄 | flush handle for toilets |  |
 | 80 | 儿童用马桶座圈 | children's toilet seat |  |
 | 81 | 电加热毛巾架 | electric heated towel rack |  |
@@ -970,13 +994,13 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 83 | 便携式水槽 | portable sinks |  |
 | 84 | 沐浴用热水器 | water heater for bathing |  |
 | 85 | 坐浴浴盆 | bath tubs for sitz baths | 110035 |
-| 86 | 淋浴热水器 | heaters for baths | 110038 |
+| 86 | 淋浴热水器 | water heaters for showers | 110038 |
 | 87 | 喷射旋涡设备 | whirlpool-jet apparatus | 110320 |
 | 88 | 淋浴器 | showers | 110121 |
 | 89 | 冲水槽 | flushing tanks | 110075 |
 | 90 | 晒皮肤器械（日光浴床） | skin tanning apparatus (sunbed) |  |
 | 91 | 日光浴床 | tanning beds | 110271 |
-| 92 | 热水浴缸用喷射器 | injector for hot tubs |  |
+| 92 | 热水浴缸用喷射器 | jets for hot tubs |  |
 | 93 | 全身烘干机 | full-body drying apparatus | 110403 |
 | 94 | 手持式淋浴器 | handheld shower |  |
 | 95 | 空气能热水器（空气源热泵热水器） | air-source heat pump water heater |  |
@@ -984,6 +1008,8 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 97 | 坐便器 | toilet bowls | 110235 |
 
 ### 1110 — 消毒和净化设备
+
+[Browse group 1110 and check cross-search notes](https://china-trademark.net/classification/1110.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -1011,7 +1037,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 22 | 家用鞋子消毒器 | household shoe sterilizer |  |
 | 23 | 家用超声波消毒器 | household ultrasonic sterilizer |  |
 | 24 | 家用水龙头过滤器 | household faucet filter |  |
-| 25 | 电热奶瓶消毒锅 | electric sterilization pot for baby bottles |  |
+| 25 | 电热奶瓶消毒锅 | electrically heated sterilising pots for baby bottles |  |
 | 26 | 自来水净化设备 | tap water purification equipment |  |
 | 27 | 污水净化装置 | sewage purification device |  |
 | 28 | 雨水净化装置 | rainwater purification device |  |
@@ -1024,9 +1050,9 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 35 | 水净化设备 | water purification equipment |  |
 | 36 | 饮用水过滤设备 | drinking water filtration equipment |  |
 | 37 | 家用粉扑紫外线消毒器 | household ultraviolet sterilizer for powder puffs |  |
-| 38 | 油净化器 | oil-scrubbing apparatus | 110277 |
+| 38 | 油净化器 | oil purifiers | 110277 |
 | 39 | 水消毒器 | water sterilizers | 110128 |
-| 40 | 家用离子水机 | household ionic water machine |  |
+| 40 | 家用离子水机 | water ionisers for household use |  |
 | 41 | 污水处置设备 | sewage disposal equipment |  |
 | 42 | 书籍消毒装置 | book sterilization apparatus | 110339 |
 | 43 | 水软化设备和装置 | water softening apparatus and installations | 110243 |
@@ -1035,10 +1061,10 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 46 | 水过滤装置 | water filtration device |  |
 | 47 | 废水处理箱 | wastewater treatment tank |  |
 | 48 | 巴氏灭菌器 | pasteurisers | 110178 |
-| 49 | 消毒碗柜 | disinfection cabinet | C110031 |
+| 49 | 消毒碗柜 | disinfecting cabinets for tableware | C110031 |
 | 50 | 水净化器 | water purifier |  |
 | 51 | 牛奶消毒器 | milk sterilizer |  |
-| 52 | 海水淡化装置 | desalination plants | 110116 |
+| 52 | 海水淡化装置 | seawater desalination units | 110116 |
 | 53 | 污水净化设备 | purification installations for sewage | 110135 |
 | 54 | 消毒设备 | disinfectant apparatus | 110115 |
 | 55 | 水净化罐 | water purification tank |  |
@@ -1052,7 +1078,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 63 | 淋浴喷头用过滤滤芯 | filter cartridges for shower heads |  |
 | 64 | 水族池过滤设备 | aquarium filtration apparatus | 110307 |
 | 65 | 工业用水净化装置 | industrial water purification device |  |
-| 66 | 空气处理电离设备 | air treatment ionization equipment |  |
+| 66 | 空气处理电离设备 | ionisers for air treatment |  |
 | 67 | 家用电解水机 | household water electrolyzer |  |
 | 68 | 水净化装置 | water purification installations | 110123 |
 | 69 | 矿泉壶 | mineral water pitcher | C110028 |
@@ -1063,24 +1089,27 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 74 | 家庭卫生间用紫外线消毒器 | ultraviolet disinfector for household bathrooms |  |
 | 75 | 水处理过滤器 | water treatment filter |  |
 | 76 | 家用电净水器 | household electric water purifier |  |
-| 77 | 磁水器 | magnetic water apparatus | C110029 |
+| 77 | 磁水器 | magnetic water treatment devices | C110029 |
 | 78 | 水净化机 | water purifier |  |
 | 79 | 将溶液分配到卫生设施水管的消毒装置 | disinfectant apparatus for dispensing solutions into water-pipes for sanitary installations | 110377 |
+| 80 | 食品巴氏杀菌用高压处理设备和机器 | high-pressure apparatus and machines for pasteurising food | 110432 |
 
 ### 1111 — 小型取暖器
+
+[Browse group 1111 and check cross-search notes](https://china-trademark.net/classification/1111.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 煤炉（家用小型取暖器） | coal stove (household small heater) |  |
 | 2 | USB供电的暖手器 | USB-powered hand warmers | 110364 |
 | 3 | 煤气取暖器 | gas heater |  |
-| 4 | 暖风扇 | warm-air fan |  |
+| 4 | 暖风扇 | fan heaters |  |
 | 5 | 浴室取暖器 | bathroom heater |  |
 | 6 | 非医用电热毯 | blankets, electric, not for medical purposes | 110305 |
 | 7 | 储热型取暖器 | heat-storage heater |  |
 | 8 | 家用电辐射加热器 | household electric radiant heater |  |
 | 9 | 热水袋 | hot water bottles | 110302 |
-| 10 | 电热窗帘 | electric heating curtain | C110034 |
+| 10 | 电热窗帘 | electrically heated curtains | C110034 |
 | 11 | 怀炉 | pocket warmer | C110033 |
 | 12 | 暖床器 | bed warmers | 110304 |
 | 13 | 电暖脚器 | electric foot warmer |  |
@@ -1089,18 +1118,18 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 16 | 燃气式庭院取暖器 | gas patio heater |  |
 | 17 | 空气电加热器 | electric air heater |  |
 | 18 | 家用辐射式电暖器 | household radiant electric heater |  |
-| 19 | 电暖扇 | electric heater fan |  |
+| 19 | 电暖扇 | electric fan heaters |  |
 | 20 | 暖足器（电或非电的） | footwarmers, electric or non-electric | 110087 |
 | 21 | 长柄暖床炉 | warming pans | 110306 |
-| 22 | 电暖器 | radiators, electric | 110137 |
-| 23 | 热水袋专用织物套 | fabric cover for hot water bags |  |
+| 22 | 电暖器 | electric heaters | 110137 |
+| 23 | 热水袋专用织物套 | fabric covers specially adapted for hot water bottles |  |
 | 24 | 宠物用电热垫（非兽医用） | electric heating pad for pets (non-veterinary) |  |
-| 25 | 便携式取暖器 | pocket warmers | 110280 |
+| 25 | 便携式取暖器 | portable heaters | 110280 |
 | 26 | 床用暖床器 | bed warmer |  |
 | 27 | 卤素取暖器 | halogen heater |  |
 | 28 | 炉子（取暖器具） | stoves [heating apparatus] | 110143 |
 | 29 | 建筑物采暖用电暖器 | electric heater for building heating |  |
-| 30 | 热水袋（非电的） | hot water bag (non-electric) |  |
+| 30 | 热水袋（非电的） | non-electric hot water bottles |  |
 | 31 | 便携式电暖手器 | portable electric hand warmer |  |
 | 32 | 非医用电热垫 | non-medical electric heating pad |  |
 | 33 | 便携式篝火炉 | portable campfire stove |  |
@@ -1110,15 +1139,19 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 
 ### 1112 — 不属别类的打火器具
 
+[Browse group 1112 and check cross-search notes](https://china-trademark.net/classification/1112.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 气体引燃器 | gas lighters | 110019 |
 | 2 | 焦炉煤气点火器 | coke oven gas igniter |  |
 | 3 | 点煤气用摩擦点火器 | friction lighters for igniting gas | 110018 |
-| 4 | 点燃本生灯用摩擦打火机 | friction lighter for igniting bunsen burners |  |
+| 4 | 点燃本生灯用摩擦打火机 | friction lighters for igniting Bunsen burners |  |
 | 5 | 燃气灶用脉冲点火器 | pulse igniter for gas stoves |  |
 
 ### 1113 — 核能反应设备
+
+[Browse group 1113 and check cross-search notes](https://china-trademark.net/classification/1113.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -1130,10 +1163,15 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 
 ### 1114 — 类似群 1114
 
+[Browse group 1114 and check cross-search notes](https://china-trademark.net/classification/1114.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 非医用个人降温冰袋 | personal cooling ice packs, not for medical purposes | 110408 |
-| 2 | 非兽医用宠物冷敷垫 | cold compress pads for pets, not for veterinary purposes | 110419 |
+| 2 | 非兽医用宠物冷敷垫 | cooling mats for pets, not for veterinary purposes | 110419 |
+| 3 | 美发护理用电热帽 | electrically heated caps for hair care | 110429 |
+| 4 | 商品运输和储存过程中使用的工业用冷却包 | industrial cooling packs for use during the transport and storage of goods | 110431 |
+| 5 | 宠物浴后烘干设备 | apparatus for drying pets after bathing | 110430 |
 
 ---
 
@@ -1141,4 +1179,4 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*Snapshot synced 18 November 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

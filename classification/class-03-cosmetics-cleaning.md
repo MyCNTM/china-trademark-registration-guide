@@ -1,8 +1,8 @@
-# Class 03 — Cosmetics and cleaning preparations / 日化用品
+# Class 03 — 日化用品 / Cosmetics and cleaning preparations
 
 [← Class 02](class-02-paints.md) · [All 45 classes](README.md) · [Class 04 →](class-04-lubricants-fuels.md) · [Search in Class 03](search.md?class=03)
 
-> **Nice Classification, Class 03** — 9 similar groups (类似群) and **882 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 03** — 9 similar groups (类似群) and **890 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
@@ -23,11 +23,11 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 群组 | 类似群名称 | 商品项数 |
 |---|---|---|
 | 0301 | 肥皂，香皂及其他人用洗洁物品，洗衣用漂白剂及其他物料 | 125 |
-| 0302 | 清洁、去渍用制剂 | 107 |
+| 0302 | 清洁、去渍用制剂 | 109 |
 | 0303 | 抛光、擦亮制剂 | 61 |
 | 0304 | 研磨用材料及其制剂 | 29 |
-| 0306 | 化妆品（不包括动物用化妆品） | 489 |
-| 0307 | 牙膏，洗牙用制剂 | 35 |
+| 0306 | 化妆品（不包括动物用化妆品） | 494 |
+| 0307 | 牙膏，洗牙用制剂 | 36 |
 | 0308 | 熏料 | 20 |
 | 0309 | 动物用化妆品 | 9 |
 | 0310 | 室内芳香剂 | 7 |
@@ -36,6 +36,8 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 
 ### 0301 — 肥皂，香皂及其他人用洗洁物品，洗衣用漂白剂及其他物料
 
+[Browse group 0301 and check cross-search notes](https://china-trademark.net/classification/0301.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 肥皂粉 | soap powder |  |
@@ -43,10 +45,10 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 3 | 装有洗衣剂的洗衣球 | laundry balls filled with laundry detergents | 030278 |
 | 4 | 洗衣用海藻胶 | alginates for laundry use |  |
 | 5 | 柔发剂 | hair softener | C030005 |
-| 6 | 洗衣液 | laundry detergent |  |
+| 6 | 洗衣液 | liquid laundry detergent |  |
 | 7 | 润发乳 | hair lotions | 030034 |
 | 8 | 浴粉 | bath powder |  |
-| 9 | 护发膏 | hair cream |  |
+| 9 | 护发膏 | hair care creams |  |
 | 10 | 洗衣用防染色片 | colour run prevention laundry sheets | 030260 |
 | 11 | 干衣机用抗静电纸 | antistatic dryer sheets | 030261 |
 | 12 | 美容皂 | beauty soap |  |
@@ -95,7 +97,7 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 55 | 个人用纸肥皂 | paper soap for personal use |  |
 | 56 | 不含药物的梳洗制剂 | non-medicated toiletries |  |
 | 57 | 不含药物的沐浴粉 | non-medicated bath powder |  |
-| 58 | 洗衣用皂液 | soap liquid for laundry use |  |
+| 58 | 洗衣用皂液 | liquid laundry soap |  |
 | 59 | 洗发粉 | shampoo powder | C030002 |
 | 60 | 剃须皂 | shaving soap | 030017 |
 | 61 | 不含药物的个人私处清洗液 | cleansers for intimate personal hygiene purposes, non-medicated | 030238 |
@@ -138,15 +140,15 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 98 | 液体浴皂 | liquid bath soap |  |
 | 99 | 洗衣浸泡剂 | laundry soaking preparations | 030098 |
 | 100 | 洗发剂 | shampoos |  |
-| 101 | 洗面奶 | facial cleansers | C030007 |
-| 102 | 沐浴剂泡腾片 | bath bombs | 030285 |
+| 101 | 洗面奶 | cleansing milk for the face | C030007 |
+| 102 | 沐浴剂泡腾片 | effervescent bath tablets | 030285 |
 | 103 | 婴儿洗发剂 | baby shampoo |  |
 | 104 | 浴盐球 | bath bombs |  |
 | 105 | 沐浴啫喱 | bath gel |  |
 | 106 | 洗手膏 | hand cleaning paste | C030001 |
 | 107 | 漂白碱 | bleaching soda | 030027 |
 | 108 | 洗发软皂 | soft soap shampoo | C030004 |
-| 109 | 纺织品上光皂 | soap for brightening textile | 030013 |
+| 109 | 纺织品上光皂 | soap for brightening textiles | 030013 |
 | 110 | 洗衣用蜡 | wax for laundry use |  |
 | 111 | 个人清洁用鼻腔清洗剂 | nasal cleaning preparations for personal hygiene |  |
 | 112 | 衣服用合成洗涤剂 | synthetic detergents for clothing |  |
@@ -165,6 +167,8 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 125 | 洗手和洗脸用液体肥皂 | liquid soap for hand and face washing |  |
 
 ### 0302 — 清洁、去渍用制剂
+
+[Browse group 0302 and check cross-search notes](https://china-trademark.net/classification/0302.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -207,7 +211,7 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 37 | 清漆去除剂 | varnish removers |  |
 | 38 | 可生物降解的植物性餐具洗涤剂 | biodegradable plant-based dishwashing detergents |  |
 | 39 | 石油制清洁剂 | petroleum-based cleaning agents |  |
-| 40 | 用于清洁和除尘的罐装压缩空气 | canned pressurized air for cleaning and dusting purposes | 030209 |
+| 40 | 用于清洁和除尘的罐装压缩空气 | canned compressed air for cleaning and dusting | 030209 |
 | 41 | 玻璃擦净剂 | glass cleaning fluids | C030015 |
 | 42 | 去颜料制剂 | paint stripping preparations | 030179 |
 | 43 | 家用清洁剂 | household cleansers |  |
@@ -215,7 +219,7 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 45 | 浸清洁剂的清洁布 | cloths impregnated with a detergent for cleaning | 030211 |
 | 46 | 去渍粉 | stain removing powder |  |
 | 47 | 汽车清洗剂 | car washing preparations |  |
-| 48 | 次氯酸钾 | Javelle water | 030089 |
+| 48 | 次氯酸钾 | potassium hypochlorite | 030089 |
 | 49 | 足部清洁剂 | foot cleansers |  |
 | 50 | 除蜡制剂 | wax removing preparations |  |
 | 51 | 清洁用白垩 | cleaning chalk | 030067 |
@@ -233,7 +237,7 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 63 | 餐具洗涤剂 | dishwashing detergents |  |
 | 64 | 地蜡清除剂 | ceresin removers |  |
 | 65 | 烤箱清洁剂 | oven cleaners |  |
-| 66 | 非生产操作用、非医用的去污剂 | detergents, other than for use in manufacturing operations and for medical purposes | 030075 |
+| 66 | 非生产操作用、非医用的去污剂 | detergents, other than for manufacturing or medical purposes | 030075 |
 | 67 | 清洁用火山灰 | volcanic ash for cleaning | 030038 |
 | 68 | 风挡玻璃清洗液 | windscreen washing liquid |  |
 | 69 | 家用除垢剂 | household descaling agents |  |
@@ -269,14 +273,18 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 99 | 眼镜片清洗溶液 | eyeglass lens cleaning solutions |  |
 | 100 | 泡沫清洁制剂 | foam cleaning preparations |  |
 | 101 | 苏打碱液 | soda lye | 030153 |
-| 102 | 用于清洁运动员口防护器的喷洗剂 | spray washes for cleaning athletic mouth guards |  |
+| 102 | 用于清洁运动员口防护器的喷洗剂 | cleaning sprays for sports mouthguards |  |
 | 103 | 水果和蔬菜清洗剂 | fruit and vegetable washes |  |
 | 104 | 预润湿浸渍餐具洗涤剂的纸巾 | pre-moistened tissues impregnated with dishwashing detergents |  |
 | 105 | 清洁下水道用清洁制剂 | drain cleaning preparations |  |
 | 106 | 家用脱脂制剂 | household degreasing preparations |  |
 | 107 | 白壁轮胎清洁剂 | whitewall tyre cleaners |  |
+| 108 | 烟斗清洁制剂 | preparations for cleaning tobacco pipes | 030295 |
+| 109 | 文具或家用除胶制剂 | adhesive removers for stationery or household purposes | 030296 |
 
 ### 0303 — 抛光、擦亮制剂
+
+[Browse group 0303 and check cross-search notes](https://china-trademark.net/classification/0303.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -292,11 +300,11 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 10 | 植物叶子增光剂 | preparations to make the leaves of plants shiny | 030212 |
 | 11 | 抛光蜡 | polishing wax | 030054 |
 | 12 | 抛光乳膏 | polishing creams | 030070 |
-| 13 | 磨剃须刀皮带用软膏 | ointments for razor strops |  |
+| 13 | 磨剃须刀皮带用软膏 | pastes for razor strops |  |
 | 14 | 抛光铁丹 | polishing rouge | 030011 |
 | 15 | 抛光制剂 | polishing preparations | 030045 |
 | 16 | 地板抛光剂 | floor polishing preparations |  |
-| 17 | 地板防滑液 | non-slipping liquids for floors | 030208 |
+| 17 | 地板防滑液 | anti-slip liquids for floors | 030208 |
 | 18 | 拼花地板蜡 | wax for parquet floors | 030053 |
 | 19 | 抛光粉 | polishing powder |  |
 | 20 | 鞋蜡 | shoe wax | 030046 |
@@ -308,14 +316,14 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 26 | 擦鞋膏 | shoe cream | 030039 |
 | 27 | 汽车上光剂 | automobile polishes |  |
 | 28 | 地板用天然蜡 | natural wax for floors |  |
-| 29 | 地板用液体抛光剂 | liquid floor Polish |  |
+| 29 | 地板用液体抛光剂 | liquid floor polish |  |
 | 30 | 木材处理用抛光制剂 | polishing preparations for wood treatment |  |
 | 31 | 皮革洗涤剂 | leather detergents | C030030 |
 | 32 | 帽粉 | hat powder | C030026 |
 | 33 | 皮革清洁皂 | leather cleaning soap |  |
 | 34 | 鞋线蜡 | cobblers' wax | 030050 |
 | 35 | 地板蜡 | floor wax | 030241 |
-| 36 | 吉他琴体上光剂 | guitar body Polish |  |
+| 36 | 吉他琴体上光剂 | guitar body polish |  |
 | 37 | 皮革护理剂 | leather care preparations |  |
 | 38 | 擦亮用剂 | shining preparations [polish] | 030048 |
 | 39 | 鞋匠用蜡 | shoemakers' wax | 030049 |
@@ -326,14 +334,14 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 44 | 鞋和靴用乳膏 | creams for shoes and boots |  |
 | 45 | 金属表面用抛光剂 | polishing preparations for metal surfaces |  |
 | 46 | 鍍鉻表面用抛光剂 | polishing preparations for chrome-plated surfaces |  |
-| 47 | 皮革用蜡 | creams for leather | 030074 |
+| 47 | 皮革用蜡 | waxes for leather | 030074 |
 | 48 | 水果擦亮剂 | fruit brightening preparations | C030066 |
 | 49 | 鞋粉 | shoe powder | C030025 |
 | 50 | 植物叶片用光亮剂 | leaf shine preparations for plants |  |
-| 51 | 皮革擦亮纸（浸擦亮剂） | leather brightening paper [impregnated with brightening agents] | C030029 |
+| 51 | 皮革擦亮纸（浸擦亮剂） | leather polishing paper impregnated with polish | C030029 |
 | 52 | 水果抛光剂 | fruit polishing preparations |  |
-| 53 | 家具上光剂 | furniture Polish |  |
-| 54 | 地板防滑蜡 | non-slipping wax for floors | 030207 |
+| 53 | 家具上光剂 | furniture polish |  |
+| 54 | 地板防滑蜡 | anti-slip floor wax | 030207 |
 | 55 | 鞋油 | shoe polish | 030228 |
 | 56 | 镀铬件抛光剂 | chrome polishing preparations |  |
 | 57 | 皮革漂白剂 | leather bleaches |  |
@@ -343,6 +351,8 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 61 | 皮革保护剂（上光） | leather preservatives [polishes] |  |
 
 ### 0304 — 研磨用材料及其制剂
+
+[Browse group 0304 and check cross-search notes](https://china-trademark.net/classification/0304.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -362,13 +372,13 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 14 | 磨光用石头 | smoothing stones | 030002 |
 | 15 | 研磨用刚玉砂 | corundum sand for grinding | C030035 |
 | 16 | 个人用磨脚石 | pumice stones for personal use |  |
-| 17 | 磨利用制剂 | grinding preparations | 030003 |
-| 18 | 金属碳化物（研磨料） | carbides of metal [abrasives] | 030035 |
+| 17 | 磨利用制剂 | sharpening preparations | 030003 |
+| 18 | 金属碳化物（研磨料） | metal carbides [abrasives] | 030035 |
 | 19 | 研磨剂 | grinding preparations | 030003 |
 | 20 | 金刚砂 | emery | 030094 |
 | 21 | 白刚玉 | white corundum | C030036 |
 | 22 | 磨脚石 | pumice stones |  |
-| 23 | 砂布 | sandcloth | 030160 |
+| 23 | 砂布 | abrasive cloth | 030160 |
 | 24 | 研磨砂 | abrasive sand |  |
 | 25 | 磨光石 | buffing stones |  |
 | 26 | 裁布机用砂带 | sanding belts for cloth cutting machines | C030073 |
@@ -378,16 +388,18 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 
 ### 0306 — 化妆品（不包括动物用化妆品）
 
+[Browse group 0306 and check cross-search notes](https://china-trademark.net/classification/0306.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 生发油 | hair growth oil | C030060 |
 | 2 | 剃须后用面霜 | after-shave cream |  |
-| 3 | 润唇油 | lip balm |  |
+| 3 | 润唇油 | lip oil |  |
 | 4 | 眼部化妆品 | eye makeup products |  |
 | 5 | 非医用香膏 | balms, other than for medical purposes | 030222 |
 | 6 | 眼影 | eye shadow |  |
-| 7 | 指甲油底油 | nail Polish base coat |  |
-| 8 | 护甲油 | nail Polish |  |
+| 7 | 指甲油底油 | nail polish base coat |  |
+| 8 | 护甲油 | protective nail polish |  |
 | 9 | 美容手膜 | beauty hand mask |  |
 | 10 | 头发漂色剂 | hair bleaching agent |  |
 | 11 | 去角质霜 | exfoliating cream |  |
@@ -397,35 +409,35 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 15 | 个人用除臭剂 | personal deodorant |  |
 | 16 | 化妆用棉球 | makeup cotton balls |  |
 | 17 | 除汗毛用蜡 | depilatory wax | 030097 |
-| 18 | 淡香水 | toilet water | 030092 |
+| 18 | 淡香水 | eau de toilette | 030092 |
 | 19 | 睫毛膏 | mascara | 030202 |
 | 20 | 婴儿爽身粉 | baby talcum powder |  |
-| 21 | 化妆用笔 | makeup brushes |  |
+| 21 | 化妆用笔 | make-up pencils |  |
 | 22 | 化妆用花水 | floral water for cosmetic purposes | 030287 |
 | 23 | 化妆用特效蜡 | special effects wax for make-up | 030290 |
-| 24 | 眼线液笔 | liquid eyeliner |  |
+| 24 | 眼线液笔 | liquid eyeliner pens |  |
 | 25 | 化妆品 | cosmetics | 030065 |
 | 26 | 化妆油 | cosmetic oil |  |
 | 27 | 粉底霜 | foundation cream |  |
-| 28 | 保湿乳液 | moisturizing lotion |  |
+| 28 | 保湿乳液 | moisturizing lotions |  |
 | 29 | 护发剂 | hair conditioner |  |
 | 30 | 防晒乳液 | sunscreen lotion |  |
 | 31 | 指甲硬化剂 | nail hardener |  |
 | 32 | 浸卸妆液的薄纸 | tissues impregnated with make-up removing preparations | 030233 |
 | 33 | 爽肤水 | toner |  |
 | 34 | 身体护理用化妆制剂 | body care cosmetic products |  |
-| 35 | 卸妆凝胶 | cosmetic makeup remover |  |
+| 35 | 卸妆凝胶 | make-up removing gels |  |
 | 36 | 剃须泡沫 | shaving foam |  |
-| 37 | 面部用散粉 | face setting powder |  |
+| 37 | 面部用散粉 | loose face powder |  |
 | 38 | 身体护肤乳 | body skin care lotion |  |
 | 39 | 粉底 | foundation |  |
 | 40 | 香体喷雾 | body spray |  |
-| 41 | 眼线膏 | eyeliner wax |  |
-| 42 | 美容液 | beauty solution |  |
+| 41 | 眼线膏 | cream eyeliner |  |
+| 42 | 美容液 | beauty serums |  |
 | 43 | 不含药物的化妆水 | non-medicated toner |  |
 | 44 | 唇膏 | lipsticks | 030018 |
 | 45 | 护甲霜 | nail care cream |  |
-| 46 | 指甲擦光剂 | nail Polish remover |  |
+| 46 | 指甲擦光剂 | nail buffing preparations |  |
 | 47 | 化妆用面膜 | cosmetic face mask |  |
 | 48 | 化妆用杏仁乳 | almond milk for cosmetic purposes | 030169 |
 | 49 | 胭脂 | rouge | C030056 |
@@ -433,7 +445,7 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 51 | 化妆用底霜 | cosmetic base cream |  |
 | 52 | 香粉 | powder perfume |  |
 | 53 | 化妆用润发脂 | pomades for cosmetic purposes | 030146 |
-| 54 | 美容用晒黑油 | beauty tanning oil |  |
+| 54 | 美容用晒黑油 | tanning oils for cosmetic purposes |  |
 | 55 | 头发定型啫喱 | hair styling gel |  |
 | 56 | 梳妆用颜料 | colorants for toilet purposes | 030060 |
 | 57 | 人用除臭剂 | deodorant for humans |  |
@@ -441,19 +453,19 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 59 | 化妆用香精 | essences for cosmetic purposes | 030288 |
 | 60 | 化妆用装饰变色剂 | cosmetic color-changing decorative agents |  |
 | 61 | 用作化妆品的临时文身转印贴 | temporary tattoo transfer stickers for cosmetic use |  |
-| 62 | 演员化妆用油彩 | actors' makeup paint |  |
+| 62 | 演员化妆用油彩 | greasepaint for actors |  |
 | 63 | 剃须用明矾块 | alum blocks for shaving |  |
-| 64 | 头发造型乳 | hair styling milk |  |
+| 64 | 头发造型乳 | hair styling lotions |  |
 | 65 | 梳妆用滑石粉 | talcum powder, for toilet use | 030155 |
 | 66 | 花露水 | floral water | C030072 |
-| 67 | 指甲磨光制剂 | nail Polish |  |
+| 67 | 指甲磨光制剂 | nail polishing preparations |  |
 | 68 | 化妆笔 | cosmetic pencils | 030069 |
 | 69 | 化妆用胶原蛋白制剂 | collagen preparations for cosmetic purposes | 030234 |
 | 70 | 含化妆品的彩妆盘 | make-up palettes containing cosmetics | 030064 |
 | 71 | 化妆用装饰性转印贴 | decorative transfers for cosmetic purposes | 030181 |
 | 72 | 指缘油 | cuticle oil |  |
 | 73 | 假睫毛黏胶 | adhesives for affixing false eyelashes | 030178 |
-| 74 | 头发定型膏 | hair styling gel |  |
+| 74 | 头发定型膏 | hair styling paste |  |
 | 75 | 化妆用面霜 | cosmetic face cream |  |
 | 76 | 面部和身体护理用乳液 | face and body care lotion |  |
 | 77 | 身体护理用除臭剂 | body care deodorant |  |
@@ -464,49 +476,49 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 82 | 皮肤增白剂 | skin whitening agents |  |
 | 83 | 烫发液 | perm solution |  |
 | 84 | 化妆用着色制剂 | cosmetic coloring agents |  |
-| 85 | 化妆用防晒油 | sunscreen oil for makeup |  |
+| 85 | 化妆用防晒油 | sunscreen oils for cosmetic purposes |  |
 | 86 | 卸妆水 | makeup remover |  |
-| 87 | 发用摩丝 | hair styling mousse | C030062 |
+| 87 | 发用摩丝 | hair mousse | C030062 |
 | 88 | 不含药物的化妆品 | non-medicated cosmetics |  |
-| 89 | 化妆用漂白剂 | bleaching agent for makeup |  |
+| 89 | 化妆用漂白剂 | bleaching preparations for cosmetic purposes |  |
 | 90 | 身体用护肤油 | skin care oils for the body |  |
 | 91 | 身体保湿乳液 | body moisturizing lotion |  |
-| 92 | 化妆用芦荟凝胶 | aloe vera gel for makeup |  |
+| 92 | 化妆用芦荟凝胶 | aloe vera gel for cosmetic purposes |  |
 | 93 | 散沫花（化妆用染料） | henna [cosmetic dye] | 030227 |
 | 94 | 指甲干燥用化妆制剂 | cosmetic preparations for nail drying |  |
 | 95 | 个人用止汗剂 | personal antiperspirant |  |
-| 96 | 眉胶 | eyebrow glue |  |
+| 96 | 眉胶 | eyebrow gel |  |
 | 97 | 面部保湿乳 | facial moisturizing lotion |  |
 | 98 | 化妆用美发制剂 | cosmetic hair care products |  |
 | 99 | 头发造型用摩丝 | hair styling mousse |  |
-| 100 | 粉饼 | powder compact |  |
+| 100 | 粉饼 | pressed face powder |  |
 | 101 | 头发用漂白剂 | hair bleaching agent |  |
 | 102 | 眉笔 | eyebrow pencils | 030154 |
 | 103 | 防汗剂（化妆品） | antiperspirants [toiletries] | 030162 |
-| 104 | 卸妆用制剂 | cosmetic makeup remover |  |
+| 104 | 卸妆用制剂 | make-up removing preparations |  |
 | 105 | 脸部彩绘颜料 | face painting pigments |  |
 | 106 | 儿童用彩妆品 | children's cosmetics |  |
 | 107 | 指甲油 | nail varnish | 030032 |
 | 108 | 晒黑油 | tanning oil |  |
 | 109 | 含有防晒霜和防晒隔离霜的皮肤贴片 | skin patches containing sunscreen and sun protection cream |  |
 | 110 | 发油 | hair oil |  |
-| 111 | 眼线笔 | eyeliner |  |
+| 111 | 眼线笔 | eyeliner pencils |  |
 | 112 | 不含药物的防晒制剂 | non-medicated sunscreen preparations |  |
 | 113 | 头发脱色剂 | hair decolorizing agent |  |
-| 114 | 彩妆化妆品 | make-up | 030102 |
+| 114 | 彩妆化妆品 | make-up | 030033 |
 | 115 | 按摩油 | massage oil |  |
-| 116 | 雪花膏 | cold cream |  |
+| 116 | 雪花膏 | vanishing cream |  |
 | 117 | 祛斑霜 | freckle removal cream | C030052 |
 | 118 | 防皱霜 | anti-wrinkle cream | C030049 |
 | 119 | 面霜 | face cream |  |
 | 120 | 润唇乳液 | lip moisturizing lotion |  |
-| 121 | 发乳 | hair tonic |  |
-| 122 | 痱子粉 | diaper rash powder | C030053 |
+| 121 | 发乳 | hair creams |  |
+| 122 | 痱子粉 | prickly heat powder | C030053 |
 | 123 | 化妆用香精油 | essential oils for cosmetic purposes | 030100 |
 | 124 | 不含药物的护足霜 | non-medicated foot creams |  |
 | 125 | 晒黑凝胶 | tan enhancing gel |  |
-| 126 | 不含药的尿布疹膏 | diaper rash cream without medication |  |
-| 127 | 粉饼盒用粉饼（化妆品） | pressed powder compacts (cosmetics) |  |
+| 126 | 不含药的尿布疹膏 | non-medicated diaper rash creams |  |
+| 127 | 粉饼盒用粉饼（化妆品） | pressed powder refills for compacts [cosmetics] |  |
 | 128 | 护肤用手膜 | hand mask for skincare |  |
 | 129 | 护肤用足膜 | foot mask for skincare |  |
 | 130 | 抗衰老用护肤液 | anti-aging skincare lotion |  |
@@ -521,21 +533,21 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 139 | 美容用眼贴 | beauty eye patches |  |
 | 140 | 不含药的足浴液 | non-medicated foot bath preparations |  |
 | 141 | 含有防晒剂的美容贴片 | beauty patches containing sunscreen agents |  |
-| 142 | 祛老年斑面霜（化妆品） | anti-aging spot cream (cosmetics) |  |
+| 142 | 祛老年斑面霜（化妆品） | cosmetic face creams for reducing age spots |  |
 | 143 | 美容用去角质磨砂膏 | exfoliating scrub for beauty purposes |  |
-| 144 | 演戏化妆用假血 | fake blood for acting and makeup |  |
+| 144 | 演戏化妆用假血 | fake blood for theatrical make-up |  |
 | 145 | 增白霜 | skin whitening creams | C030050 |
 | 146 | 不含药物的唇膏 | non-medicated lip balms |  |
 | 147 | 防晒霜 | sunscreen |  |
 | 148 | 润唇香膏 | lip balm |  |
 | 149 | 眼霜 | eye cream |  |
-| 150 | 头发造型用喷雾 | spray for hairstyling |  |
+| 150 | 头发造型用喷雾 | hair styling sprays |  |
 | 151 | 修面剂 | shaving preparations | 030148 |
 | 152 | 头发拉直制剂 | hair straightening preparations | 030232 |
 | 153 | 指甲贴片 | nail stickers |  |
 | 154 | 晒后霜 | after-sun cream |  |
 | 155 | 润手乳液 | hand moisturizing lotion |  |
-| 156 | 卸妆乳 | makeup remover milk |  |
+| 156 | 卸妆乳 | cleansing milk for removing make-up |  |
 | 157 | 美容面膜 | beauty masks | 030020 |
 | 158 | 剃须后用制剂 | after-shave preparations |  |
 | 159 | 冷霜 | cold cream |  |
@@ -543,7 +555,7 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 161 | 晒黑油（化妆品） | tanning oil (cosmetics) |  |
 | 162 | 晒后用油（化妆品） | after-sun oil (cosmetics) |  |
 | 163 | 化妆用片状面膜 | sheet masks for cosmetic purposes | 030272 |
-| 164 | 去痱水 | antipruritic lotion | C030055 |
+| 164 | 去痱水 | prickly heat lotion | C030055 |
 | 165 | 个人或动物用除臭剂 | deodorants for human beings or for animals | 030180 |
 | 166 | 头发挑染制剂 | hair highlighting products |  |
 | 167 | 止汗剂 | antiperspirant |  |
@@ -551,10 +563,10 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 169 | 眉毛化妆品 | eyebrow cosmetics | 030131 |
 | 170 | 化妆棉 | cotton wool for cosmetic purposes | 030066 |
 | 171 | 晒黑制剂 | sun-tanning products |  |
-| 172 | 乌发乳 | hair darkening milk | C030058 |
+| 172 | 乌发乳 | hair darkening lotions | C030058 |
 | 173 | 焗油制剂 | oil-based hair treatment products | C030063 |
 | 174 | 卸妆霜 | makeup remover cream |  |
-| 175 | 化妆用白垩 | white chalk for makeup |  |
+| 175 | 化妆用白垩 | chalk for cosmetic purposes |  |
 | 176 | 头油 | hair oil | C030059 |
 | 177 | 头发造型用制剂 | hair styling products |  |
 | 178 | 护肤用化妆剂 | cosmetic preparations for skin care | 030142 |
@@ -566,10 +578,10 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 184 | 胸部紧致用化妆制剂 | cosmetic products for breast firming |  |
 | 185 | 腮红 | blush |  |
 | 186 | 凝胶眼膜 | gel eye mask |  |
-| 187 | 唇釉 | lip gloss |  |
+| 187 | 唇釉 | lip lacquers |  |
 | 188 | 化妆染料 | cosmetic dyes | 030156 |
 | 189 | 头发漂白制剂 | hair bleaching products |  |
-| 190 | 化妆剂 | make-up preparations | 030033 |
+| 190 | 化妆剂 | make-up preparations |  |
 | 191 | 保湿霜 | moisturizing cream |  |
 | 192 | 抗衰老面霜 | anti-aging face cream |  |
 | 193 | 毛发卷曲剂 | hair waving preparations | 030041 |
@@ -577,18 +589,18 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 195 | 皮肤美白霜 | skin whitening cream |  |
 | 196 | 香味爽身粉 | scented talcum powder |  |
 | 197 | 固定假发用胶带 | adhesive tapes for affixing false hair | 030283 |
-| 198 | 化妆用除油纸 | cosmetic oil-removing paper |  |
+| 198 | 化妆用除油纸 | oil-blotting paper for cosmetic purposes |  |
 | 199 | 假眉毛 | false eyebrows |  |
 | 200 | 美容霜 | cosmetic creams | 030071 |
 | 201 | 脱毛剂 | depilatory preparations | 030096 |
 | 202 | 不含药物的唇部护理制剂 | non-medicated lip care preparations |  |
 | 203 | 面部和身体用化妆品 | cosmetics for face and body |  |
 | 204 | 粉底液 | liquid foundation |  |
-| 205 | 染发水 | hair dye |  |
+| 205 | 染发水 | liquid hair dyes |  |
 | 206 | 成套化妆品 | cosmetic sets |  |
 | 207 | 化妆用漂白剂（脱色剂） | bleaching preparations [decolorants] for cosmetic purposes | 030192 |
 | 208 | 手部磨砂膏 | hand scrub |  |
-| 209 | 固定假睫毛用粘合剂 | eyelash adhesive for false eyelashes |  |
+| 209 | 固定假睫毛用粘合剂 | adhesives for affixing false eyelashes |  |
 | 210 | 晒后用护肤液 | after-sun skincare lotion |  |
 | 211 | 草本化妆品 | phytocosmetic preparations | 030237 |
 | 212 | 化妆用滋养霜 | cosmetic nourishing cream |  |
@@ -608,25 +620,25 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 226 | 护手霜 | hand cream |  |
 | 227 | 化妆品清洗剂 | make-up removing preparations | 030078 |
 | 228 | 胡须露 | beard lotion |  |
-| 229 | 强化指甲用乳液 | nail enhancing lotion |  |
-| 230 | 去除指甲油制剂 | nail Polish remover |  |
-| 231 | 晒黑霜 | self-tanning cream |  |
+| 229 | 强化指甲用乳液 | nail-strengthening lotions |  |
+| 230 | 去除指甲油制剂 | nail polish remover |  |
+| 231 | 晒黑霜 | tanning creams |  |
 | 232 | 巴斯马（化妆用染色剂） | basma [cosmetic dye] | 030252 |
 | 233 | 美容用凝胶眼贴 | gel eye patches for cosmetic purposes | 030253 |
 | 234 | 化妆用爽肤水 | toners for cosmetic purposes | 030273 |
 | 235 | 身体磨砂膏 | body scrub |  |
-| 236 | 增长睫毛用睫毛膏 | eyelash growth mascara |  |
-| 237 | 护发液 | hair conditioner |  |
+| 236 | 增长睫毛用睫毛膏 | lengthening mascara |  |
+| 237 | 护发液 | hair care lotions |  |
 | 238 | 婴儿用防晒霜 | baby sunscreen |  |
 | 239 | 胡须染料 | beard dyes | 030176 |
 | 240 | 减肥用化妆品 | cosmetic preparations for slimming purposes | 030177 |
 | 241 | 胶束化妆水 | micellar water | 030255 |
 | 242 | 化妆用人体彩绘颜料 | body paint for cosmetic purposes | 030256 |
 | 243 | 化妆用人体彩绘液态乳胶颜料 | liquid latex body paint for cosmetic purposes | 030257 |
-| 244 | 浸卸妆液的卸妆棉 | cotton wool impregnated with make-up removing preparations | 030259 |
+| 244 | 浸卸妆液的卸妆棉 | cotton pads impregnated with make-up remover | 030259 |
 | 245 | 按摩用蜡 | massage wax |  |
 | 246 | 唇线笔 | lip liner |  |
-| 247 | 化妆粘假发用快干胶水 | quick-drying adhesive for cosmetic wigs |  |
+| 247 | 化妆粘假发用快干胶水 | quick-drying glue for affixing wigs for cosmetic purposes |  |
 | 248 | 唇色调和剂 | lip tint |  |
 | 249 | 梳洗用制剂 | toiletry preparations | 030125 |
 | 250 | 儿童用化妆品 | cosmetics for children | 030249 |
@@ -638,33 +650,33 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 256 | 化妆用杏仁油 | almond oil for cosmetic purposes | 030006 |
 | 257 | 剃胡膏 | shaving cream |  |
 | 258 | 剃须后用液 | after-shave lotions | 030200 |
-| 259 | 指甲抛光粉 | nail Polish powder |  |
+| 259 | 指甲抛光粉 | nail buffing powder |  |
 | 260 | 润肤剂 | moisturizing agent |  |
 | 261 | 液体胭脂 | liquid rouge |  |
-| 262 | 眼袋修护霜 | eye bag repair cream |  |
+| 262 | 眼袋修护霜 | creams for reducing under-eye puffiness |  |
 | 263 | 美甲凝胶 | nail gel |  |
-| 264 | 化妆用维生素A乳霜 | vitamin a cream for makeup |  |
+| 264 | 化妆用维生素A乳霜 | vitamin A creams for cosmetic purposes |  |
 | 265 | 面部和身体用化妆制剂 | cosmetic products for the face and body |  |
 | 266 | 身体用除臭剂（香料） | deodorants for the body (perfumery) |  |
 | 267 | 剃须后用古龙水 | after-shave cologne |  |
-| 268 | 指甲表皮保护霜 | nail surface protection cream |  |
+| 268 | 指甲表皮保护霜 | protective cuticle creams |  |
 | 269 | 化妆用亮粉 | highlighter powder for makeup |  |
-| 270 | 化妆用皮肤调理霜 | makeup skin care cream |  |
+| 270 | 化妆用皮肤调理霜 | skin conditioning creams for cosmetic purposes |  |
 | 271 | 头发和头皮用化妆制剂 | cosmetic products for hair and scalp |  |
 | 272 | 抑制头发再生长用化妆制剂 | cosmetic preparations for inhibiting hair regrowth |  |
 | 273 | 美甲瓷漆 | nail enamel |  |
 | 274 | 防水防晒霜 | waterproof sunscreen |  |
 | 275 | 抗老化美容凝胶 | anti-aging beauty gel |  |
 | 276 | 装有化妆品的彩妆盒 | cosmetic box containing makeup products |  |
-| 277 | 指甲表皮调理霜 | nail skin care cream |  |
-| 278 | 指甲表皮去除角质制剂 | nail exfoliating products for removing dead skin cells from the nail surface |  |
-| 279 | 浸化妆品的清洁垫 | cleaning pad soaked in cosmetics |  |
+| 277 | 指甲表皮调理霜 | cuticle conditioning creams |  |
+| 278 | 指甲表皮去除角质制剂 | cuticle exfoliating preparations |  |
+| 279 | 浸化妆品的清洁垫 | cleansing pads impregnated with cosmetics |  |
 | 280 | 仿晒黑制剂（化妆品） | sunless tanning products (cosmetics) |  |
-| 281 | 化妆用按摩霜 | massage cream for makeup |  |
+| 281 | 化妆用按摩霜 | massage creams for cosmetic purposes |  |
 | 282 | 美容用海藻 | cosmetic seaweed |  |
 | 283 | 保护皮肤免受太阳辐射用化妆制剂 | cosmetic preparations for protecting the skin from solar radiation |  |
 | 284 | 普通淡香水 | normal eau de toilette |  |
-| 285 | 化妆用脸部美白用粉 | powder for whitening the face during makeup |  |
+| 285 | 化妆用脸部美白用粉 | cosmetic face whitening powder |  |
 | 286 | 剃须后用保湿霜 | after-shave moisturising cream |  |
 | 287 | 指甲贴花膜 | nail sticker film |  |
 | 288 | 睫毛染色料 | eyelash dye |  |
@@ -673,17 +685,17 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 291 | 晒黑凝胶（化妆品） | tanning gel (cosmetics) |  |
 | 292 | 晒后用乳液（化妆品） | after-sun lotion (cosmetics) |  |
 | 293 | 晒后用凝胶（化妆品） | after-sun gel (cosmetics) |  |
-| 294 | 表皮化妆油 | epidermal makeup oil |  |
+| 294 | 表皮化妆油 | cosmetic skin oils |  |
 | 295 | 喷雾式护肤品 | spray-type skincare products |  |
 | 296 | 个人使用的除臭剂 | personal deodorant |  |
 | 297 | 亮肤用米糠 | rice bran for skin brightening |  |
 | 298 | 晒黑霜（自晒黑霜） | self-tanning cream |  |
-| 299 | 眼部用化妆水 | eye makeup water |  |
+| 299 | 眼部用化妆水 | cosmetic lotions for the eye area |  |
 | 300 | 眉毛着色料 | eyebrow dye |  |
 | 301 | 睫毛膏式染发笔 | mascara-style hair dye pen |  |
-| 302 | 头发营养霜 | hair nourishing cream |  |
+| 302 | 头发营养霜 | nourishing hair creams |  |
 | 303 | 头发造型用发胶 | hair styling gel |  |
-| 304 | 化妆品用散沫花 | henna |  |
+| 304 | 化妆品用散沫花 | henna for cosmetic purposes |  |
 | 305 | 双眼皮贴 | double eyelid tapes | 030263 |
 | 306 | 指甲彩绘贴片 | nail art stickers | 030224 |
 | 307 | 不含药物的皮肤护理制剂 | non-medicated skin care preparations |  |
@@ -701,23 +713,23 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 319 | 化妆粉饼 | makeup powder compact |  |
 | 320 | 粉饼盒用粉芯 | powder compact refills |  |
 | 321 | 皮肤增白霜 | skin whitening creams | 030023 |
-| 322 | 卷发制剂 | curling hair products |  |
-| 323 | 指甲油清洗剂 | nail Polish cleaner |  |
+| 322 | 卷发制剂 | hair curling preparations |  |
+| 323 | 指甲油清洗剂 | nail polish cleaner |  |
 | 324 | 眼部化妆笔 | eye makeup pencil |  |
-| 325 | 烫发制剂 | perming solution |  |
+| 325 | 烫发制剂 | hair perming preparations |  |
 | 326 | 头发滋润剂 | hair moisturizer |  |
-| 327 | 除指甲油制剂 | varnish-removing preparations | 030088 |
+| 327 | 除指甲油制剂 | nail varnish removers | 030088 |
 | 328 | 眼部卸妆剂 | eye makeup remover |  |
-| 329 | 身体美容用泥浆 | mud for body beauty |  |
-| 330 | 美容用泥浆面膜 | beauty mud facial mask |  |
+| 329 | 身体美容用泥浆 | body mud for cosmetic purposes |  |
+| 330 | 美容用泥浆面膜 | cosmetic mud masks for the face |  |
 | 331 | 头发蓬松剂 | hair volumizer |  |
-| 332 | 浸卸妆液的棉片 | cotton pads for removing make-up with cleansing lotion |  |
+| 332 | 浸卸妆液的棉片 | cotton pads impregnated with make-up remover |  |
 | 333 | 贵金属制假指甲 | fake nails made from precious metals |  |
-| 334 | 美容用西印度醋栗籽油 | west Indian currant seed oil for beauty purposes |  |
+| 334 | 美容用西印度醋栗籽油 | West Indian gooseberry seed oil for cosmetic purposes |  |
 | 335 | 美容用蓖麻油 | castor oil for beauty purposes |  |
 | 336 | 美容用椰子油 | coconut oil for beauty purposes |  |
 | 337 | 假睫毛、假发和假指甲用黏合剂 | adhesives for false eyelashes, wigs, and false nails |  |
-| 338 | 妆前乳 | pre-makeup lotion |  |
+| 338 | 妆前乳 | make-up primer lotions |  |
 | 339 | 口红 | lipstick | C030074 |
 | 340 | 唇彩 | lip glosses | 030221 |
 | 341 | 化妆洗液 | lotions for cosmetic purposes | 030122 |
@@ -730,11 +742,11 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 348 | 发膜 | hair masks |  |
 | 349 | 胡须用蜡 | moustache wax | 030052 |
 | 350 | 化妆用棉片 | cotton pads for cosmetic use |  |
-| 351 | 润发油 | hair oil |  |
+| 351 | 润发油 | conditioning hair oil |  |
 | 352 | 头发去色剂 | hair decolourants |  |
 | 353 | 女士香水 | women's fragrances |  |
 | 354 | 古龙水 | eau de Cologne | 030058 |
-| 355 | 头发用香膏（不含药） | hair balm, not for medical purposes |  |
+| 355 | 头发用香膏（不含药） | non-medicated hair balms |  |
 | 356 | 妆前打底液 | make-up primers |  |
 | 357 | 美容香脂霜 | cosmetic balsam creams |  |
 | 358 | 美甲底油（化妆品） | nail base coat [cosmetics] |  |
@@ -751,16 +763,16 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 369 | 霜状粉饼 | cream powder compacts |  |
 | 370 | 膏状口红 | cream lipstick |  |
 | 371 | 化妆用唇彩 | lip gloss for cosmetic use |  |
-| 372 | 指甲油笔 | nail Polish pens |  |
-| 373 | 去指甲油笔 | nail Polish remover pens |  |
+| 372 | 指甲油笔 | nail polish pens |  |
+| 373 | 去指甲油笔 | nail polish remover pens |  |
 | 374 | 沐浴后用爽身粉（化妆品） | after-bath talcum powder [cosmetics] |  |
 | 375 | 指甲颜料（化妆品） | nail pigments [cosmetics] |  |
-| 376 | 指甲油顶油 | nail Polish top coat |  |
+| 376 | 指甲油顶油 | nail polish top coat |  |
 | 377 | 头发护理制剂 | hair care preparations |  |
 | 378 | 女性香体喷雾 | body sprays for women |  |
 | 379 | 化妆用冷却喷雾 | cooling sprays for cosmetic purposes | 030264 |
 | 380 | 非医用一次性热敷蒸汽面膜 | disposable steam-heated masks, not for medical purposes | 030265 |
-| 381 | 补甲用包覆材料 | dressings for nail reconstruction | 030267 |
+| 381 | 补甲用包覆材料 | nail wraps for nail repair | 030267 |
 | 382 | 已装化妆品的化妆用印章 | cosmetic stamps, filled | 030269 |
 | 383 | 美容用浴茶 | bath tea for cosmetic purposes | 030271 |
 | 384 | 美容用局部皮肤喷雾 | localised skin sprays for cosmetic use |  |
@@ -777,7 +789,7 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 395 | 个人用除臭剂（香水） | personal deodorants [perfumery] |  |
 | 396 | 身体乳液（化妆品） | body lotions [cosmetics] |  |
 | 397 | 面部护肤液 | facial skin lotions |  |
-| 398 | 美发用棒状润发膏 | hair conditioning sticks for hair care |  |
+| 398 | 美发用棒状润发膏 | hair conditioning balms in stick form |  |
 | 399 | 美发用护发制剂 | hair care preparations for hairdressing |  |
 | 400 | 指甲油去除剂 | nail varnish removers | 030240 |
 | 401 | 亮肤霜 | skin brightening creams |  |
@@ -785,7 +797,7 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 403 | 发蜡 | hair wax |  |
 | 404 | 化妆用浸手部保湿剂的一次性手套 | disposable gloves impregnated with hand moisturisers for cosmetic use |  |
 | 405 | 不含药物的美发用头发调理制剂 | non-medicated hair conditioning preparations for hairdressing |  |
-| 406 | 化妆用指甲油 | nail Polish for cosmetic use |  |
+| 406 | 化妆用指甲油 | nail polish for cosmetic use |  |
 | 407 | 定妆喷雾 | make-up setting sprays |  |
 | 408 | 不含药物的护肤霜 | non-medicated skin creams |  |
 | 409 | 爽身粉 | talcum powder | C030054 |
@@ -794,7 +806,7 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 412 | 身体用闪光粉 | body glitter | 030262 |
 | 413 | 眼影盘 | eyeshadow palettes |  |
 | 414 | 棒状防晒霜 | sunscreen sticks |  |
-| 415 | 皮肤保湿霜（化妆品） | skin hydrators for cosmetic purposes | 030277 |
+| 415 | 皮肤保湿霜（化妆品） | skin moisturising creams [cosmetics] | 030277 |
 | 416 | 皮肤保湿剂 | skin moisturisers |  |
 | 417 | 化妆用粉饼 | cosmetic powder compacts |  |
 | 418 | 染发中和剂 | hair colour neutralisers |  |
@@ -831,14 +843,14 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 449 | 头发定型液 | hair setting lotions |  |
 | 450 | 浸卸妆液的棉签 | cotton swabs impregnated with make-up remover |  |
 | 451 | 美容用月桂油须后水 | bay rum after-shave for cosmetic use |  |
-| 452 | 面部磨砂膏 | facial exfoliating creams |  |
+| 452 | 面部磨砂膏 | facial scrubs |  |
 | 453 | 化妆用剥撕式面膜 | peel-off facial masks for cosmetic use |  |
 | 454 | 不含药物的痤疮护理用化妆制剂 | non-medicated cosmetic preparations for acne care |  |
 | 455 | 已填充的化妆用临时纹身笔 | filled temporary tattoo pens for cosmetic use |  |
 | 456 | 美容用护手香膏 | hand balm for cosmetic use |  |
 | 457 | 粉刺霜 | acne cream | C030051 |
 | 458 | 剃须膏 | shaving cream |  |
-| 459 | 化妆用晒黑乳液 | sunless tanning lotion for makeup |  |
+| 459 | 化妆用晒黑乳液 | tanning lotions for cosmetic purposes |  |
 | 460 | 香水 | perfumes | 030135 |
 | 461 | 化妆用矿脂 | petroleum jelly for cosmetic purposes | 030109 |
 | 462 | 晚霜 | night cream |  |
@@ -854,7 +866,7 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 472 | 发用去色剂 | hair colour removers |  |
 | 473 | 化妆用收敛剂 | astringents for cosmetic purposes | 030191 |
 | 474 | 染唇露 | lip stains |  |
-| 475 | 光疗甲用卸甲制剂 | nail Polish removers for gel manicures |  |
+| 475 | 光疗甲用卸甲制剂 | nail polish removers for gel manicures |  |
 | 476 | 脱毛膏 | depilatory creams |  |
 | 477 | 毛孔收缩面膜（化妆品） | pore-tightening facial masks [cosmetics] |  |
 | 478 | 抗衰老保湿液（化妆品） | anti-ageing moisturising lotions [cosmetics] |  |
@@ -869,13 +881,20 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 487 | 化妆粉纸 | cosmetic powder paper |  |
 | 488 | 化妆制剂 | cosmetic preparations |  |
 | 489 | 烫发剂 | hair waving preparations | 030041 |
+| 490 | 化妆用除胶制剂 | adhesive removers for cosmetic purposes | 030297 |
+| 491 | 化妆用吸油纸 | oil blotting papers for cosmetic use | 030292 |
+| 492 | 化妆用植物提取物 | plant extracts for cosmetic purposes | 030291 |
+| 493 | 化妆用椰子油 | coconut oil for cosmetic purposes | 030293 |
+| 494 | 化妆用可可脂 | cocoa butter for cosmetic purposes | 030294 |
 
 ### 0307 — 牙膏，洗牙用制剂
+
+[Browse group 0307 and check cross-search notes](https://china-trademark.net/classification/0307.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 牙齿增白制剂 | teeth whitening products |  |
-| 2 | 固体洁牙剂 | solid toothpaste |  |
+| 2 | 固体洁牙剂 | solid dentifrices |  |
 | 3 | 洁牙剂 | dentifrices | 030079 |
 | 4 | 牙粉 | tooth powder |  |
 | 5 | 增白牙膏 | whitening toothpaste |  |
@@ -883,12 +902,12 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 7 | 假牙清洁剂 | preparations for cleaning dentures | 030194 |
 | 8 | 漱口剂 | mouthwash |  |
 | 9 | 牙齿增白霜 | teeth whitening cream |  |
-| 10 | 可吞咽牙膏 | swallow-safe toothpaste [training toothpaste] |  |
+| 10 | 可吞咽牙膏 | swallowable toothpaste |  |
 | 11 | 洁牙液 | dental cleaning solution |  |
 | 12 | 假牙用抛光剂 | denture polishes | 030198 |
 | 13 | 非医用牙科冲洗剂 | non-medical dental rinsing solution |  |
 | 14 | 不含药物的牙齿清洗剂 | non-medicated tooth cleaning preparations |  |
-| 15 | 口香糖式的洁牙剂 | chewing gum-style toothpaste |  |
+| 15 | 口香糖式的洁牙剂 | dentifrices in the form of chewing gum |  |
 | 16 | 浸增白剂的牙齿增白条（化妆品） | teeth whitening strips (cosmetics) containing whitening agents |  |
 | 17 | 牙齿美白贴 | teeth whitening strips | 030235 |
 | 18 | 清洁假牙制剂 | denture cleaning preparations |  |
@@ -906,21 +925,24 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 30 | 牙齿美白笔 | teeth whitening pens | 030276 |
 | 31 | 口香水 | breath freshener | C030065 |
 | 32 | 牙用漂白凝胶 | dental bleaching gels | 030210 |
-| 33 | 牙齿抛光剂 | tooth Polish |  |
+| 33 | 牙齿抛光剂 | tooth polish |  |
 | 34 | 个人卫生用口气清新剂 | breath freshening preparations for personal hygiene | 030250 |
 | 35 | 不含药物的洁牙剂 | non-medicated dentifrices |  |
+| 36 | 用作洁牙剂的天然咀嚼棒 | natural chewing sticks for use as dentifrices | 030298 |
 
 ### 0308 — 熏料
+
+[Browse group 0308 and check cross-search notes](https://china-trademark.net/classification/0308.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 沉香木（香） | agarwood [incense] | 030282 |
-| 2 | 干花瓣与香料混合物 | dry flower petals mixed with spices |  |
-| 3 | 芳香松果（熏香用） | aromatic pine cones (for incense making) |  |
+| 2 | 干花瓣与香料混合物 | mixtures of dried flower petals and spices |  |
+| 3 | 芳香松果（熏香用） | fragrant pine cones for use as incense |  |
 | 4 | 香薰用香精油 | essential oils for fragrancing | 030286 |
 | 5 | 香薰用香精 | essences for fragrancing | 030289 |
 | 6 | 香薰用香味水 | scented water for fragrancing | 030091 |
-| 7 | 香薰用精油 | oils for fragrancing | 030118 |
+| 7 | 香薰用精油 | essential oils for fragrancing | 030118 |
 | 8 | 熏日用织品用香囊 | sachets for perfuming linen | 030150 |
 | 9 | 干花瓣与香料混合物（香料） | potpourris [fragrances] | 030203 |
 | 10 | 熏香制剂（香料） | incense preparations (fragrances) | C030075 |
@@ -929,13 +951,15 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 13 | 熏香棒 | incense sticks |  |
 | 14 | 室内清新用香薰束 | indoor air freshener in the form of a fragrance bundle |  |
 | 15 | 干花瓣和香料的芳香混合物 | fragrant mixture of dried flower petals and spices |  |
-| 16 | 香薰藤条 | air fragrance reed diffusers | 030246 |
-| 17 | 香袋 | sachet |  |
+| 16 | 香薰藤条 | fragrance diffuser reeds | 030246 |
+| 17 | 香袋 | scented sachets |  |
 | 18 | 祭祀用香 | joss sticks | 030213 |
 | 19 | 熏香 | incense |  |
 | 20 | 香 | incense | 030095 |
 
 ### 0309 — 动物用化妆品
+
+[Browse group 0309 and check cross-search notes](https://china-trademark.net/classification/0309.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -943,13 +967,15 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 | 2 | 宠物用除臭剂 | deodorants for pets | 030217 |
 | 3 | 宠物用沐浴露（不含药物的清洁制剂） | shampoos for pets [non-medicated grooming preparations] | 030196 |
 | 4 | 个人或动物用除臭剂 | deodorants for human beings or for animals | 030180 |
-| 5 | 宠物爪用不含药物的香膏 | non-medicated ointment for pet paws |  |
+| 5 | 宠物爪用不含药物的香膏 | non-medicated paw balms for pets |  |
 | 6 | 动物用化妆品 | cosmetics for animals | 030063 |
 | 7 | 不含药物的宠物洗发液 | non-medicated pet shampoos |  |
 | 8 | 动物用沐浴露（不含药物的清洁制剂） | shampoos for animals [non-medicated grooming preparations] | 030242 |
-| 9 | 不含药物的宠物沐浴露 | non-medicated pet shampoos |  |
+| 9 | 不含药物的宠物沐浴露 | non-medicated body washes for pets |  |
 
 ### 0310 — 室内芳香剂
+
+[Browse group 0310 and check cross-search notes](https://china-trademark.net/classification/0310.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -967,4 +993,4 @@ Bleaching preparations and other substances for laundry use; cleaning, polishing
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*Snapshot synced 18 November 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

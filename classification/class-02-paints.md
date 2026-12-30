@@ -1,4 +1,4 @@
-# Class 02 — Paints / 颜料油漆
+# Class 02 — 颜料油漆 / Paints and colorants
 
 [← Class 01](class-01-chemicals.md) · [All 45 classes](README.md) · [Class 03 →](class-03-cosmetics-cleaning.md) · [Search in Class 02](search.md?class=02)
 
@@ -6,7 +6,7 @@
 
 | 中文名称 | English heading |
 |---|---|
-| **颜料油漆** | **Paints** |
+| **颜料油漆** | **Paints and colorants** |
 
 **Class heading (中文)**
 
@@ -34,6 +34,8 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 
 ### 0201 — 染料，媒染剂（不包括食用）
 
+[Browse group 0201 and check cross-search notes](https://china-trademark.net/classification/0201.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 着色剂 | colorants | 020047 |
@@ -49,7 +51,7 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 | 11 | 直接染料 | direct dyes |  |
 | 12 | 萘酚染料 | naphthol dye |  |
 | 13 | 油溶性染料 | oil-soluble dyes |  |
-| 14 | 普鲁士蓝 | prussian blue |  |
+| 14 | 普鲁士蓝 | Prussian blue |  |
 | 15 | 混凝土着色剂 | concrete coloring agent |  |
 | 16 | 群青染料 | ultramarine |  |
 | 17 | 染料木提取物（染料） | dyewood extracts | 020112 |
@@ -82,16 +84,18 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 | 44 | 天然染料 | natural dyes |  |
 | 45 | 靛青 | indigo |  |
 | 46 | 木材染料 | wood dye |  |
-| 47 | 制革用媒染剂 | stains for leather | 020057 |
+| 47 | 制革用媒染剂 | mordants for leather | 020057 |
 | 48 | 染料 | dyes | 020058 |
 | 49 | 硫化染料 | sulfur dyes |  |
 
 ### 0202 — 颜料（不包括食用、绝缘用），画家、装饰家、印刷商和艺术家用金属箔及金属粉
 
+[Browse group 0202 and check cross-search notes](https://china-trademark.net/classification/0202.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 绘画用青铜粉 | bronze powder for painting | 020032 |
-| 2 | 家具修复用补色笔 | colorants for the restoration of furniture in the form of markers | 020130 |
+| 2 | 家具修复用补色笔 | furniture touch-up markers | 020130 |
 | 3 | 立德粉（锌钡白） | lithopone | C020014 |
 | 4 | 纺织纤维颜料 | textile fiber pigments |  |
 | 5 | 灯黑（颜料） | lamp black [pigment] | 020073 |
@@ -104,10 +108,10 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 | 12 | 石棉颜料 | asbestos paints | 020009 |
 | 13 | 铅黄 | orange lead | 020089 |
 | 14 | 红丹 | red lead | 020095 |
-| 15 | 胭脂树橙（颜料） | annotto [dyestuff] | 020098 |
+| 15 | 胭脂树橙（颜料） | annatto [pigment] | 020098 |
 | 16 | 绘画用闪粉 | glitter for use in paint | 020140 |
 | 17 | 油画颜料 | oil painting pigments |  |
-| 18 | 画家、装饰家、印刷商和艺术家用有色金属箔 | colored metal foil for painters, decorators, printers and artists |  |
+| 18 | 画家、装饰家、印刷商和艺术家用有色金属箔 | non-ferrous metal foil for painters, decorators, printers and artists |  |
 | 19 | 无机颜料 | inorganic pigments |  |
 | 20 | 赭石土（颜料） | sienna earth | 020029 |
 | 21 | 胭脂虫红 | cochineal carmine | 020045 |
@@ -119,7 +123,7 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 | 27 | 氧化锌（颜料） | zinc oxide [pigment] | 020081 |
 | 28 | 黄丹 | orange lead | 020089 |
 | 29 | 银乳剂（颜料） | silver emulsions [pigments] | 020015 |
-| 30 | 画家、装饰家、印刷商和艺术家用有色金属粉 | colored metal powders for painters, decorators, printers and artists |  |
+| 30 | 画家、装饰家、印刷商和艺术家用有色金属粉 | non-ferrous metal powders for painters, decorators, printers and artists |  |
 | 31 | 光致变色颜料 | photochromic pigments |  |
 | 32 | 热变色颜料 | thermochromic pigments |  |
 | 33 | 绘画、装饰、印刷和艺术用金属粉 | metals in powder form for use in painting, decorating, printing and art | 020090 |
@@ -146,7 +150,7 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 | 54 | 绘画用锌粉 | zinc powder for painting |  |
 | 55 | 画家、装饰家、印刷商和艺术家用铅合金箔片 | lead alloy foil for painters, decorators, printers and artists |  |
 | 56 | 画家、装饰家、印刷商和艺术家用铅合金粉末 | lead alloy powder for painters, decorators, printers and artists |  |
-| 57 | 画家、装饰家、印刷商和艺术家用有色金属粉末 | colored metal powder for painters, decorators, printers and artists |  |
+| 57 | 画家、装饰家、印刷商和艺术家用有色金属粉末 | non-ferrous metal powder for painters, decorators, printers and artists |  |
 | 58 | 画家、装饰家、印刷商和艺术家用铅箔 | lead foil for painters, decorators, printers and artists |  |
 | 59 | 画家、装饰家、印刷商和艺术家用铅粉 | lead powder for painters, decorators, printers and artists |  |
 | 60 | 绘画用藤黄 | gamboge for painting | 020076 |
@@ -166,11 +170,13 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 
 ### 0203 — 食品着色剂
 
+[Browse group 0203 and check cross-search notes](https://china-trademark.net/classification/0203.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 食品用着色剂 | food coloring agents |  |
 | 2 | 食用色素 | food colouring | 020005 |
-| 3 | 家用食品色素 | home-use food dyes |  |
+| 3 | 家用食品色素 | food colouring for household use |  |
 | 4 | 麦芽色素 | malt colorants | 020048 |
 | 5 | 食品装饰用可食用上光剂 | edible varnish for decorating food | 020142 |
 | 6 | 啤酒色素 | colourings for beer | 020024 |
@@ -190,12 +196,14 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 
 ### 0204 — 油墨
 
+[Browse group 0204 and check cross-search notes](https://china-trademark.net/classification/0204.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 制革用墨 | ink for leather | 020033 |
 | 2 | 打印机和复印机用碳粉 | toner for printers and copiers |  |
 | 3 | 传真机用已填充鼓粉盒 | filled toner cartridges for fax machines |  |
-| 4 | 已填充的鼓粉盒 | filled drum powder cartridge |  |
+| 4 | 已填充的鼓粉盒 | filled toner cartridges |  |
 | 5 | 激光打印机用已填充的鼓粉盒 | filled toner cartridge for a laser printer |  |
 | 6 | 喷墨打印机用已填充的鼓粉盒 | filled toner cartridges for inkjet printers |  |
 | 7 | 已填充的喷墨打印墨盒 | filled inkjet printer cartridge |  |
@@ -213,20 +221,20 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 | 19 | 打印机和复印机用已填充的鼓粉盒 | toner cartridges, filled, for printers and photocopiers | 020123 |
 | 20 | 打印机和复印机用已填充的墨盒 | ink cartridges, filled, for printers and photocopiers | 020133 |
 | 21 | 静电复印用墨 | electrostatic copying ink |  |
-| 22 | 柔版印刷用胶囊香味油墨 | capsule fragrance ink for flexographic printing |  |
+| 22 | 柔版印刷用胶囊香味油墨 | inks containing encapsulated fragrances for flexographic printing |  |
 | 23 | 文身用墨 | tattooing ink | 020138 |
 | 24 | 金粉油墨 | gold powder ink |  |
 | 25 | 热致变色油墨 | thermochromic ink |  |
-| 26 | 喷墨墨盒（已填充） | inkjet cartridge (already filled) |  |
-| 27 | 平版印刷油墨 | offset printing ink |  |
+| 26 | 喷墨墨盒（已填充） | filled inkjet cartridges |  |
+| 27 | 平版印刷油墨 | lithographic printing ink |  |
 | 28 | 打印机和复印机用墨粉 | toner for printers and photocopiers | 020132 |
 | 29 | 打印机和复印机用墨水 | ink for printers and photocopiers | 020121 |
 | 30 | 文字处理机用已填充的墨盒 | filled ink cartridges for word processors | C020002 |
-| 31 | 激光打印机用已填充的墨盒 | fill-up ink cartridges for laser printers | C020015 |
+| 31 | 激光打印机用已填充的墨盒 | filled ink cartridges for laser printers | C020015 |
 | 32 | 喷墨打印机用已填充的墨盒 | pre-filled ink cartridges for inkjet printers | C020016 |
 | 33 | 凸版印刷油墨 | letterpress printing ink |  |
-| 34 | 打印机墨水 | printing ink |  |
-| 35 | 印刷合成物（油墨） | printing composites (inks) |  |
+| 34 | 打印机墨水 | printer ink |  |
+| 35 | 印刷合成物（油墨） | printing compositions [inks] |  |
 | 36 | 打印机和影印机用碳粉盒（填满的） | toner cartridges for printers and photocopiers (filled) |  |
 | 37 | 已填充的打印机墨盒 | filled printer ink cartridge |  |
 | 38 | 印刷用金属墨水 | metal ink for printing |  |
@@ -235,7 +243,7 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 | 41 | 胶版印刷用油墨 | offset printing ink |  |
 | 42 | 凹版油墨 | intaglio ink |  |
 | 43 | 印刷膏（油墨） | printers' pastes [ink] | 020043 |
-| 44 | 印刷机用已填充的碳粉盒 | filled toner cartridge for a printer |  |
+| 44 | 印刷机用已填充的碳粉盒 | filled toner cartridges for printing presses |  |
 | 45 | 静电复印用色粉 | toner for electrostatic copying |  |
 | 46 | 雕刻油墨 | engraving ink | 020080 |
 | 47 | 导电油墨 | conductive inks | 020137 |
@@ -246,27 +254,29 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 
 ### 0205 — 涂料，油漆及附料（不包括绝缘漆）
 
+[Browse group 0205 and check cross-search notes](https://china-trademark.net/classification/0205.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 松香水 | mineral spirits | C020004 |
 | 2 | 刷墙粉（水性涂料） | wall paint (water-based paint) |  |
 | 3 | 防涂鸦涂料（油漆） | anti-graffiti coatings [paints] | 020131 |
 | 4 | 可赛银 | casein paint (Kesaiyin) | C020005 |
-| 5 | 油漆凝结剂 | binding preparations for paints | 020087 |
+| 5 | 油漆凝结剂 | agglutinants for paints | 020087 |
 | 6 | 水性漆 | water-based paint |  |
 | 7 | 陶瓷涂料 | ceramic paints | 020037 |
 | 8 | 混凝土用辐射固化涂料 | radiation-curing coatings for concrete |  |
 | 9 | 车辆用防锈制剂涂层 | antirust coating for vehicles |  |
 | 10 | 工艺品漆 | craft paint |  |
-| 11 | 具有防水特性的涂料制剂（油漆） | paint formulations (paints) with waterproof properties |  |
+| 11 | 具有防水特性的涂料制剂（油漆） | waterproof coating preparations [paints] |  |
 | 12 | 家具制造用清漆 | varnishes for furniture manufacturing |  |
 | 13 | 用于表面涂漆做准备的底漆 | primers for preparing surfaces for painting |  |
 | 14 | 待涂表面用底漆 | primers for surfaces to be painted |  |
-| 15 | 防潮油漆 | anti-humidity paint |  |
+| 15 | 防潮油漆 | moisture-resistant paint |  |
 | 16 | 虫胶清漆 | shellac varnish |  |
 | 17 | 油漆类不粘涂层（涂料） | non-stick coatings (paints) |  |
 | 18 | 清漆（非绝缘漆） | varnish (non-insulating varnish) |  |
-| 19 | 玻璃钢游泳池和水疗场所用非金属彩色表面涂层 | non-metallic color surface coatings for fiberglass swimming pools and spa venues |  |
+| 19 | 玻璃钢游泳池和水疗场所用非金属彩色表面涂层 | non-metallic coloured surface coatings for fibreglass swimming pools and spas |  |
 | 20 | 家具上光用涂料 | coatings for polishing furniture |  |
 | 21 | 商业船舶用防腐油漆类涂料 | anticorrosive paint coatings for commercial ships |  |
 | 22 | 混凝土地面用环氧涂料 | epoxy coating for concrete floors |  |
@@ -274,7 +284,7 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 | 24 | 地板保护清漆 | floor protection varnish |  |
 | 25 | 纸涂层用漆 | paper coating varnish |  |
 | 26 | 军事设备用伪装漆 | camouflage paint for military equipment |  |
-| 27 | 船体底壳漆 | hull bottom shell paint |  |
+| 27 | 船体底壳漆 | bottom paint for ship hulls |  |
 | 28 | 瓷漆 | enamels for painting | 020065 |
 | 29 | 黑亮漆 | black japan | 020017 |
 | 30 | 用作涂料稀释剂的松节油 | turpentine for use as a diluent for paint |  |
@@ -291,7 +301,7 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 | 41 | 标记路面用热塑性油漆 | thermoplastic paints for marking road surfaces |  |
 | 42 | 生产加工用油漆 | paint for production and processing |  |
 | 43 | 建筑物外表面用彩色油漆 | coloured paints for exterior building surfaces |  |
-| 44 | 海事用油漆 | maritime paints |  |
+| 44 | 海事用油漆 | marine paints |  |
 | 45 | 防涂鸦用油漆 | anti-graffiti paint |  |
 | 46 | 发光漆 | luminous paint |  |
 | 47 | 建筑油漆 | building paint |  |
@@ -301,9 +311,9 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 | 51 | 导电油漆 | conductive paints | 020136 |
 | 52 | 刷墙粉 | distempers | 020062 |
 | 53 | 耐热漆 | heat-resistant paint |  |
-| 54 | 木器漆 | wooden furniture paint |  |
-| 55 | 粉刷用石灰浆 | badigeon | 020020 |
-| 56 | 装饰用喷涂式涂料 | decorative spray-painted paint |  |
+| 54 | 木器漆 | paint for woodwork |  |
+| 55 | 粉刷用石灰浆 | limewash | 020020 |
+| 56 | 装饰用喷涂式涂料 | decorative spray coatings |  |
 | 57 | 防污涂料 | anti-fouling paints | 020122 |
 | 58 | 运载工具涂层用透明保护剂 | transparent protective agent for vehicle coatings |  |
 | 59 | 橱柜制作用清漆 | varnishes for making cabinets |  |
@@ -318,14 +328,14 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 | 68 | 防腐蚀油漆 | anti-corrosion paint |  |
 | 69 | 磁漆 | enamel paint | C020018 |
 | 70 | 防水粉（涂料） | waterproof powder (coatings) | C020012 |
-| 71 | 水溶性内外墙有光喷塑料 | water-soluble glossy coating for interior and exterior walls | C020007 |
+| 71 | 水溶性内外墙有光喷塑料 | water-soluble high-gloss spray coatings for interior and exterior walls | C020007 |
 | 72 | 油漆催干剂 | siccatives [drying agents] for paints | 020068 |
 | 73 | 汽车制造用油漆 | paint for car manufacturing |  |
 | 74 | 松节油（涂料稀释剂） | turpentine [thinner for paints] | 020124 |
 | 75 | 信那水 | thinner | C020011 |
 | 76 | 油漆补片（可替换的） | repositionable paint patches | 020125 |
 | 77 | 防水冷胶料 | waterproof cold adhesive material | C020006 |
-| 78 | 苯乙烯树脂漆 | copal varnish | 020114 |
+| 78 | 苯乙烯树脂漆 | styrene resin paint | 020114 |
 | 79 | 虫胶 | gum-lac | 020077 |
 | 80 | 粉刷用白垩灰浆 | whitewash | 020110 |
 | 81 | 内墙漆 | interior wall paint |  |
@@ -344,9 +354,9 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 | 94 | 阻燃油漆 | flame-retardant paint |  |
 | 95 | 涂料（油漆） | coatings [paints] | 020070 |
 | 96 | 漆稀释剂 | paint thinner |  |
-| 97 | 调和漆 | enamel paint |  |
+| 97 | 调和漆 | ready-mixed paints |  |
 | 98 | 防腐油漆 | anticorrosive paint |  |
-| 99 | 油毛毡用涂料（油漆） | oil felt coating (paint) |  |
+| 99 | 油毛毡用涂料（油漆） | coatings for roofing felt [paints] |  |
 | 100 | 搪瓷漆 | enamel paint |  |
 | 101 | 防水油漆 | waterproof paint |  |
 | 102 | 防火漆 | fireproof paints | 020085 |
@@ -371,20 +381,22 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 | 121 | 油漆稀释剂 | thinners for paints | 020053 |
 | 122 | 防水涂料（油漆） | waterproof coatings (paints) |  |
 | 123 | 粉末涂料 | powder coatings |  |
-| 124 | 稀料 | thin coating material | C020003 |
+| 124 | 稀料 | paint thinners | C020003 |
 | 125 | 青铜漆 | bronzing lacquers | 020031 |
-| 126 | 抗风化涂料（油漆） | wind-resistant coatings (paints) |  |
-| 127 | 运载工具底盘防蚀涂层 | undercoating for vehicle chassis | 020040 |
+| 126 | 抗风化涂料（油漆） | weather-resistant coatings [paints] |  |
+| 127 | 运载工具底盘防蚀涂层 | anti-corrosion coatings for vehicle chassis | 020040 |
 | 128 | 树脂胶泥 | resin clay | C020013 |
 | 129 | 天那水 | lacquer thinners | C020010 |
-| 130 | 银涂料 | silver paste | 020014 |
+| 130 | 银涂料 | silver coatings | 020014 |
 | 131 | 聚乙烯胶泥 | polyethylene clay | C020008 |
 | 132 | 荧光漆 | fluorescent paint |  |
 | 133 | 瓷釉（漆） | enamels [varnishes] | 020064 |
-| 134 | 油漆和油灰用黏合剂 | adhesives for paint and putty |  |
+| 134 | 油漆和油灰用黏合剂 | binders for paints and putties |  |
 | 135 | 合成树脂涂料 | synthetic resin coatings |  |
 
 ### 0206 — 防锈剂，木材防腐剂
+
+[Browse group 0206 and check cross-search notes](https://china-trademark.net/classification/0206.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -394,7 +406,7 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 | 4 | 防锈油 | anti-rust oils | 020083 |
 | 5 | 防腐蚀剂 | anti-corrosive preparations | 020010 |
 | 6 | 栅栏用木材防腐剂 | wood preservatives for fences |  |
-| 7 | 木头防腐用羰基化合物 | carbonyl for wood preservation | 020113 |
+| 7 | 木头防腐用羰基化合物 | carbonyl compounds for wood preservation | 020113 |
 | 8 | 木材防腐剂 | wood preservatives | 020049 |
 | 9 | 防锈剂 | antirust agent |  |
 | 10 | 防腐用木材处理剂 | antiseptic wood treatment agents |  |
@@ -404,10 +416,12 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 | 14 | 防锈油脂 | anti-rust greases | 020079 |
 | 15 | 木材防腐用杂酚油 | creosote for wood preservation | 020056 |
 | 16 | 防锈制剂（储藏用） | antirust preparations (for storage) |  |
-| 17 | 金属防锈制剂 | anti-tarnishing preparations for metals | 020093 |
+| 17 | 金属防锈制剂 | rust preventives for metals | 020093 |
 | 18 | 木材防腐油 | oils for the preservation of wood | 020082 |
 
 ### 0207 — 未加工的天然树脂
+
+[Browse group 0207 and check cross-search notes](https://china-trademark.net/classification/0207.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -416,12 +430,12 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 | 3 | 未加工的天然树脂 | natural resins, raw | 020061 |
 | 4 | 天然硬树脂 | copal | 020050 |
 | 5 | 未加工天然树脂 | unprocessed natural resin |  |
-| 6 | 天然树脂 | mastic [natural resin] | 020091 |
+| 6 | 天然树脂 | natural resins | 020091 |
 | 7 | 加拿大香脂 | Canada balsam | 020022 |
 | 8 | 生产黏合剂用未加工天然树脂 | unprocessed natural resins for the production of adhesives |  |
 | 9 | 达马树脂 | damar resin |  |
-| 10 | 加拿大香脂（未加工天然树脂） | Canadian balsam (unprocessed natural resin) |  |
-| 11 | 松香 | colophony | 020046 |
+| 10 | 加拿大香脂（未加工天然树脂） | Canada balsam [unprocessed natural resin] |  |
+| 11 | 松香 | rosin [colophony] | 020046 |
 
 ---
 
@@ -429,4 +443,4 @@ Paints, varnishes, lacquers; preservatives against rust and against deterioratio
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*Snapshot synced 18 November 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

@@ -1,12 +1,12 @@
-# Class 22 — Cordage and fibers / 绳网袋篷
+# Class 22 — 绳网袋篷 / Ropes, nets, sacks and tents
 
 [← Class 21](class-21-housewares-glass.md) · [All 45 classes](README.md) · [Class 23 →](class-23-yarns-threads.md) · [Search in Class 22](search.md?class=22)
 
-> **Nice Classification, Class 22** — 5 similar groups (类似群) and **259 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 22** — 5 similar groups (类似群) and **262 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
-| **绳网袋篷** | **Cordage and fibers** |
+| **绳网袋篷** | **Ropes, nets, sacks and tents** |
 
 **Class heading (中文)**
 
@@ -22,8 +22,8 @@ Ropes, string, nets, tents, awnings, tarpaulins, sails, sacks and bags (not incl
 
 | 群组 | 类似群名称 | 商品项数 |
 |---|---|---|
-| 2201 | 缆，绳，线，带 | 62 |
-| 2202 | 网，遮篷，帐篷，防水帆布，帆 | 71 |
+| 2201 | 缆，绳，线，带 | 63 |
+| 2202 | 网，遮篷，帐篷，防水帆布，帆 | 73 |
 | 2203 | 袋子，装卸、包装用物品 | 27 |
 | 2204 | 衬垫，填充料，密封物品（不包括橡胶、塑料制品） | 26 |
 | 2205 | 纤维原料 | 73 |
@@ -32,12 +32,14 @@ Ropes, string, nets, tents, awnings, tarpaulins, sails, sacks and bags (not incl
 
 ### 2201 — 缆，绳，线，带
 
+[Browse group 2201 and check cross-search notes](https://china-trademark.net/classification/2201.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 弹力绳 | elastic rope |  |
 | 2 | 天然纺织纤维制捆扎绳 | natural textile fiber binding ropes |  |
-| 3 | 绽子绳 | twisted rope | C220002 |
-| 4 | 宠物玩具用绳索 | pet toys made of rope |  |
+| 3 | 绽子绳 | spindle cords | C220002 |
+| 4 | 宠物玩具用绳索 | ropes for use in pet toys |  |
 | 5 | 非金属弹力绳 | non-metallic elastic rope |  |
 | 6 | 降落伞绳 | parachute rope |  |
 | 7 | 尼龙捆绑带 | nylon tie straps |  |
@@ -45,7 +47,7 @@ Ropes, string, nets, tents, awnings, tarpaulins, sails, sacks and bags (not incl
 | 9 | 打包绳 | packing rope | 220091 |
 | 10 | 船用束帆索 | sail gaskets | 220036 |
 | 11 | 固定式百叶窗用梯带 | ladder tapes for jalousies | 220045 |
-| 12 | 固定式百叶窗用带子 | ladder tapes for jalousies | 220045 |
+| 12 | 固定式百叶窗用带子 | tapes for fixed blinds | 220045 |
 | 13 | 合股绳 | plied rope |  |
 | 14 | 包装或捆扎用非金属带 | wrapping or binding bands, not of metal | 220078 |
 | 15 | 装卸用非金属吊带 | braces, not of metal, for handling loads | 220081 |
@@ -54,10 +56,10 @@ Ropes, string, nets, tents, awnings, tarpaulins, sails, sacks and bags (not incl
 | 18 | 非金属缆 | cables, not of metal | 220084 |
 | 19 | 栏杆用绳 | ropes for railings |  |
 | 20 | 装卸用非金属吊索 | slings, not of metal, for handling loads | 220083 |
-| 21 | 汽车用牵引绳 | traction rope for cars |  |
+| 21 | 汽车用牵引绳 | tow ropes for cars |  |
 | 22 | 麻制绳索 | hemp rope |  |
-| 23 | 攀岩绳 | climbing rope |  |
-| 24 | 捆包绳 | packing rope |  |
+| 23 | 攀岩绳 | rock climbing ropes |  |
+| 24 | 捆包绳 | baling twine |  |
 | 25 | 弹力绑绳 | elastic tie rope |  |
 | 26 | 登山绳 | mountain climbing rope |  |
 | 27 | 航海用绳索 | marine ropes |  |
@@ -67,44 +69,47 @@ Ropes, string, nets, tents, awnings, tarpaulins, sails, sacks and bags (not incl
 | 31 | 拉窗绳 | sash cords | 220088 |
 | 32 | 绳梯 | rope ladders | 220023 |
 | 33 | 捆扎用非金属线 | thread, not of metal, for wrapping or binding | 220079 |
-| 34 | 软百叶窗用梯形带 | trapezoidal belts for soft blinds |  |
+| 34 | 软百叶窗用梯形带 | ladder tapes for Venetian blinds |  |
 | 35 | 绑藤本植物的带子 | strips for tying-up vines | 220003 |
 | 36 | 合股线 | plied thread |  |
 | 37 | 套索 | lasso |  |
 | 38 | 蜡绳 | wax ends | 220055 |
 | 39 | 非金属绳索 | ropes, not of metal | 220020 |
-| 40 | 包装带 | packaging tape |  |
+| 40 | 包装带 | packaging straps |  |
 | 41 | 纸绳 | twine made of paper | 220038 |
 | 42 | 鞭绳 | whipcord | 220022 |
 | 43 | 挂图片用绳 | cords for hanging pictures | 220089 |
 | 44 | 草绳 | straw rope |  |
 | 45 | 非金属捆扎物 | bindings, not of metal | 220112 |
-| 46 | 打包带 | packing string | 220032 |
+| 46 | 打包带 | packing straps | 220032 |
 | 47 | 农业用非金属捆扎线 | binding thread, not of metal, for agricultural purposes | 220086 |
 | 48 | 麻带 | hemp bands | 220015 |
 | 49 | 丝绳 | silk rope | C220001 |
 | 50 | 塑料线（包扎用） | plastic thread (for wrapping) | C220004 |
 | 51 | 捆绑用橡皮筋 | rubber bands for tying |  |
-| 52 | 锚索 | anchorage cable |  |
+| 52 | 锚索 | anchor cables |  |
 | 53 | 装卸用非金属带 | straps, not of metal, for handling loads | 220082 |
 | 54 | 绳索 | ropes | 220021 |
 | 55 | 非金属扎带 | zip ties, not of metal | 220119 |
-| 56 | 非金属束线带 | zip ties, not of metal | 220119 |
-| 57 | 塑料打包带 | plastic packing tape | C220003 |
+| 56 | 非金属束线带 | cable ties, not of metal | 220119 |
+| 57 | 塑料打包带 | plastic packing straps | C220003 |
 | 58 | 细绳 | string | 220035 |
 | 59 | 汽车拖缆 | car towing ropes | 220103 |
 | 60 | 缆绳 | cable rope |  |
-| 61 | 软百叶帘用梯形带 | trapezoidal belts for soft roller blinds |  |
+| 61 | 软百叶帘用梯形带 | ladder tapes for adjustable slatted blinds |  |
 | 62 | 捆扎纱 | sheaf-binding yarns | 220042 |
+| 63 | 非金属制软卸扣 | non-metallic soft shackles | 220128 |
 
 ### 2202 — 网，遮篷，帐篷，防水帆布，帆
+
+[Browse group 2202 and check cross-search notes](https://china-trademark.net/classification/2202.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 蒙古包 | yurt | C220005 |
-| 2 | 化学纤维网 | chemical fiber net |  |
+| 2 | 化学纤维网 | nets of man-made fibres |  |
 | 3 | 船用防水帆布 | marine waterproof tarpaulins |  |
-| 4 | 风帆滑雪运动用帆 | sail for windsurfing |  |
+| 4 | 风帆滑雪运动用帆 | sails for ski sailing |  |
 | 5 | 露营时铺地用防潮布 | moisture-proof ground sheets for camping |  |
 | 6 | 登山或野营用帐篷 | tent for mountaineering or camping |  |
 | 7 | 麻网 | hemp net |  |
@@ -121,7 +126,7 @@ Ropes, string, nets, tents, awnings, tarpaulins, sails, sacks and bags (not incl
 | 18 | 风障布 | brattice cloth | 220001 |
 | 19 | 漆布 | oilcloth | C220008 |
 | 20 | 吊床 | hammocks | 220043 |
-| 21 | 汽车非专用盖罩 | non-dedicated car covers |  |
+| 21 | 汽车非专用盖罩 | unfitted car covers |  |
 | 22 | 登山或野营用充气帐篷 | inflatable tent for mountaineering or camping |  |
 | 23 | 鱼类养殖用网箱 | net pens for fish farming | 220109 |
 | 24 | 捕动物陷网 | snares [nets] | 220048 |
@@ -129,9 +134,9 @@ Ropes, string, nets, tents, awnings, tarpaulins, sails, sacks and bags (not incl
 | 26 | 植物保护用帆布裹布 | canvas wrap for plant protection |  |
 | 27 | 网（非金属、非石棉制） | net (made of non-metallic and non-asbestos materials) |  |
 | 28 | 涂塑材料制防水帆布 | waterproof tarpaulins made from plastic-coated materials |  |
-| 29 | 船和海上运载工具的非专用盖罩 | non-dedicated covers for ships and marine transport vehicles |  |
+| 29 | 船和海上运载工具的非专用盖罩 | unfitted covers for boats and other watercraft |  |
 | 30 | 帆船运动用帆 | sails for use in sailing sports |  |
-| 31 | 风筝滑雪运动用帆 | sails for snowkiting | 220105 |
+| 31 | 风筝滑雪运动用帆 | sails for kite skiing | 220105 |
 | 32 | 雪地风筝运动用帆 | sails for snowkiting | 220105 |
 | 33 | 纺织品制室外百叶帘 | outdoor venetian blinds made from textiles |  |
 | 34 | 帆板用帆 | sail for windsurfing |  |
@@ -139,12 +144,12 @@ Ropes, string, nets, tents, awnings, tarpaulins, sails, sacks and bags (not incl
 | 36 | 洗衣用网袋 | mesh bags for washing laundry | 220106 |
 | 37 | 防尘罩布 | dust sheets | 220115 |
 | 38 | 陷阱网 | trap net |  |
-| 39 | 多用途的塑料防水布 | versatile plastic tarpaulin |  |
+| 39 | 多用途的塑料防水布 | multipurpose plastic tarpaulins |  |
 | 40 | 雷达用伪装网 | radar-evading camouflage net |  |
 | 41 | 视觉用伪装网 | camouflage net for visual purposes |  |
 | 42 | 商业用渔网 | commercial fishing nets |  |
 | 43 | 乙烯地布 | polyethylene ground sheet |  |
-| 44 | 捕鱼用围网 | purse seines | 220108 |
+| 44 | 捕鱼用围网 | seine nets for fishing | 220108 |
 | 45 | 洗针织品用袋 | bag for washing knitwear |  |
 | 46 | 帆布制防水遮布 | waterproof tarpaulin made of canvas |  |
 | 47 | 洗内衣用网袋 | mesh laundry bags for underwear |  |
@@ -172,22 +177,26 @@ Ropes, string, nets, tents, awnings, tarpaulins, sails, sacks and bags (not incl
 | 69 | 帆 | sails | 220059 |
 | 70 | 纺织品遮篷 | awnings of textile | 220058 |
 | 71 | 船帆用帆布 | canvas for sails | 220110 |
+| 72 | 椅伞 | chair umbrellas | 220129 |
+| 73 | 海滨浴场用伞 | beach umbrellas | 220127 |
 
 ### 2203 — 袋子，装卸、包装用物品
+
+[Browse group 2203 and check cross-search notes](https://china-trademark.net/classification/2203.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 稻草袋 | straw bag |  |
-| 2 | 集装袋 | container bag | C220014 |
+| 2 | 集装袋 | bulk bags | C220014 |
 | 3 | 洗衣袋 | clothes washing bag |  |
 | 4 | 草制瓶封套 | straw wrappers for bottles | 220080 |
-| 5 | 纺织品制工业包装容器 | textile industry packaging containers |  |
+| 5 | 纺织品制工业包装容器 | industrial packaging containers of textile |  |
 | 6 | 手提包用纺织品收纳袋 | storage bag made of textile material for handbags |  |
 | 7 | 纺织原料制包装袋 | packaging bags made of textile materials |  |
 | 8 | 脏衣收纳袋 | laundry bags | 220118 |
-| 9 | 包装用纺织品袋（包） | packaging textile bags (packs) |  |
-| 10 | 工业用化纤袋 | industrial chemical fiber bags |  |
-| 11 | 工业用麻布袋 | industrial hemp sacks |  |
+| 9 | 包装用纺织品袋（包） | textile bags for packaging |  |
+| 10 | 工业用化纤袋 | bags of man-made fibres for industrial use |  |
+| 11 | 工业用麻布袋 | hemp cloth bags for industrial use |  |
 | 12 | 面袋 | flour bags | C220012 |
 | 13 | 裹尸袋 | body bags | 220107 |
 | 14 | 运输和储存散装物用麻袋 | sacks for the transport and storage of materials in bulk | 220068 |
@@ -198,23 +207,25 @@ Ropes, string, nets, tents, awnings, tarpaulins, sails, sacks and bags (not incl
 | 19 | 存放尿布专用布袋 | cloth bags specially adapted for the storage of diapers | 220116 |
 | 20 | 运输和贮存散装物用口袋（麻袋） | bags (sacks) for transporting and storing bulk materials |  |
 | 21 | 工业用棉布袋 | industrial cotton cloth bags |  |
-| 22 | 包裹植物用麻袋 | sacks for wrapping plants |  |
+| 22 | 包裹植物用麻袋 | burlap sacks for wrapping plants |  |
 | 23 | 包装用纺织品袋（信封、小袋） | bags [envelopes, pouches] of textile, for packaging | 220069 |
 | 24 | 储物用布袋 | cloth bag for storage |  |
-| 25 | 尼龙编织袋（仿麻袋） | nylon woven bags (imitating sacks) | C220011 |
+| 25 | 尼龙编织袋（仿麻袋） | woven nylon bags imitating burlap sacks | C220011 |
 | 26 | 储物用网袋 | storage net bag |  |
 | 27 | 瓶用草制包装物 | straw wrappers for bottles | 220080 |
 
 ### 2204 — 衬垫，填充料，密封物品（不包括橡胶、塑料制品）
+
+[Browse group 2204 and check cross-search notes](https://china-trademark.net/classification/2204.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 衬垫和填充用废棉絮 | cotton waste [flock] for padding and stuffing | 220090 |
 | 2 | 衬垫和填充用大豆泡沫材料 | soy foam for padding and stuffing | 220120 |
 | 3 | 填充用海藻 | seaweed for stuffing | 220074 |
-| 4 | 填充用草 | grasses for upholstering | 220044 |
+| 4 | 填充用草 | grass for stuffing | 220044 |
 | 5 | 被褥用羽毛 | feathers for bedding | 220057 |
-| 6 | 衣服用纤维填料 | clothes filled with fiber padding |  |
+| 6 | 衣服用纤维填料 | fibre filling for clothing |  |
 | 7 | 填充用羽绒 | down feathers for filling |  |
 | 8 | 日式被褥用棉胎 | cotton batting for Japanese futons |  |
 | 9 | 填充用刨花 | wood shavings for stuffing | 220004 |
@@ -230,27 +241,29 @@ Ropes, string, nets, tents, awnings, tarpaulins, sails, sacks and bags (not incl
 | 19 | 填充用羽毛 | feathers for filling |  |
 | 20 | 锯末 | sawdust | 220006 |
 | 21 | 羽绒 | down [feathers] | 220028 |
-| 22 | 茅草 | esparto grass | 220070 |
-| 23 | 非橡胶、非塑料、非纸或纸板制填充材料 | padding materials, not of rubber, plastics, paper or cardboard | 220030 |
+| 22 | 茅草 | thatching grass | 220070 |
+| 23 | 非橡胶、非塑料、非纸或纸板制填充材料 | stuffing materials, not of rubber, plastics, paper or cardboard | 220030 |
 | 24 | 非橡胶、非塑料、非纸或纸板制（填充或衬垫用）包装材料 | packaging materials for filling or padding, not of rubber, plastic, paper or cardboard |  |
 | 25 | 过滤用软填料 | wadding for filtering | 220060 |
 | 26 | 衬垫和填充室内装饰品的填料 | wadding for padding and stuffing upholstery | 220061 |
 
 ### 2205 — 纤维原料
 
+[Browse group 2205 and check cross-search notes](https://china-trademark.net/classification/2205.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 纺织用金属纤维 | metallic fibers for textile use |  |
 | 2 | 茧 | cocoons | 220019 |
 | 3 | 蚕茧 | silkworm cocoon |  |
-| 4 | 废丝 | schappe [raw silk waste] | 220016 |
+| 4 | 废丝 | silk waste | 220016 |
 | 5 | 丝纤维 | silk fibers |  |
 | 6 | 兽毛 | animal hair | 220065 |
 | 7 | 未加工或加工过的羊毛 | unprocessed or processed wool |  |
 | 8 | 未加工棉花 | raw cotton | 220025 |
 | 9 | 精梳羊毛 | combed wool | 220052 |
 | 10 | 机梳羊毛 | carded wool | 220051 |
-| 11 | 纺织用长丝 | long filaments for textile use |  |
+| 11 | 纺织用长丝 | filaments for textile use |  |
 | 12 | 木棉 | kapok | 220047 |
 | 13 | 绢丝（废生丝） | schappe [raw silk waste] | 220016 |
 | 14 | 非纺织、非制刷用马毛 | horsehair not for textiles or brush making |  |
@@ -265,19 +278,19 @@ Ropes, string, nets, tents, awnings, tarpaulins, sails, sacks and bags (not incl
 | 23 | 剑麻纤维（未加工的） | sisal fiber (unprocessed) |  |
 | 24 | 未加工酒椰纤维 | unprocessed raffia fiber |  |
 | 25 | 苎麻纤维（原料） | ramie fiber (raw material) |  |
-| 26 | 亚麻纤维（原料） | linen fiber (raw material) |  |
-| 27 | 粗兽毛 | coarse animal fur |  |
+| 26 | 亚麻纤维（原料） | raw flax fibres |  |
+| 27 | 粗兽毛 | coarse animal hair |  |
 | 28 | 半合成纤维（纺织用） | semi-synthetic fibers (for textile use) |  |
-| 29 | 木丝（木质细刨花） | wood shavings (fine wood shavings) |  |
+| 29 | 木丝（木质细刨花） | wood wool [fine wood shavings] |  |
 | 30 | 羊毛（原材料） | wool (raw material) |  |
-| 31 | 纺织用涤纶短纤 | spun polyester fibre for textile use | 220124 |
+| 31 | 纺织用涤纶短纤 | polyester staple fibres for textile use | 220124 |
 | 32 | 真麻纤维（原料） | true hemp fiber (raw material) |  |
 | 33 | 纺织用聚酯纤维 | polyester fibers for textile use |  |
-| 34 | 兔毛 | rabbit fur |  |
+| 34 | 兔毛 | rabbit hair |  |
 | 35 | 纺织用石英纤维 | vitreous silica fibres for textile use | 220037 |
 | 36 | 未加工或已处理过的羊毛 | raw or treated wool | 220050 |
-| 37 | 纺织用碳化纤维 | carbon fiber for textile use |  |
-| 38 | 纺织用化学纤维 | chemical fibers for textile use |  |
+| 37 | 纺织用碳化纤维 | carbonized fibres for textile use |  |
+| 38 | 纺织用化学纤维 | man-made fibres for textile use |  |
 | 39 | 麻纤维 | hemp fibres | 220013 |
 | 40 | 纺织纤维 | textile fibres | 220076 |
 | 41 | 驼毛 | camel hair | 220012 |
@@ -292,7 +305,7 @@ Ropes, string, nets, tents, awnings, tarpaulins, sails, sacks and bags (not incl
 | 50 | 纺织用陶瓷纤维 | ceramic fibers for textile use |  |
 | 51 | 棉纤维束 | cotton tow | 220026 |
 | 52 | 纺织用纤维原料 | textile fiber raw materials |  |
-| 53 | 丝绵 | silk flock | 220040 |
+| 53 | 丝绵 | silk wadding | 220040 |
 | 54 | 羊毛 | fleece wool | 220072 |
 | 55 | 装潢填充用聚酯纤维 | polyester fibres for stuffing upholstery | 220126 |
 | 56 | 猪鬃 | pig bristles | 220114 |
@@ -301,16 +314,16 @@ Ropes, string, nets, tents, awnings, tarpaulins, sails, sacks and bags (not incl
 | 59 | 纺织用塑料纤维 | plastic fibers for textile use |  |
 | 60 | 酒椰叶纤维 | raffia | 220067 |
 | 61 | 羊毛絮 | wool flock | 220041 |
-| 62 | 韧皮（植） | liber | 220054 |
+| 62 | 韧皮（植） | bast [plant fibre] | 220054 |
 | 63 | 生丝 | raw silk | 220008 |
 | 64 | 生亚麻（亚麻纤维） | raw linen [flax] | 220056 |
-| 65 | 非制刷用猪鬃 | pig bristles for non-brush making purposes |  |
+| 65 | 非制刷用猪鬃 | pig bristles, other than for brush making |  |
 | 66 | 纺织用碳纤维 | carbon fibres for textile use | 220087 |
 | 67 | 短麻屑 | tow | 220014 |
 | 68 | 剑麻纤维 | sisal fiber |  |
-| 69 | 棉籽绒 | linters | 220101 |
+| 69 | 棉籽绒 | cotton linters | 220101 |
 | 70 | 木丝 | wood wool | 220005 |
-| 71 | 纤维纺织原料 | raw fibrous textile | 220010 |
+| 71 | 纤维纺织原料 | raw fibrous textile materials | 220010 |
 | 72 | 棉纤维 | cotton fiber |  |
 | 73 | 马毛 | horsehair | 220027 |
 
@@ -320,4 +333,4 @@ Ropes, string, nets, tents, awnings, tarpaulins, sails, sacks and bags (not incl
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*Snapshot synced 18 November 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

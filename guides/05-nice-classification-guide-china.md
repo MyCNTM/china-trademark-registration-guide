@@ -1,6 +1,6 @@
 # Selecting goods and services for a China trademark filing
 
-*Reviewed 18 November 2026.*
+*Reviewed 30 December 2026.*
 
 The current dataset on this site contains **{{catalogue_classes}} classes, {{catalogue_groups}} similar groups and {{catalogue_items}} items**. It uses the same source snapshot as our client portal: **{{catalogue_revision}}**. This is a searchable reference, not a promise that an item will be accepted in every future application.
 
@@ -24,6 +24,14 @@ For a clothing brand, identify the actual products first: garments, footwear, he
 
 No. Selling your own goods does not automatically mean you provide a Class 35 service to others. Assess the actual activity, such as advertising or business services provided for other businesses, and select the relevant goods classes as well. See [CNIPA's Class 35 guidance](https://www.cnipa.gov.cn/attach/0/762552d25fb743458cbc048a71a8c083.pdf).
 
+## How to check related groups and earlier filings
+
+Open the [class directory](https://china-trademark.net/classification/index.html) and follow a four-digit group number. Read the scope of each link before adding another group to your search. Some notes apply only to named goods or a particular paragraph.
+
+For example, the [goggles note in 0919](https://china-trademark.net/classification/0919.html#cross) points to 1011. For records under the 12th edition or earlier, it also points to former group 0921, excluding 3D glasses and eyeglass cleaning cloths. A link to a current group cannot replace a search of historical records.
+
+The directory highlights selected [2027 amendments](https://sbj.cnipa.gov.cn/notice/2026/1222/2000000064.html). Check the full Chinese notes for the relevant filing year even if a group has no links.
+
 ## Use the tool to prepare a working list
 
 1. Search in English or Chinese and inspect the results in context.
@@ -35,7 +43,7 @@ Our standard package includes up to ten items per class for one mark at USD 199;
 
 ## Source and updates
 
-The snapshot was synchronised on 18 November 2026 from the portal catalogue based on the 19 October 2026 goods/services export. Item codes are retained where supplied; some acceptable names have no code. Asterisks are not displayed in item names. This synchronisation is not a claim that a new Nice edition began on that date.
+The 2027 edition applies from 1 January 2027. We updated this guide on 30 December 2026 using the Chinese goods and services catalogue for that edition. Item codes are retained where supplied; some acceptable names have no code. Asterisks are not displayed in item names.
 
 [Search goods](../classification/search.md) · [Browse and download all classes](../classification/index.md) · [Request a trademark availability search](https://portal.mycntm.com/enquiry)
 

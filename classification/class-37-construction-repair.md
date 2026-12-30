@@ -1,12 +1,12 @@
-# Class 37 — Construction and repair / 建筑修理
+# Class 37 — 建筑修理 / Construction, installation and repair
 
 [← Class 36](class-36-insurance-financial.md) · [All 45 classes](README.md) · [Class 38 →](class-38-communication.md) · [Search in Class 37](search.md?class=37)
 
-> **Nice Classification, Class 37** — 18 similar groups (类似群) and **958 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 37** — 18 similar groups (类似群) and **970 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
-| **建筑修理** | **Construction and repair** |
+| **建筑修理** | **Construction, installation and repair** |
 
 **Class heading (中文)**
 
@@ -23,27 +23,29 @@ Building construction; repair; installation services.
 | 群组 | 类似群名称 | 商品项数 |
 |---|---|---|
 | 3701 | 建设、维修信息服务 | 22 |
-| 3702 | 建筑工程服务 | 177 |
+| 3702 | 建筑工程服务 | 178 |
 | 3703 | 开采服务 | 31 |
-| 3704 | 建筑物装饰修理服务 | 61 |
+| 3704 | 建筑物装饰修理服务 | 62 |
 | 3705 | 供暖设备的安装与修理 | 10 |
-| 3706 | 机械、电器设备的安装与修理 | 232 |
-| 3707 | 陆地机械车辆维修 | 88 |
-| 3708 | 飞机维修 | 42 |
-| 3709 | 造船服务 | 31 |
+| 3706 | 机械、电器设备的安装与修理 | 233 |
+| 3707 | 陆地机械车辆维修 | 91 |
+| 3708 | 飞机维修 | 44 |
+| 3709 | 造船服务 | 33 |
 | 3710 | 影视器材维修 | 8 |
 | 3711 | 钟表修理 | 8 |
 | 3712 | 保险装置的维修 | 7 |
 | 3713 | 特殊处理服务 | 3 |
 | 3714 | 轮胎维修服务 | 9 |
 | 3715 | 家具的修复、保养 | 20 |
-| 3716 | 衣服、皮革的修补、保护、洗涤服务 | 39 |
+| 3716 | 衣服、皮革的修补、保护、洗涤服务 | 40 |
 | 3717 | 灭虫，消毒服务 | 32 |
-| 3718 | 单一服务 | 138 |
+| 3718 | 单一服务 | 139 |
 
 ## Goods and services (中英对照)
 
 ### 3701 — 建设、维修信息服务
+
+[Browse group 3701 and check cross-search notes](https://china-trademark.net/classification/3701.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -54,27 +56,29 @@ Building construction; repair; installation services.
 | 5 | 房屋翻建咨询服务 | house renovation consultation services |  |
 | 6 | 建筑物维护咨询服务 | building maintenance consulting services |  |
 | 7 | 建筑施工咨询 | building construction consulting |  |
-| 8 | 通过计算机数据库或互联网提供建筑信息 | provision of building information through a computer database or the Internet |  |
-| 9 | 建筑信息 | building information |  |
+| 8 | 通过计算机数据库或互联网提供建筑信息 | providing construction information via computer databases or the Internet |  |
+| 9 | 建筑信息 | construction information |  |
 | 10 | 维修信息 | repair information |  |
 | 11 | 建筑物翻新咨询服务 | building renovation consulting services |  |
 | 12 | 建筑施工咨询服务 | construction consulting services |  |
-| 13 | 建筑咨询服务 | architectural consulting services |  |
+| 13 | 建筑咨询服务 | construction consultancy services |  |
 | 14 | 建筑咨询 | construction consultancy | 370131 |
 | 15 | 建筑项目管理服务 | building project management services |  |
-| 16 | 工程进度查核 | inspection of project progress | C370001 |
+| 16 | 工程进度查核 | checking the progress of construction projects | C370001 |
 | 17 | 建筑项目的建筑施工监督服务 | supervision services for the construction of building projects |  |
 | 18 | 建筑施工顾问服务 | construction consulting services |  |
 | 19 | 建筑施工监督 | building construction supervision | 370031 |
-| 20 | 关于住宅及建筑物的建筑咨询 | architectural consultancy services for residential buildings and other structures |  |
-| 21 | 关于建筑物的建筑顾问服务 | architectural consulting services for buildings |  |
-| 22 | 关于建筑物的建筑咨询服务 | architectural consulting services for buildings |  |
+| 20 | 关于住宅及建筑物的建筑咨询 | construction consultancy relating to homes and other buildings |  |
+| 21 | 关于建筑物的建筑顾问服务 | building construction advisory services |  |
+| 22 | 关于建筑物的建筑咨询服务 | consultancy services relating to building construction |  |
 
 ### 3702 — 建筑工程服务
 
+[Browse group 3702 and check cross-search notes](https://china-trademark.net/classification/3702.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 建筑物密封和勾缝服务 | building sealing and grouting services |  |
+| 1 | 建筑物密封和勾缝服务 | sealing and pointing of buildings |  |
 | 2 | 建筑物施工 | construction of buildings |  |
 | 3 | 推土机出租 | rental of bulldozers | 370013 |
 | 4 | 地下室防水处理 | basement waterproofing treatment |  |
@@ -82,14 +86,14 @@ Building construction; repair; installation services.
 | 6 | 管道安装和修理 | pipeline installation and repair |  |
 | 7 | 安装门窗 | installation of doors and windows | 370128 |
 | 8 | 房屋建筑 | house construction |  |
-| 9 | 建筑服务 | building services |  |
-| 10 | 由杂务工提供的建筑物维护和修复 | building maintenance and repair provided by the handyman |  |
-| 11 | 提供与建筑修缮相关的信息 | provision of information related to building renovation |  |
-| 12 | 建筑物管路系统的安装 | installation of the building's piping system |  |
+| 9 | 建筑服务 | building construction services |  |
+| 10 | 由杂务工提供的建筑物维护和修复 | handyman services for building maintenance and repair |  |
+| 11 | 提供与建筑修缮相关的信息 | providing information on building repairs |  |
+| 12 | 建筑物管路系统的安装 | installation of piping systems in buildings |  |
 | 13 | 电信布线 | telecommunications cabling |  |
 | 14 | 管道维护 | pipeline maintenance |  |
-| 15 | 管道铺设和维护 | pipeline construction and maintenance | 370063 |
-| 16 | 安装维修水管服务 | installation and repair of water pipes services |  |
+| 15 | 管道铺设和维护 | pipeline laying and maintenance | 370063 |
+| 16 | 安装维修水管服务 | water pipe installation and repair services |  |
 | 17 | 为路面标线 | road marking |  |
 | 18 | 码头建筑 | dock building |  |
 | 19 | 建筑物加固 | building reinforcement |  |
@@ -105,17 +109,17 @@ Building construction; repair; installation services.
 | 29 | 非考古目的的废址挖掘 | excavation of ruins, other than for archaeology | 370156 |
 | 30 | 房屋的定制建造 | custom home construction |  |
 | 31 | 隧道建造 | tunnel construction |  |
-| 32 | 码头防浪堤建筑 | pier breakwater building | 370061 |
+| 32 | 码头防浪堤建筑 | construction of breakwaters for docks | 370061 |
 | 33 | 脚手架出租 | scaffolding rental |  |
 | 34 | 管道安装 | pipeline installation |  |
 | 35 | 电力工程建筑 | electrical engineering construction |  |
 | 36 | 用浮石磨光 | pumicing | 370069 |
 | 37 | 屋顶修复 | roof repair |  |
 | 38 | 水坝建筑 | dam construction |  |
-| 39 | 空心墙绝缘、隔热、隔音材料的安装 | installation of insulation, thermal insulation, and soundproofing materials for hollow walls |  |
+| 39 | 空心墙绝缘、隔热、隔音材料的安装 | installation of insulating materials for cavity walls, including thermal and acoustic insulation |  |
 | 40 | 建筑的施工和维修 | building construction and repair |  |
 | 41 | 挖掘服务 | excavation services |  |
-| 42 | 运河水闸建造 | canal gate construction |  |
+| 42 | 运河水闸建造 | construction of canal sluice gates |  |
 | 43 | 铺设人工草皮 | laying of artificial turf | 370158 |
 | 44 | 硬质景观建造服务 | hardscaping services | 370159 |
 | 45 | 护土墙建造 | earth retaining wall construction |  |
@@ -123,12 +127,12 @@ Building construction; repair; installation services.
 | 47 | 为提升能源效率进行建筑物翻新 | building renovation to improve energy efficiency |  |
 | 48 | 桥梁维修 | bridge repair |  |
 | 49 | 挖掘机出租 | rental of excavators | 370044 |
-| 50 | 机场建造 | construction of the airport |  |
-| 51 | 医疗机构建造 | construction of medical institutions |  |
+| 50 | 机场建造 | airport construction |  |
+| 51 | 医疗机构建造 | construction of healthcare facilities |  |
 | 52 | 安装栅栏 | fence installation |  |
-| 53 | 安装化粪场 | installation of septic tanks |  |
+| 53 | 安装化粪场 | installation of septic systems |  |
 | 54 | 非考古目的的建筑工地挖掘服务 | non-archaeological construction site excavation services |  |
-| 55 | 用砂纸打磨地板 | sandpaper polishing of floors |  |
+| 55 | 用砂纸打磨地板 | floor sanding |  |
 | 56 | 建筑物修复 | building restoration |  |
 | 57 | 建筑物填缝服务 | building caulking services |  |
 | 58 | 石棉拆除 | asbestos removal |  |
@@ -139,15 +143,15 @@ Building construction; repair; installation services.
 | 63 | 粉刷 | plastering | 370070 |
 | 64 | 建筑用高空作业平台的出租 | rental of aerial work platforms for construction |  |
 | 65 | 自动紧急出口的安装、维护和修理 | installation, maintenance, and repair of automatic emergency exits |  |
-| 66 | 建筑的修缮工作 | renovation work of the building |  |
+| 66 | 建筑的修缮工作 | building repair work |  |
 | 67 | 路面标线服务 | road marking services |  |
-| 68 | 路面标线 | road markings |  |
+| 68 | 路面标线 | marking of road surfaces |  |
 | 69 | 输油管道建设 | construction of oil pipelines |  |
 | 70 | 建筑手脚架、工作台和建筑平台的修理和维护 | repair and maintenance of construction scaffolds, worktables, and construction platforms |  |
 | 71 | 为免拆除而对建筑进行的修理和维护 | repair and maintenance of buildings to avoid their demolition |  |
-| 72 | 化工厂修理或维护 | repair or maintenance of a chemical plant |  |
+| 72 | 化工厂修理或维护 | repair or maintenance of chemical plants |  |
 | 73 | 管道铺设服务 | pipe laying services |  |
-| 74 | 建筑整修 | renovation of the building |  |
+| 74 | 建筑整修 | renovation of buildings |  |
 | 75 | 建筑机器和装置出租 | rental of construction machinery and equipment |  |
 | 76 | 建筑翻新和修复 | building renovation and restoration |  |
 | 77 | 管道铺设咨询服务 | pipeline laying consulting services |  |
@@ -158,7 +162,7 @@ Building construction; repair; installation services.
 | 82 | 输油管道铺设 | laying of oil pipelines |  |
 | 83 | 雨水槽的安装 | installation of rainwater gutters |  |
 | 84 | 油井套管、油井管以及钻杆的安装 | installation of oil well casings, oil well pipes, and drill rods |  |
-| 85 | 铺砖、砌砖或垒块 | laying bricks, masonry, or stacking blocks |  |
+| 85 | 铺砖、砌砖或垒块 | brick paving, bricklaying or block laying |  |
 | 86 | 混凝土抛光 | concrete polishing |  |
 | 87 | 混凝土泵出租 | concrete pump rental |  |
 | 88 | 建筑用升降设备出租 | rental of lifting equipment for construction purposes |  |
@@ -166,22 +170,22 @@ Building construction; repair; installation services.
 | 90 | 房屋涂刷 | house painting |  |
 | 91 | 建造露天平台 | construction of outdoor platforms |  |
 | 92 | 建造门廊 | construction of porches |  |
-| 93 | 水上滑梯的安装 | installation of the water slide |  |
+| 93 | 水上滑梯的安装 | installation of water slides |  |
 | 94 | 雨水蓄水池的安装 | installation of rainwater storage tanks |  |
-| 95 | 建设输电线路 | building transmission lines |  |
+| 95 | 建设输电线路 | construction of power transmission lines |  |
 | 96 | 建造购物中心 | construction of shopping centers |  |
 | 97 | 建造运动竞技场 | construction of sports arenas |  |
 | 98 | 水泥灌浆 | cement grouting |  |
-| 99 | 打桩服务 | piling service |  |
+| 99 | 打桩服务 | pile driving services |  |
 | 100 | 拆除建筑物 | demolition of buildings | 370036 |
 | 101 | 管线铺设和施工 | pipeline laying and construction |  |
-| 102 | 银行金库建设 | construction of a bank vault |  |
+| 102 | 银行金库建设 | construction of bank vaults |  |
 | 103 | 建筑物维护和修理 | building maintenance and repair |  |
 | 104 | 建筑 | construction | 370029 |
 | 105 | 仓库建筑和修理 | warehouse construction and repair | 370041 |
-| 106 | 建筑物修缮 | building renovation |  |
+| 106 | 建筑物修缮 | building repairs |  |
 | 107 | 用砂纸打磨 | sanding | 370110 |
-| 108 | 建筑物防水 | building sealing | 370042 |
+| 108 | 建筑物防水 | waterproofing of buildings | 370042 |
 | 109 | 清洗机出租 | rental of cleaning machines | 370090 |
 | 110 | 铺沥青 | asphalting | 370005 |
 | 111 | 砖石建筑 | masonry | 370059 |
@@ -190,7 +194,7 @@ Building construction; repair; installation services.
 | 114 | 防火隔烟屏障的安装、维护和修理 | installation, maintenance, and repair of fireproof smoke barriers |  |
 | 115 | 木地板安装 | wood floor installation |  |
 | 116 | 烟囱建造 | chimney construction |  |
-| 117 | 管道铺设 | pipe installation |  |
+| 117 | 管道铺设 | pipe laying |  |
 | 118 | 修理建筑物 | building repair |  |
 | 119 | 骑术场馆的建造 | construction of equestrian facilities |  |
 | 120 | 浴室改建 | bathroom remodeling |  |
@@ -210,7 +214,7 @@ Building construction; repair; installation services.
 | 134 | 建筑设备出租信息 | information on construction equipment rental |  |
 | 135 | 铁路轨道的安装、维护和修理 | installation, maintenance, and repair of railway tracks |  |
 | 136 | 建防护堤 | construction of protective embankments |  |
-| 137 | 建筑物隔热隔音 | building insulating | 370054 |
+| 137 | 建筑物隔热隔音 | thermal and acoustic insulation of buildings | 370054 |
 | 138 | 建筑物保养和修理 | building maintenance and repair |  |
 | 139 | 盖房顶 | roofing services | 370122 |
 | 140 | 水下建筑和施工 | underwater construction and works |  |
@@ -224,41 +228,44 @@ Building construction; repair; installation services.
 | 148 | 建筑施工 | construction works |  |
 | 149 | 屋顶维修 | roof repair |  |
 | 150 | 给公路路面标线 | highway pavement marking |  |
-| 151 | 铺路机出租 | road roller rental |  |
+| 151 | 铺路机出租 | rental of road paving machines |  |
 | 152 | 天然气输送结构的建造 | construction of natural gas transmission structures |  |
 | 153 | 水下建筑 | underwater construction | 370030 |
 | 154 | 港口建造 | harbour construction | 370074 |
 | 155 | 混凝土充填服务 | concrete filling services |  |
 | 156 | 混凝土找平服务 | concrete leveling services |  |
-| 157 | 商品房建造 | construction of commercial buildings | C370015 |
+| 157 | 商品房建造 | construction of housing for sale | C370015 |
 | 158 | 建造阳光房 | construction of sunrooms |  |
 | 159 | 建造波浪能发电厂 | wave energy power plant construction |  |
 | 160 | 建造水力发电厂 | hydroelectric power plant construction |  |
 | 161 | 建造地热发电厂 | geothermal power plant construction |  |
 | 162 | 搭脚手架 | scaffolding | 370093 |
 | 163 | 建筑物建造 | building construction |  |
-| 164 | 建筑物防潮 | building sealing | 370042 |
+| 164 | 建筑物防潮 | damp-proofing of buildings | 370042 |
 | 165 | 商店建筑 | shop building construction |  |
 | 166 | 修理脚手架 | scaffolding repair |  |
 | 167 | 管道安装咨询服务 | pipe installation consulting services |  |
 | 168 | 管道保养咨询服务 | pipe maintenance consulting services |  |
 | 169 | 管道修理咨询服务 | pipe repair consulting services |  |
 | 170 | 电信塔施工 | telecommunications tower construction |  |
-| 171 | 建筑物隔热层安装 | installation of building insulation layers |  |
+| 171 | 建筑物隔热层安装 | installation of thermal insulation in buildings |  |
 | 172 | 脚手架施工 | scaffolding erection |  |
 | 173 | 土方施工 | earthwork construction |  |
 | 174 | 混凝土施工 | concrete construction |  |
 | 175 | 建筑脚手架的安装 | installation of construction scaffolding |  |
 | 176 | 施工和建筑用平台的安装 | installation of construction and building platforms |  |
-| 177 | 地下室防水产品的安装 | installation of waterproofing products in the basement |  |
+| 177 | 地下室防水产品的安装 | installation of basement waterproofing products |  |
+| 178 | 绿化屋顶安装服务 | installation of green roofs | 370184 |
 
 ### 3703 — 开采服务
 
+[Browse group 3703 and check cross-search notes](https://china-trademark.net/classification/3703.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 抽石油 | oil extraction |  |
+| 1 | 抽石油 | oil pumping |  |
 | 2 | 采石服务 | quarrying services | 370108 |
-| 3 | 矿山开采 | mine extraction |  |
+| 3 | 矿山开采 | mining |  |
 | 4 | 天然气开采服务 | natural gas extraction services |  |
 | 5 | 天然气开采 | natural gas extraction |  |
 | 6 | 石油钻井工具出租 | oil drilling tool rental |  |
@@ -273,13 +280,13 @@ Building construction; repair; installation services.
 | 15 | 钨矿开采 | mining of tungsten ore |  |
 | 16 | 油井钻探 | oil well drilling |  |
 | 17 | 石油钻井 | oil drilling |  |
-| 18 | 打水井 | well drilling |  |
+| 18 | 打水井 | water well drilling |  |
 | 19 | 稀土开采 | rare earth mining |  |
 | 20 | 钻石开采 | diamond mining |  |
 | 21 | 水力压裂服务 | hydraulic fracturing services | 370142 |
 | 22 | 宝石开采 | gemstone mining |  |
 | 23 | 贵金属开采 | precious metal mining |  |
-| 24 | 石油的开采和抽取 | extraction and exploitation of oil |  |
+| 24 | 石油的开采和抽取 | oil extraction and pumping |  |
 | 25 | 钻井 | drilling of wells | 370114 |
 | 26 | 深层油井或气井的钻探 | drilling of deep oil or gas wells | 370133 |
 | 27 | 镍矿开采 | mining of nickel ore |  |
@@ -290,17 +297,19 @@ Building construction; repair; installation services.
 
 ### 3704 — 建筑物装饰修理服务
 
+[Browse group 3704 and check cross-search notes](https://china-trademark.net/classification/3704.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 街道清扫服务 | street cleaning services |  |
 | 2 | 建筑工地清洁用垃圾滑槽出租 | rental of debris chutes for cleaning construction sites |  |
-| 3 | 洗手间清洁服务 | bathroom cleaning service |  |
+| 3 | 洗手间清洁服务 | restroom cleaning services |  |
 | 4 | 扫路机出租 | rental of road sweeping machines | 370121 |
-| 5 | 清洗烟囱 | chimney sweeping |  |
+| 5 | 清洗烟囱 | chimney cleaning |  |
 | 6 | 室内装潢的清洁 | cleaning of interior decorations |  |
 | 7 | 地板上光 | floor polishing |  |
 | 8 | 室内外油漆 | painting, interior and exterior | 370068 |
-| 9 | 油漆服务 | paint service |  |
+| 9 | 油漆服务 | painting services |  |
 | 10 | 标志牌修理 | sign repair |  |
 | 11 | 清洁建筑物正面 | cleaning of building facades |  |
 | 12 | 修理招牌 | repair of signboards |  |
@@ -315,8 +324,8 @@ Building construction; repair; installation services.
 | 21 | 排水管清洗服务 | drainage pipe cleaning service |  |
 | 22 | 贴墙纸服务 | wallpaper installation service |  |
 | 23 | 建筑物清洁服务 | building cleaning services |  |
-| 24 | 地板清洁机器出租 | floor cleaning machines for rent |  |
-| 25 | 地板防滑安全保护层涂刷 | applying a slip-resistant safety protective layer to the floor |  |
+| 24 | 地板清洁机器出租 | rental of floor cleaning machines |  |
+| 25 | 地板防滑安全保护层涂刷 | application of non-slip protective coatings to floors |  |
 | 26 | 为建筑物涂覆涂料 | applying paint to buildings |  |
 | 27 | 为建筑物涂覆防护漆 | application of protective paint coatings for buildings |  |
 | 28 | 除雪 | snow removal | 370149 |
@@ -327,34 +336,37 @@ Building construction; repair; installation services.
 | 33 | 建筑物保养和修理 | building maintenance and repair |  |
 | 34 | 房屋清洁 | house cleaning |  |
 | 35 | 清洁建筑物 | cleaning of buildings |  |
-| 36 | 隧道的清洁 | cleaning of the tunnel |  |
+| 36 | 隧道的清洁 | tunnel cleaning |  |
 | 37 | 装饰性的室内粉刷服务 | decorative interior painting services |  |
 | 38 | 清洁窗户 | window cleaning | 370045 |
 | 39 | 招牌的油漆或修理 | painting or repair of signs | 370040 |
-| 40 | 商业场所的清洁 | cleaning of commercial venues |  |
+| 40 | 商业场所的清洁 | cleaning of commercial premises |  |
 | 41 | 室内装潢清洁服务 | interior decoration cleaning services |  |
-| 42 | 场所的专业清洁服务 | professional cleaning services for the venue |  |
+| 42 | 场所的专业清洁服务 | professional cleaning of premises |  |
 | 43 | 清扫烟囱 | chimney sweeping | 370026 |
-| 44 | 地毯的铺设 | laying of the carpet |  |
-| 45 | 贴墙纸 | paper hanging | 370064 |
+| 44 | 地毯的铺设 | carpet laying |  |
+| 45 | 贴墙纸 | wallpapering | 370064 |
 | 46 | 清洁建筑物外表面 | cleaning the external surfaces of buildings |  |
 | 47 | 清扫街道 | street cleaning | 370124 |
 | 48 | 清洁建筑物（外表面） | cleaning of buildings [exterior surface] | 370112 |
 | 49 | 拖把出租 | mop rental |  |
 | 50 | 砖石墙壁和砖石结构的修复 | repairing masonry walls and structures |  |
-| 51 | 清洗建筑玻璃幕墙 | cleaning building glass curtain walls |  |
+| 51 | 清洗建筑玻璃幕墙 | cleaning of glass curtain walls on buildings |  |
 | 52 | 涂清漆服务 | varnishing | 370086 |
 | 53 | 清井 | well cleaning |  |
 | 54 | 烟囱维修服务 | chimney repair service |  |
-| 55 | 游乐园的清洁 | cleaning of the amusement park |  |
-| 56 | 公园的清洁 | cleaning of the park |  |
+| 55 | 游乐园的清洁 | cleaning of amusement parks |  |
+| 56 | 公园的清洁 | park cleaning |  |
 | 57 | 公共海滩的清洁 | cleaning of public beaches |  |
 | 58 | 公路标志牌修理 | repair of highway signage |  |
 | 59 | 室内装潢 | upholstering | 370067 |
 | 60 | 建筑物维护和修理 | building maintenance and repair |  |
 | 61 | 清洁建筑物（内部） | cleaning of buildings [interior] | 370009 |
+| 62 | 建筑物内部整修 | renovation of building interiors | 370185 |
 
 ### 3705 — 供暖设备的安装与修理
+
+[Browse group 3705 and check cross-search notes](https://china-trademark.net/classification/3705.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -371,11 +383,13 @@ Building construction; repair; installation services.
 
 ### 3706 — 机械、电器设备的安装与修理
 
+[Browse group 3706 and check cross-search notes](https://china-trademark.net/classification/3706.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 能源生产装置的维护和修理 | maintenance and repair of energy production devices |  |
 | 2 | 外科仪器和设备的修理和维护 | repair and maintenance of surgical instruments and equipment |  |
-| 3 | 空调出风口的密封服务 | sealing services for air conditioning vents |  |
+| 3 | 空调出风口的密封服务 | sealing of air conditioning outlets |  |
 | 4 | 计算机系统用硬件的安装 | installation of computer system hardware |  |
 | 5 | 燃气热水器的修理或维护 | repair or maintenance of gas water heaters |  |
 | 6 | 机械停车装置的修理或维护 | repair or maintenance of mechanical parking devices |  |
@@ -392,17 +406,17 @@ Building construction; repair; installation services.
 | 17 | 铸造产品安装 | installation of cast products |  |
 | 18 | 轮椅的修理 | wheelchair repair |  |
 | 19 | 浴室设备的安装和修理 | installation and repair of bathroom apparatus | C370004 |
-| 20 | 抽油烟机清洁服务 | hood cleaning services |  |
+| 20 | 抽油烟机清洁服务 | range hood cleaning services |  |
 | 21 | 通信网络设备的安装 | installation of communication network equipment |  |
 | 22 | 医疗机器和设备的修理 | repair of medical machines and equipment |  |
 | 23 | 电信机器和设备的修理 | repair of telecommunications machines and equipment |  |
 | 24 | 冷冻设备的安装和修理 | freezing equipment installation and repair | 370078 |
-| 25 | 抽水马桶的安装和修理 | installation and repair of toilets |  |
+| 25 | 抽水马桶的安装和修理 | installation and repair of flush toilets |  |
 | 26 | 淋浴器的安装和修理 | installation and repair of showers |  |
 | 27 | 碟形卫星天线的安装和修理 | installation and repair of satellite dishes |  |
 | 28 | 机械安装、保养和修理 | machinery installation, maintenance and repair | 370058 |
 | 29 | 消费电子产品的修理 | repair of consumer electronics products |  |
-| 30 | 消费性电器维护 | maintenance of consumer electronics |  |
+| 30 | 消费性电器维护 | maintenance of consumer electrical appliances |  |
 | 31 | 牛奶过滤器修理 | repair of milk filters |  |
 | 32 | 非电烹饪加热器的修理 | repair of non-electric cooking heaters |  |
 | 33 | 空调气孔密封服务 | sealing services for air conditioning vents |  |
@@ -417,11 +431,11 @@ Building construction; repair; installation services.
 | 42 | 厨房抽油烟机清洗服务 | kitchen range hood cleaning service |  |
 | 43 | 淋浴热水器的安装和修理 | installation and repair of shower water heaters |  |
 | 44 | 洗衣机清洁 | washing machine cleaning |  |
-| 45 | 自助取款机的安装和修理 | installation and repair of self-service atms |  |
-| 46 | 空调清洗服务 | air conditioning cleaning service |  |
+| 45 | 自助取款机的安装和修理 | installation and repair of ATMs |  |
+| 46 | 空调清洗服务 | cleaning of air conditioning units |  |
 | 47 | 计算机硬件的维护与修复 | maintenance and repair of computer hardware |  |
-| 48 | 数据处理设备的安装、维护和修理服务 | installation, maintenance, and repair services of data processing equipment |  |
-| 49 | 冰箱修理 | fridge repair |  |
+| 48 | 数据处理设备的安装、维护和修理服务 | installation, maintenance and repair services for data processing equipment |  |
+| 49 | 冰箱修理 | refrigerator repair |  |
 | 50 | 电动制饮料机的安装和修理 | installation and repair of electric beverage making machines |  |
 | 51 | 平板电脑修理 | tablet computer repair |  |
 | 52 | 伐木机器和设备的修理或维护 | repair or maintenance of logging machines and equipment |  |
@@ -429,7 +443,7 @@ Building construction; repair; installation services.
 | 54 | 测量设备和仪器的修理或维护 | repair or maintenance of measuring equipment and instruments |  |
 | 55 | 木材加工机器和设备的修理或维护 | repair or maintenance of wood processing machines and equipment |  |
 | 56 | 造纸机器和设备的修理或维护 | repair or maintenance of paper-making machines and equipment |  |
-| 57 | 试验设备和仪器的修理或维护 | repair or maintenance of experimental equipment and instruments |  |
+| 57 | 试验设备和仪器的修理或维护 | repair or maintenance of testing equipment and instruments |  |
 | 58 | 贴面板机器和设备的修理或维护 | repair or maintenance of veneer panel machines and equipment |  |
 | 59 | 纸加工机器和设备的修理或维护 | repair or maintenance of paper processing machines and equipment |  |
 | 60 | 胶合板制造机器和设备的修理或维护 | repair or maintenance of plywood manufacturing machines and equipment |  |
@@ -441,7 +455,7 @@ Building construction; repair; installation services.
 | 66 | 光伏装置的安装和维护 | installation and maintenance of photovoltaic devices |  |
 | 67 | 太阳热能装置的安装和维护 | installation and maintenance of solar thermal energy devices |  |
 | 68 | 起重机的修理 | repair of cranes |  |
-| 69 | 通信用机器和设备的修理或维护 | repair or maintenance of communication-related machines and equipment |  |
+| 69 | 通信用机器和设备的修理或维护 | repair or maintenance of communications machinery and equipment |  |
 | 70 | 非电烹饪加热器的维护 | maintenance of non-electric cooking heaters |  |
 | 71 | 太阳能电池板的安装 | installation of solar panels |  |
 | 72 | 数据网络设备安装 | installation of data network equipment |  |
@@ -458,14 +472,14 @@ Building construction; repair; installation services.
 | 83 | 废物压实机器和设备的修理或维护 | repair or maintenance of waste compacting machines and equipment |  |
 | 84 | 废物粉碎机器和设备的修理或维护 | repair or maintenance of waste shredding machines and equipment |  |
 | 85 | 产油设备的安装 | installation of oil production equipment |  |
-| 86 | 给水泵或增压泵的修理和维护 | repair and maintenance of water pumps or booster pumps |  |
+| 86 | 给水泵或增压泵的修理和维护 | repair and maintenance of water supply pumps or booster pumps |  |
 | 87 | 修理受损电脑 | repair of damaged computers |  |
 | 88 | 无线电设备或电视设备的修理 | repair of radio or television equipment |  |
 | 89 | 农业机器和工具的修理或维护 | repair or maintenance of agricultural machines and tools |  |
 | 90 | 工业用空气调节设备的修理或维护 | repair or maintenance of industrial air conditioning equipment |  |
-| 91 | 娱乐用机器和设备的修理或维护 | repair or maintenance of entertainment-use machines and equipment |  |
-| 92 | 孵鸡器修理或维护 | repair or maintenance of chicken incubators |  |
-| 93 | 电影机器和设备的修理或维护 | repair or maintenance of film-making machines and equipment |  |
+| 91 | 娱乐用机器和设备的修理或维护 | repair or maintenance of amusement machines and equipment |  |
+| 92 | 孵鸡器修理或维护 | repair or maintenance of chicken egg incubators |  |
+| 93 | 电影机器和设备的修理或维护 | repair or maintenance of cinematographic machines and equipment |  |
 | 94 | 计算机及其周边设备的安装、修理和维护 | installation, repair, and maintenance of computers and their peripheral equipment |  |
 | 95 | 计算机修理或维护 | computer repair or maintenance |  |
 | 96 | 工业用烹饪设备修理或维护 | repair or maintenance of industrial cooking equipment |  |
@@ -478,11 +492,11 @@ Building construction; repair; installation services.
 | 103 | 饲料切碎机修理或维护 | repair or maintenance of feed shredders |  |
 | 104 | 医疗设备和仪器维护 | maintenance of medical equipment and instruments |  |
 | 105 | 为电子设备清除干扰 | elimination of interference in electronic devices |  |
-| 106 | 测量测试设备的维修信息 | maintenance information for measuring test equipment |  |
-| 107 | 电力和发电设备的安装 | installation of power and power generation equipment |  |
+| 106 | 测量测试设备的维修信息 | information on the repair and maintenance of measuring and testing equipment |  |
+| 107 | 电力和发电设备的安装 | installation of electrical equipment and power generation equipment |  |
 | 108 | 安装连接电话中心的电子和数字装置 | installation of electronic and digital devices for connecting call centres |  |
-| 109 | 照明设备安装咨询服务 | installation consulting services for lighting equipment |  |
-| 110 | 视听设备安装咨询服务 | installation consulting services for audiovisual equipment |  |
+| 109 | 照明设备安装咨询服务 | consultancy on the installation of lighting equipment |  |
+| 110 | 视听设备安装咨询服务 | consultancy on the installation of audiovisual equipment |  |
 | 111 | 修理医疗器械 | repair of medical devices |  |
 | 112 | 安装照明设备 | installation of lighting equipment |  |
 | 113 | 修理照明设备 | repair of lighting equipment |  |
@@ -495,7 +509,7 @@ Building construction; repair; installation services.
 | 120 | 鼓粉盒的再填充 | refilling of toner cartridges | 370130 |
 | 121 | 饲料粉碎机修理或维护 | repair or maintenance of feed crushers |  |
 | 122 | 饲料混合机修理或维护 | repair or maintenance of feed mixers |  |
-| 123 | 轧饲料机修理或维护 | repair or maintenance of roller feeders |  |
+| 123 | 轧饲料机修理或维护 | repair or maintenance of feed rolling machines |  |
 | 124 | 玻璃器皿制造机器和设备的修理或维护 | repair or maintenance of glassware manufacturing machines and equipment |  |
 | 125 | 收割机械和器具的修理或维护 | repair or maintenance of harvesting machinery and tools |  |
 | 126 | 工业洗碗机的修理或维护 | repair or maintenance of industrial dishwashers |  |
@@ -510,14 +524,14 @@ Building construction; repair; installation services.
 | 135 | 包装机器和设备的修理或维护 | repair or maintenance of packaging machines and equipment |  |
 | 136 | 涂漆机器和设备的修理或维护 | repair or maintenance of painting machines and equipment |  |
 | 137 | 植物纤维加工机械和器具的修理或维护 | repair or maintenance of plant fiber processing machines and tools |  |
-| 138 | 配电或控电机器和设备的修理或维护 | repair or maintenance of power distribution or control equipment |  |
-| 139 | 生产橡胶制品用机器和设备的修理或维护 | repair or maintenance of machines and equipment for rubber product production |  |
+| 138 | 配电或控电机器和设备的修理或维护 | repair or maintenance of machinery and equipment for power distribution or control |  |
+| 139 | 生产橡胶制品用机器和设备的修理或维护 | repair or maintenance of machinery and equipment for manufacturing rubber goods |  |
 | 140 | 半导体制造机器和系统的修理或维护 | repair or maintenance of semiconductor manufacturing machines and systems |  |
 | 141 | 养蚕机器和器具的修理或维护 | repair or maintenance of sericulture machines and tools |  |
 | 142 | 金属加工用冲床的修理和维护 | repair and maintenance of metalworking punch presses |  |
 | 143 | 鼓风机的安装、维护和修理 | installation, maintenance, and repair of blowers |  |
 | 144 | 印刷机的安装、维护和修理 | installation, maintenance, and repair of printing presses |  |
-| 145 | 轧钢机的安装、维护和修理 | installation, maintenance, and repair of rolling mills |  |
+| 145 | 轧钢机的安装、维护和修理 | installation, maintenance and repair of steel rolling mills |  |
 | 146 | 路灯的安装、维护和修理 | installation, maintenance, and repair of street lamps |  |
 | 147 | 温度控制装置的安装、维护和修理 | installation, maintenance, and repair of temperature control devices |  |
 | 148 | 风速计的安装、维护和修理 | installation, maintenance, and repair of anemometers |  |
@@ -527,16 +541,16 @@ Building construction; repair; installation services.
 | 152 | 焊接机器和设备的维护 | maintenance of welding machines and equipment |  |
 | 153 | 印刷机墨辊的安装、维护和修理 | installation, maintenance, and repair of printing press ink rollers |  |
 | 154 | 干燥设备的安装 | installation of drying equipment |  |
-| 155 | 沼气洗涤设备的维护 | maintenance of biogas washing equipment |  |
-| 156 | 沼气洗涤设备的修理 | repair of biogas washing equipment |  |
-| 157 | 调色墨盒的再填充 | refilling of ink cartridges |  |
+| 155 | 沼气洗涤设备的维护 | maintenance of biogas scrubbing equipment |  |
+| 156 | 沼气洗涤设备的修理 | repair of biogas scrubbing equipment |  |
+| 157 | 调色墨盒的再填充 | refilling of toner cartridges |  |
 | 158 | 数据处理设备的安装 | installation of data processing equipment |  |
 | 159 | 安装除尘装置 | installation of dust removal devices |  |
 | 160 | 电子监控器的安装 | installation of electronic monitors |  |
 | 161 | 无线通信设备的修理 | repair of wireless communication equipment |  |
 | 162 | 医疗机器和设备的修理或维护 | repair or maintenance of medical machines and equipment |  |
 | 163 | 传送带修理或维护 | repair or maintenance of conveyor belts |  |
-| 164 | 运载工具用清洗装置的修理或维护 | repair or maintenance of cleaning devices for transportation vehicles |  |
+| 164 | 运载工具用清洗装置的修理或维护 | repair or maintenance of vehicle washing equipment |  |
 | 165 | 无线电设备修理 | repair of radio equipment |  |
 | 166 | 计算机硬件修理 | computer hardware repair |  |
 | 167 | 医疗器械和仪器的安装、维护和修理 | installation, maintenance, and repair of medical devices and instruments |  |
@@ -556,16 +570,16 @@ Building construction; repair; installation services.
 | 181 | 自动售货机的安装和修理 | installation and repair of vending machines |  |
 | 182 | 包含区块链技术的电信网络设备的安装 | installation of telecommunications network equipment incorporating blockchain technology |  |
 | 183 | 传真机修理 | fax machine repair |  |
-| 184 | 清除电子设备的干扰 | interference suppression in electrical apparatus | 370117 |
+| 184 | 清除电子设备的干扰 | interference suppression in electronic equipment | 370117 |
 | 185 | 发电机修理或维护 | repair or maintenance of generators |  |
 | 186 | 空调清洁服务 | air conditioning cleaning services |  |
 | 187 | 浴室设备的安装与修理 | installation and repair of bathroom equipment |  |
 | 188 | 计算机硬件安装、维护和修理 | installation, maintenance and repair of computer hardware | 370116 |
 | 189 | 建筑机器和设备的修理或维护 | repair or maintenance of construction machinery and equipment |  |
-| 190 | 灌溉设备的安装和修理 | irrigation devices installation and repair | 370053 |
+| 190 | 灌溉设备的安装和修理 | installation and repair of irrigation equipment | 370053 |
 | 191 | 计算机硬件维护 | computer hardware maintenance |  |
 | 192 | 医用磁共振成像（MRI）装置修理 | repair of medical magnetic resonance imaging (MRI) devices |  |
-| 193 | （洗下身用的）坐浴盆的修理 | repair of bidets (for washing the lower body) |  |
+| 193 | （洗下身用的）坐浴盆的修理 | repair of bidets |  |
 | 194 | 电信设备的安装、维护和维修 | installation, maintenance, and repair of telecommunications equipment |  |
 | 195 | 与计算机硬件的安装、维护和维修有关的咨询 | consultation related to the installation, maintenance, and repair of computer hardware |  |
 | 196 | 3D打印机的修理和维护 | repair and maintenance of 3D printers |  |
@@ -598,41 +612,44 @@ Building construction; repair; installation services.
 | 223 | 半导体制造机器清洁 | cleaning of semiconductor manufacturing machines |  |
 | 224 | 伐木机器清洁 | logging machinery cleaning |  |
 | 225 | 农业机器清洁 | agricultural machinery cleaning |  |
-| 226 | 抽水马桶的维护 | toilet maintenance |  |
+| 226 | 抽水马桶的维护 | maintenance of flush toilets |  |
 | 227 | 发电机的维护与修理 | generator maintenance and repair |  |
 | 228 | 土方机械清洁 | earthmoving machinery cleaning |  |
 | 229 | 照明设备清洁 | lighting equipment cleaning |  |
 | 230 | 医疗器械和仪器的清洁 | cleaning of medical devices and instruments |  |
 | 231 | 数字通信设备的维修和保养 | repair and maintenance of digital communication equipment |  |
 | 232 | 计算机服务器维修 | computer server repair |  |
+| 233 | 通过远程监控系统对空调设备进行维护 | maintenance of air conditioning installations via remote monitoring systems | 370188 |
 
 ### 3707 — 陆地机械车辆维修
+
+[Browse group 3707 and check cross-search notes](https://china-trademark.net/classification/3707.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 摩托车的保养和修理 | maintenance and repair of motorcycles |  |
 | 2 | 铁路车辆清洗 | railway vehicle cleaning |  |
 | 3 | 汽车引擎的修复 | repair of automobile engines | C370018 |
-| 4 | 自行车清洗 | bicycle cleaning |  |
+| 4 | 自行车清洗 | bicycle washing |  |
 | 5 | 提供自助洗车设施 | provision of self-service car washing facilities |  |
-| 6 | 运载工具（车辆）电池更换 | replacing the battery of a transportation vehicle (car) |  |
+| 6 | 运载工具（车辆）电池更换 | vehicle battery replacement |  |
 | 7 | 运载工具防锈处理服务 | anti-rust treatment for vehicles | 370082 |
 | 8 | 运载工具清洁服务 | vehicle cleaning | 370087 |
 | 9 | 铁路车辆的修理或维护 | repair or maintenance of railway vehicles |  |
-| 10 | 汽车加天然气服务 | natural gas refuelling services for motor vehicles | 370174 |
+| 10 | 汽车加天然气服务 | natural gas refuelling services for motor vehicles |  |
 | 11 | 电动运载工具充电站的预订 | reservation of charging stations for electric vehicles | 370176 |
 | 12 | 汽车车身调校 | tuning of bodies for automobiles | 370154 |
 | 13 | 铁路车辆清洁 | cleaning of railway vehicles |  |
 | 14 | 电动自行车保养服务 | electric bicycle maintenance services |  |
 | 15 | 电动运载工具电池更换服务 | electric vehicle battery swapping services | 370179 |
 | 16 | 电动自行车充电服务 | electric bicycle charging services |  |
-| 17 | 运载工具（车辆）防锈处理服务 | anti-rust treatment services for transportation vehicles (cars) |  |
-| 18 | 洗车设备出租 | car washing equipment for rent |  |
+| 17 | 运载工具（车辆）防锈处理服务 | rustproofing services for vehicles |  |
+| 18 | 洗车设备出租 | rental of car washing equipment |  |
 | 19 | 运载工具修理咨询 | vehicle repair consultation |  |
 | 20 | 运载工具电池充电服务 | vehicle battery charging | 370137 |
 | 21 | 运载工具加燃料服务 | fueling services for vehicles |  |
-| 22 | 摩托车清洗 | motorcycle cleaning |  |
-| 23 | 运载工具（车辆）加润滑油服务 | lubricant service for vehicles (transportation means) |  |
+| 22 | 摩托车清洗 | motorcycle washing |  |
+| 23 | 运载工具（车辆）加润滑油服务 | vehicle lubrication services |  |
 | 24 | 两轮机动车修理或维护 | repair or maintenance of two-wheeled motor vehicles |  |
 | 25 | 汽车内饰定制安装 | customized installation of car interiors |  |
 | 26 | 卡车修理 | truck repair |  |
@@ -640,10 +657,10 @@ Building construction; repair; installation services.
 | 28 | 叉车修理 | forklift repair |  |
 | 29 | 加油站设备的修理或维护 | repair or maintenance of gas station equipment |  |
 | 30 | 陆地车辆连接器的修理 | repair of land vehicle connectors |  |
-| 31 | 汽车表面整修 | car surface refurbishment |  |
+| 31 | 汽车表面整修 | automotive refinishing |  |
 | 32 | 运载工具（车辆）保养服务 | vehicle maintenance services |  |
 | 33 | 车辆加油站 | vehicle fueling stations | C370006 |
-| 34 | 运载工具修理咨询服务 | carrier repair consultation services |  |
+| 34 | 运载工具修理咨询服务 | vehicle repair consultancy services |  |
 | 35 | 车辆翻新服务 | vehicle refurbishment services |  |
 | 36 | 汽车保养 | car maintenance |  |
 | 37 | 自行车清洁 | bicycle cleaning |  |
@@ -651,8 +668,8 @@ Building construction; repair; installation services.
 | 39 | 陆地车辆保养和修理 | maintenance and repair of land vehicles |  |
 | 40 | 电动运载工具的修理和保养 | repair and maintenance of electric vehicles |  |
 | 41 | 电动代步车用电池充电器的出租 | rental of battery chargers for electric mobility scooters |  |
-| 42 | 电动汽车用便携式电池充电器的出租 | rental of portable battery chargers for electric vehicles |  |
-| 43 | 电动踏板摩托车用电池充电器的出租 | rental of battery chargers for electric scooter motorcycles |  |
+| 42 | 电动汽车用便携式电池充电器的出租 | rental of portable battery chargers for electric cars |  |
+| 43 | 电动踏板摩托车用电池充电器的出租 | rental of battery chargers for electric motor scooters |  |
 | 44 | 电动自行车用便携式电池充电器的出租 | rental of portable battery chargers for electric bicycles |  |
 | 45 | 汽车修理 | car repair |  |
 | 46 | 机动车辆加油服务 | motor vehicle refueling services |  |
@@ -660,46 +677,51 @@ Building construction; repair; installation services.
 | 48 | 运载工具加润滑油服务 | vehicle greasing | 370049 |
 | 49 | 汽车修理或保养 | car repair or maintenance |  |
 | 50 | 自行车修理 | bicycle repair |  |
-| 51 | 为汽车加注氢气燃料 | hydrogen fueling of vehicles |  |
+| 51 | 为汽车加注氢气燃料 | hydrogen refuelling of automobiles |  |
 | 52 | 运载工具保养和修理 | vehicle maintenance and repair |  |
 | 53 | 清洁运载工具 | cleaning of vehicles |  |
 | 54 | 运载工具的外部、内部和机械部件的定制安装（调校） | custom installation of exterior, interior and mechanical parts of vehicles [tuning] | 370155 |
-| 55 | 运载工具（车辆）清洗服务 | vehicle (car) cleaning service |  |
-| 56 | 运载工具（车辆）故障救援修理服务 | car (vehicle) breakdown rescue and repair services |  |
+| 55 | 运载工具（车辆）清洗服务 | vehicle washing services |  |
+| 56 | 运载工具（车辆）故障救援修理服务 | emergency breakdown repair services for vehicles |  |
 | 57 | 汽车马达和引擎的调校 | tuning of car motors and engines |  |
 | 58 | 汽车途中修理 | roadside repair of automobiles |  |
-| 59 | 运载工具美容护理 | vehicle beauty care |  |
+| 59 | 运载工具美容护理 | vehicle detailing |  |
 | 60 | 运载工具故障修理服务 | vehicle breakdown repair services | 370089 |
 | 61 | 运载工具电池更换服务 | vehicle battery replacement service |  |
-| 62 | 电动汽车保养和修理 | maintenance and repair of electric vehicles |  |
-| 63 | 电动汽车电池修理 | repair of electric vehicle batteries |  |
+| 62 | 电动汽车保养和修理 | maintenance and repair of electric cars |  |
+| 63 | 电动汽车电池修理 | repair of electric car batteries |  |
 | 64 | 摩托车清洁 | motorcycle cleaning |  |
-| 65 | 汽车美容护理 | automobile beauty care |  |
+| 65 | 汽车美容护理 | car detailing |  |
 | 66 | 电动车辆充电服务 | electric vehicle charging service |  |
 | 67 | 机动车保养和修理 | motor vehicle maintenance and repair |  |
-| 68 | 运载工具（车辆）上光服务 | car wash services on transportation vehicles (cars) |  |
+| 68 | 运载工具（车辆）上光服务 | vehicle polishing services |  |
 | 69 | 汽车清洗 | car washing |  |
 | 70 | 叉车保养和修理 | forklift maintenance and repair |  |
 | 71 | 无人叉车保养和修理 | maintenance and repair of unmanned forklifts |  |
 | 72 | 运载工具保养服务 | vehicle maintenance | 370085 |
-| 73 | 运载工具（车辆）清洁服务 | vehicle (car) cleaning service |  |
+| 73 | 运载工具（车辆）清洁服务 | vehicle cleaning services |  |
 | 74 | 电动运载工具充电服务 | charging of electric vehicles | 370151 |
 | 75 | 汽车维修 | car repair |  |
 | 76 | 车辆服务站（加油和保养） | vehicle service stations [refuelling and maintenance] | 370083 |
 | 77 | 为汽车车身装饰细花纹 | decorating car bodies with fine patterns |  |
-| 78 | 汽车机油更换服务 | automobile engine oil replacement service |  |
-| 79 | 上门提供汽车机油更换服务 | provision of car engine oil replacement services on-site |  |
+| 78 | 汽车机油更换服务 | car oil change services |  |
+| 79 | 上门提供汽车机油更换服务 | mobile oil change services for cars |  |
 | 80 | 汽车车身修理 | automobile body repair |  |
 | 81 | 清洗运载工具 | washing of vehicles |  |
-| 82 | 机动车辆加气服务 | motor vehicle refueling services |  |
+| 82 | 机动车辆加气服务 | refuelling motor vehicles with gaseous fuels |  |
 | 83 | 机动车辆充电服务 | motor vehicle charging services |  |
-| 84 | 汽车加润滑油服务 | car lubricant refueling service |  |
+| 84 | 汽车加润滑油服务 | car lubrication services |  |
 | 85 | 陆地车辆加油 | refueling of land vehicles |  |
-| 86 | 汽车保养和修理 | motor vehicle maintenance and repair | 370006 |
+| 86 | 汽车保养和修理 | car maintenance and repair |  |
 | 87 | 运载工具清洗服务 | vehicle washing | 370055 |
-| 88 | 运载工具修理服务 | carrier repair services |  |
+| 88 | 运载工具修理服务 | vehicle repair services |  |
+| 89 | 运载工具修理 | vehicle repair | 370006 |
+| 90 | 车辆用液化石油气（LPG）改装套件的安装 | installation of liquefied petroleum gas (LPG) conversion kits for vehicles | 370186 |
+| 91 | 运载工具加天然气服务 | refuelling vehicles with natural gas | 370174 |
 
 ### 3708 — 飞机维修
+
+[Browse group 3708 and check cross-search notes](https://china-trademark.net/classification/3708.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -716,21 +738,21 @@ Building construction; repair; installation services.
 | 11 | 航空器保养和修理服务 | aircraft maintenance and repair services |  |
 | 12 | 飞机加燃料服务 | aircraft refuelling service |  |
 | 13 | 航空器的修理和维护 | repair and maintenance of aircraft |  |
-| 14 | 飞机内外部清洁 | cleaning the interior and exterior of the aircraft |  |
+| 14 | 飞机内外部清洁 | cleaning of aircraft interiors and exteriors |  |
 | 15 | 提供关于航空业维修服务的信息 | provision of information about maintenance services in the aviation industry |  |
 | 16 | 电动运载工具的修理和保养 | repair and maintenance of electric vehicles |  |
-| 17 | 运载工具修理咨询服务 | carrier repair consultation services |  |
+| 17 | 运载工具修理咨询服务 | vehicle repair consultancy services |  |
 | 18 | 飞机风挡玻璃维修 | aircraft windshield repair |  |
-| 19 | 飞机机体维修 | aircraft body maintenance |  |
+| 19 | 飞机机体维修 | airframe maintenance and repair |  |
 | 20 | 运载工具加油 | refueling of vehicles |  |
 | 21 | 运载工具保养和修理 | vehicle maintenance and repair |  |
 | 22 | 运载工具加燃料服务 | fueling services for vehicles |  |
 | 23 | 清洗运载工具 | washing of vehicles |  |
 | 24 | 飞机保养与修理 | airplane maintenance and repair | 370008 |
-| 25 | 飞机维修 | aircraft maintenance |  |
+| 25 | 飞机维修 | aircraft repairs |  |
 | 26 | 清洁运载工具 | cleaning of vehicles |  |
 | 27 | 航空器加油服务 | aircraft refueling services |  |
-| 28 | 运载工具美容护理 | vehicle beauty care |  |
+| 28 | 运载工具美容护理 | vehicle detailing |  |
 | 29 | 无人机的修理和维护 | repair and maintenance of drones |  |
 | 30 | 运载工具清洗服务 | vehicle washing | 370055 |
 | 31 | 电动运载工具充电服务 | charging of electric vehicles | 370151 |
@@ -743,31 +765,35 @@ Building construction; repair; installation services.
 | 38 | 运载工具电池更换服务 | vehicle battery replacement service |  |
 | 39 | 运载工具加润滑油服务 | vehicle greasing | 370049 |
 | 40 | 运载工具电池充电服务 | vehicle battery charging | 370137 |
-| 41 | 运载工具修理服务 | carrier repair services |  |
+| 41 | 运载工具修理服务 | vehicle repair services |  |
 | 42 | 飞机除冰服务 | aircraft de-icing service |  |
+| 43 | 运载工具修理 | vehicle repair | 370006 |
+| 44 | 运载工具加天然气服务 | refuelling vehicles with natural gas | 370174 |
 
 ### 3709 — 造船服务
+
+[Browse group 3709 and check cross-search notes](https://china-trademark.net/classification/3709.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 运载工具的外部、内部和机械部件的定制安装（调校） | custom installation of exterior, interior and mechanical parts of vehicles [tuning] | 370155 |
-| 2 | 运载工具修理服务 | carrier repair services |  |
+| 2 | 运载工具修理服务 | vehicle repair services |  |
 | 3 | 建造定制的船舶 | building of customised ships |  |
 | 4 | 船舶清洁 | ship cleaning |  |
 | 5 | 电动运载工具充电站的预订 | reservation of charging stations for electric vehicles | 370176 |
 | 6 | 电动运载工具电池更换服务 | electric vehicle battery swapping services | 370179 |
 | 7 | 运载工具修理咨询 | vehicle repair consultation |  |
 | 8 | 船舶修理或维护 | ship repair or maintenance |  |
-| 9 | 运载工具修理咨询服务 | carrier repair consultation services |  |
+| 9 | 运载工具修理咨询服务 | vehicle repair consultancy services |  |
 | 10 | 运载工具加油 | refueling of vehicles |  |
 | 11 | 运载工具保养和修理 | vehicle maintenance and repair |  |
 | 12 | 运载工具加燃料服务 | fueling services for vehicles |  |
 | 13 | 清洗运载工具 | washing of vehicles |  |
-| 14 | 船舶清洗 | ship cleaning |  |
+| 14 | 船舶清洗 | ship washing |  |
 | 15 | 军舰建造服务 | naval shipbuilding services |  |
 | 16 | 清洁运载工具 | cleaning of vehicles |  |
 | 17 | 邮轮建造 | cruise ship construction |  |
-| 18 | 运载工具美容护理 | vehicle beauty care |  |
+| 18 | 运载工具美容护理 | vehicle detailing |  |
 | 19 | 运载工具清洗服务 | vehicle washing | 370055 |
 | 20 | 电动运载工具的修理和保养 | repair and maintenance of electric vehicles |  |
 | 21 | 电动运载工具充电服务 | charging of electric vehicles | 370151 |
@@ -781,14 +807,18 @@ Building construction; repair; installation services.
 | 29 | 运载工具加润滑油服务 | vehicle greasing | 370049 |
 | 30 | 运载工具电池充电服务 | vehicle battery charging | 370137 |
 | 31 | 船只建造 | shipbuilding | 370021 |
+| 32 | 运载工具加天然气服务 | refuelling vehicles with natural gas | 370174 |
+| 33 | 运载工具修理 | vehicle repair | 370006 |
 
 ### 3710 — 影视器材维修
+
+[Browse group 3710 and check cross-search notes](https://china-trademark.net/classification/3710.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 照相器材修理 | photographic apparatus repair | 370002 |
 | 2 | 照相机清洁 | camera cleaning |  |
-| 3 | 电影摄影机修理 | film camera repair |  |
+| 3 | 电影摄影机修理 | repair of motion picture cameras |  |
 | 4 | 修理照相机 | repair of cameras |  |
 | 5 | 照相机修理 | camera repair |  |
 | 6 | 电影放映机的修理和维护 | film projector repair and maintenance | 370046 |
@@ -796,6 +826,8 @@ Building construction; repair; installation services.
 | 8 | 电影放映机的修理或维护 | repair or maintenance of movie projectors |  |
 
 ### 3711 — 钟表修理
+
+[Browse group 3711 and check cross-search notes](https://china-trademark.net/classification/3711.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -810,17 +842,21 @@ Building construction; repair; installation services.
 
 ### 3712 — 保险装置的维修
 
+[Browse group 3712 and check cross-search notes](https://china-trademark.net/classification/3712.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 修锁服务 | lock repair service |  |
-| 2 | 保险柜的保养和修理 | safe maintenance and repair | 370027 |
+| 2 | 保险柜的保养和修理 | maintenance and repair of safes | 370027 |
 | 3 | 修保险箱 | repair of safes |  |
 | 4 | 保险库的保养和修理 | strong-room maintenance and repair | 370018 |
-| 5 | 保险柜的保养或修理 | maintenance or repair of the safe |  |
+| 5 | 保险柜的保养或修理 | maintenance or repair of safes |  |
 | 6 | 锁的安装、更换和修理 | installation, replacement, and repair of locks |  |
 | 7 | 修保险锁 | repair of security locks | 370125 |
 
 ### 3713 — 特殊处理服务
+
+[Browse group 3713 and check cross-search notes](https://china-trademark.net/classification/3713.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -830,30 +866,34 @@ Building construction; repair; installation services.
 
 ### 3714 — 轮胎维修服务
 
+[Browse group 3714 and check cross-search notes](https://china-trademark.net/classification/3714.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 轮胎养护服务 | tire maintenance services |  |
-| 2 | 轮胎动平衡服务 | tyre balancing | 370138 |
+| 2 | 轮胎动平衡服务 | dynamic tyre balancing | 370138 |
 | 3 | 橡胶轮胎修理 | repair of rubber tires |  |
 | 4 | 轮胎硫化处理（修理） | vulcanization of tyres [repair] | 370113 |
 | 5 | 轮胎的换位和平衡 | rotation and balancing of tires |  |
 | 6 | 橡胶轮胎修补 | repairing rubber tires | C370016 |
-| 7 | 汽车轮胎硫化处理（修理） | curing (repairing) of car tires |  |
+| 7 | 汽车轮胎硫化处理（修理） | vulcanization of car tyres [repair] |  |
 | 8 | 轮胎翻新 | retreading of tyres | 370077 |
 | 9 | 轮胎修理 | tire repair |  |
 
 ### 3715 — 家具的修复、保养
 
+[Browse group 3715 and check cross-search notes](https://china-trademark.net/classification/3715.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 橱柜表面翻新 | cabinet surface renovation |  |
+| 1 | 橱柜表面翻新 | cabinet refinishing |  |
 | 2 | 木工服务 | carpentry services | 370132 |
 | 3 | 橱柜安装 | cabinet installation |  |
 | 4 | 日式榻榻米的修理 | repair of Japanese-style tatami mats |  |
 | 5 | 充气家具维修 | repair of inflatable furniture |  |
 | 6 | 柜子修理 | cabinet repair |  |
 | 7 | 家具修复 | furniture restoration | 370060 |
-| 8 | 榻榻米垫的修理 | repairing a tatami mat |  |
+| 8 | 榻榻米垫的修理 | repair of tatami mats |  |
 | 9 | 家具的安装 | installation of furniture |  |
 | 10 | 家具保养 | furniture maintenance | 370001 |
 | 11 | 木工 | carpentry |  |
@@ -865,9 +905,11 @@ Building construction; repair; installation services.
 | 17 | 家具上光 | furniture polishing |  |
 | 18 | 家具清洁 | furniture cleaning |  |
 | 19 | 厨房家具的安装、维护和修理 | installation, maintenance, and repair of kitchen furniture |  |
-| 20 | 储物柜安装 | cabinet installation |  |
+| 20 | 储物柜安装 | installation of storage cabinets |  |
 
 ### 3716 — 衣服、皮革的修补、保护、洗涤服务
+
+[Browse group 3716 and check cross-search notes](https://china-trademark.net/classification/3716.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -876,52 +918,55 @@ Building construction; repair; installation services.
 | 3 | 干洗 | dry cleaning | 370103 |
 | 4 | 地毯清洗 | carpet cleaning |  |
 | 5 | 皮毛保养、清洁和修补 | fur care, cleaning and repair | 370048 |
-| 6 | 服装织补 | clothes mending |  |
-| 7 | 衣物洗涤 | clothing washing |  |
+| 6 | 服装织补 | darning of clothing |  |
+| 7 | 衣物洗涤 | washing of clothes |  |
 | 8 | 帽子修复 | hat repair |  |
 | 9 | 布料熨烫 | ironing fabric |  |
 | 10 | 织物洗涤 | fabric washing |  |
 | 11 | 纺织品熨烫 | ironing textiles |  |
-| 12 | 洗烫衣服 | laundering | 370010 |
+| 12 | 洗烫衣服 | washing and ironing of clothes | 370010 |
 | 13 | 织物熨烫 | ironing fabrics |  |
 | 14 | 熨烫衣服 | ironing clothes |  |
 | 15 | 洗衣机出租 | rental of laundry washing machines | 370135 |
 | 16 | 修补衣服 | clothing repair | 370032 |
-| 17 | 干衣机出租 | dryer rental |  |
-| 18 | 服装修补 | clothing repair and alteration |  |
+| 17 | 干衣机出租 | rental of clothes dryers |  |
+| 18 | 服装修补 | mending of garments |  |
 | 19 | 棒球手套的重新系带 | re-lacing of baseball gloves |  |
 | 20 | 清洗衣服 | cleaning of clothing | 370050 |
 | 21 | 衣物熨烫 | clothes ironing |  |
-| 22 | 衣物甩干机出租 | clothes dryer for rent |  |
+| 22 | 衣物甩干机出租 | rental of spin dryers for clothes |  |
 | 23 | 包或袋的修理 | repair of bags or pouches |  |
 | 24 | 修补帽子 | repair of hats |  |
 | 25 | 熨衣服 | pressing of clothing | 370062 |
-| 26 | 亚麻制品熨烫 | linen ironing | 370079 |
-| 27 | 清洗亚麻制品 | washing of linen | 370056 |
+| 26 | 亚麻制品熨烫 | linen ironing |  |
+| 27 | 清洗亚麻制品 | washing of linen |  |
 | 28 | 清洗尿布 | diaper cleaning | 370102 |
 | 29 | 皮革保养、清洁和修补 | leather care, cleaning and repair | 370034 |
 | 30 | 服装翻新 | renovation of clothing | 370022 |
 | 31 | 提供清洗和烘干衣物的设备 | provision of equipment for washing and drying clothes |  |
-| 32 | 电干衣机出租 | electric clothes dryer for rent |  |
-| 33 | 洗衣设备出租 | clothing washing equipment for rent |  |
+| 32 | 电干衣机出租 | rental of electric clothes dryers |  |
+| 33 | 洗衣设备出租 | rental of laundry equipment |  |
 | 34 | 地毯除臭服务 | carpet deodorizing service |  |
 | 35 | 洗衣店服务 | laundry service |  |
 | 36 | 提供洗衣设施 | provision of laundry facilities |  |
-| 37 | 纺织品洗烫 | clothing washing and ironing |  |
+| 37 | 纺织品洗烫 | washing and ironing of textiles |  |
 | 38 | 提供自助洗衣设施 | provision of self-service laundry facilities |  |
-| 39 | 地毯修复 | carpet repair |  |
+| 39 | 地毯修复 | carpet restoration |  |
+| 40 | 熨烫服务 | ironing services | 370079 |
 
 ### 3717 — 灭虫，消毒服务
 
+[Browse group 3717 and check cross-search notes](https://china-trademark.net/classification/3717.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 外科器械的消毒 | disinfecting of surgical instruments | 370167 |
+| 1 | 外科器械的消毒 | disinfection of surgical instruments | 370167 |
 | 2 | 医疗器械用消毒设备的出租 | rental of sterilizers for medical instruments | 370169 |
 | 3 | 虫害防治熏蒸（非农业、非园艺、非林业目的） | fumigation for pest control, other than for agriculture, horticulture and forestry | 370177 |
 | 4 | 窗帘除臭 | deodorizing curtains |  |
 | 5 | 为霉菌污染修复进行表面清洁 | cleaning of surfaces for mould remediation | 370181 |
 | 6 | 净水器的消毒与清洗 | disinfection and cleaning of water purifiers |  |
-| 7 | 室内装潢除臭 | odor removal in interior decoration |  |
+| 7 | 室内装潢除臭 | deodorizing of interior furnishings |  |
 | 8 | 医疗器械的杀菌 | sterilization of medical instruments | 370141 |
 | 9 | 虫害防治服务（非农业、非水产养殖业、非园艺、非林业目的） | pest control services, other than for agriculture, aquaculture, horticulture and forestry | 370143 |
 | 10 | 灭害虫（非农业、非水产养殖业、非园艺、非林业目的） | vermin exterminating, other than for agriculture, aquaculture, horticulture and forestry | 370091 |
@@ -932,23 +977,25 @@ Building construction; repair; installation services.
 | 15 | 个人防护装备的杀菌服务 | disinfection service for personal protective equipment |  |
 | 16 | 对房屋内表面进行消毒，以减少病毒和微生物的传播 | disinfection of interior household surfaces to reduce spread of viruses and microorganisms |  |
 | 17 | 住宅虫害防治 | residential pest control |  |
-| 18 | 电话听筒消毒 | disinfecting the telephone receiver |  |
-| 19 | 从住宅和商业建筑物驱赶鸟类 | drive away birds from residential and commercial buildings |  |
-| 20 | 建筑物熏蒸杀虫处理 | fumigation and insecticide treatment of buildings |  |
-| 21 | 灭害虫（非农业、非水产养殖业、非林业、非园艺目的） | pest control (for non-agricultural, non-aquaculture, non-forestry, and non-horticultural purposes) |  |
+| 18 | 电话听筒消毒 | disinfection of telephone receivers |  |
+| 19 | 从住宅和商业建筑物驱赶鸟类 | bird deterrence services for residential and commercial buildings |  |
+| 20 | 建筑物熏蒸杀虫处理 | fumigation of buildings for insect control |  |
+| 21 | 灭害虫（非农业、非水产养殖业、非林业、非园艺目的） | vermin extermination, other than for agriculture, aquaculture, forestry and horticulture |  |
 | 22 | 餐具消毒 | disinfecting tableware |  |
 | 23 | 外科设备消毒 | disinfection of surgical equipment | C370014 |
 | 24 | 为商业建筑喷洒杀虫剂 | spraying insecticide on commercial buildings |  |
-| 25 | 为居民房屋喷洒杀虫剂 | spraying insecticide on residents' houses |  |
-| 26 | 为商业建筑灭虫 | pest control in commercial buildings |  |
+| 25 | 为居民房屋喷洒杀虫剂 | insecticide spraying for residential buildings |  |
+| 26 | 为商业建筑灭虫 | insect extermination in commercial buildings |  |
 | 27 | 建筑物内部表面消毒 | disinfection of interior building surfaces |  |
-| 28 | 邮件辐照灭菌服务 | mail irradiation sterilization service |  |
-| 29 | 灭鼠（非农业、非园艺、非林业目的） | rat extermination (for non-agricultural, non-horticultural, and non-forestry purposes) | C370017 |
+| 28 | 邮件辐照灭菌服务 | sterilization of mail by irradiation |  |
+| 29 | 灭鼠（非农业、非园艺、非林业目的） | rodent extermination, other than for agriculture, horticulture and forestry | C370017 |
 | 30 | 消毒 | disinfecting | 370038 |
-| 31 | 消毒剂的静电式喷雾 | electrostatic spray of disinfectant |  |
+| 31 | 消毒剂的静电式喷雾 | electrostatic spraying of disinfectants |  |
 | 32 | 建筑物内部表面的消毒 | disinfection of the interior surfaces of buildings |  |
 
 ### 3718 — 单一服务
+
+[Browse group 3718 and check cross-search notes](https://china-trademark.net/classification/3718.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -960,13 +1007,13 @@ Building construction; repair; installation services.
 | 6 | 报警器的修理 | repair of alarm systems |  |
 | 7 | 手机电池充电服务 | mobile telephone battery charging services | 370153 |
 | 8 | 磨剪刀 | sharpening of scissors |  |
-| 9 | 气筒或泵的修理 | pump repair | 370073 |
+| 9 | 气筒或泵的修理 | repair of air pumps or other pumps | 370073 |
 | 10 | 乐器调音 | tuning of musical instruments | 370139 |
 | 11 | 艺术品修复 | restoration of works of art | 370126 |
 | 12 | 手机维修服务 | mobile phone repair services |  |
 | 13 | 失聪者用助听器的修理和维护 | hearing aid repair and maintenance for the deaf |  |
 | 14 | 灭火器再充装服务 | fire extinguisher refilling services |  |
-| 15 | 浴缸清洁 | bathroom cleaning |  |
+| 15 | 浴缸清洁 | bathtub cleaning |  |
 | 16 | 擦鞋服务 | shoe-shining service |  |
 | 17 | 乐器调音服务 | musical instrument tuning service |  |
 | 18 | 火警器的安装与维修 | installation and maintenance of fire alarms |  |
@@ -977,7 +1024,7 @@ Building construction; repair; installation services.
 | 23 | 电气配线的安装 | electrical wiring installation |  |
 | 24 | 手机维修 | mobile phone repair |  |
 | 25 | 古籍修复服务 | ancient book restoration services |  |
-| 26 | 书法作品修复服务 | calligraphy works restoration services |  |
+| 26 | 书法作品修复服务 | restoration of works of calligraphy |  |
 | 27 | 绘画作品修复服务 | painting restoration services |  |
 | 28 | 显微镜的保养和修理 | microscope maintenance and repair |  |
 | 29 | 泵的修理或保养 | repair or maintenance of pumps |  |
@@ -995,11 +1042,11 @@ Building construction; repair; installation services.
 | 41 | 工业用洗碗机租赁 | industrial dishwasher rental |  |
 | 42 | 首饰维修 | jewelry repair |  |
 | 43 | 行李箱维修 | luggage repair |  |
-| 44 | 电动汽车用便携式电池充电器的出租 | rental of portable battery chargers for electric vehicles |  |
+| 44 | 电动汽车用便携式电池充电器的出租 | rental of portable battery chargers for electric cars |  |
 | 45 | 化粪池清理 | septic tank cleaning |  |
 | 46 | 储罐的清洗 | tank cleaning |  |
 | 47 | 乐器修理或维护 | musical instrument repair or maintenance |  |
-| 48 | 滑雪板调试服务 | ski board tuning services |  |
+| 48 | 滑雪板调试服务 | ski tuning services |  |
 | 49 | 入侵报警器的维护 | intrusion alarm maintenance |  |
 | 50 | 水族池的维护 | aquarium maintenance |  |
 | 51 | 珠宝首饰重镶 | jewelry re-mounting |  |
@@ -1011,9 +1058,9 @@ Building construction; repair; installation services.
 | 57 | 电梯安装和修理 | installation and repair of elevators |  |
 | 58 | 工业吸尘器出租 | rental of industrial vacuum cleaners |  |
 | 59 | 钢笔修理服务 | repair of fountain pens |  |
-| 60 | 地毯清洁机出租 | carpet cleaning machines for rent |  |
+| 60 | 地毯清洁机出租 | rental of carpet cleaning machines |  |
 | 61 | 安装避雷针 | installation of lightning conductors |  |
-| 62 | 自动扶梯清洁服务 | elevator cleaning service |  |
+| 62 | 自动扶梯清洁服务 | escalator cleaning services |  |
 | 63 | 通过远程监控系统对客运电梯进行保养 | maintenance of passenger lifts by remote monitoring systems |  |
 | 64 | 客运电梯的安装和修理 | installation and repair of passenger elevators |  |
 | 65 | 行李箱修理 | luggage repair |  |
@@ -1030,7 +1077,7 @@ Building construction; repair; installation services.
 | 76 | 烘干机通风口清洁服务 | dryer vent cleaning service |  |
 | 77 | 娱乐设施的安装与修理 | installation and repair of entertainment facilities |  |
 | 78 | 通过远程监控系统对电梯（升降机）进行保养 | elevator (lift) maintenance via remote monitoring systems |  |
-| 79 | 便携式充电器出租 | rental of portable power chargers | 370160 |
+| 79 | 便携式充电器出租 | rental of portable chargers | 370160 |
 | 80 | 电池充电器出租 | rental of battery chargers | 370165 |
 | 81 | 珠宝首饰修理 | repair of jewelry |  |
 | 82 | 修鞋 | shoe repair |  |
@@ -1038,18 +1085,18 @@ Building construction; repair; installation services.
 | 84 | 工艺美术品修复 | arts and crafts restoration |  |
 | 85 | 书籍修复服务 | book restoration services |  |
 | 86 | 钢琴修理 | piano repair |  |
-| 87 | 智能电话的修理和维护 | smart phone repair and maintenance |  |
+| 87 | 智能电话的修理和维护 | smartphone repair and maintenance |  |
 | 88 | 娱乐体育设备的安装和修理 | installation and repair of entertainment and sports equipment | C370011 |
 | 89 | 电话线安装 | telephone line installation |  |
 | 90 | 电话修理 | telephone repair |  |
 | 91 | 鞋的保养和修理 | shoe maintenance and repair | 370025 |
 | 92 | 雨伞修理 | umbrella repair | 370065 |
-| 93 | 防火器材安装顾问服务 | fire-fighting equipment installation advisory services |  |
+| 93 | 防火器材安装顾问服务 | consultancy on the installation of fire protection equipment |  |
 | 94 | 客梯安装顾问服务 | passenger elevator installation advisory services |  |
 | 95 | 电梯安装 | elevator installation |  |
 | 96 | 火警器的安装与修理 | fire alarm installation and repair | 370015 |
 | 97 | 电梯修理 | elevator repair |  |
-| 98 | 电动踏板摩托车用电池充电器的出租 | rental of battery chargers for electric scooter motorcycles |  |
+| 98 | 电动踏板摩托车用电池充电器的出租 | rental of battery chargers for electric motor scooters |  |
 | 99 | 电动自行车用便携式电池充电器的出租 | rental of portable battery chargers for electric bicycles |  |
 | 100 | 人工造雪 | artificial snow-making services | 370123 |
 | 101 | 畸齿矫正仪器的修理 | repair of orthodontic appliances | 370178 |
@@ -1068,9 +1115,9 @@ Building construction; repair; installation services.
 | 114 | 墓碑石像安装 | installation of tombstone monuments (stone carvings) |  |
 | 115 | 玩具的保养 | maintenance of toys |  |
 | 116 | 玩偶的保养 | maintenance of dolls |  |
-| 117 | 草坪修剪机的维修 | maintenance of lawn mowers |  |
+| 117 | 草坪修剪机的维修 | repair of lawn mowers |  |
 | 118 | 太阳镜修理 | repair of sunglasses |  |
-| 119 | 阳伞修理 | umbrella repair |  |
+| 119 | 阳伞修理 | parasol repair |  |
 | 120 | 窗用遮帘的安装和修理 | window curtain installation and repair |  |
 | 121 | 小提琴调音 | violin tuning |  |
 | 122 | 电话装置的修理或维护 | telephone device repair or maintenance |  |
@@ -1079,7 +1126,7 @@ Building construction; repair; installation services.
 | 125 | 擦鞋 | shoe shining |  |
 | 126 | 窗帘的修理 | curtain repair |  |
 | 127 | 电话安装和修理 | telephone installation and repair | 370084 |
-| 128 | 滑雪板的保养和修理 | ski board maintenance and repair |  |
+| 128 | 滑雪板的保养和修理 | maintenance and repair of skis |  |
 | 129 | 啤酒桶清洗服务 | beer keg cleaning services |  |
 | 130 | 手机用电池充电器的出租 | mobile phone battery charger rental |  |
 | 131 | 数码照相机用电池充电器的出租 | digital camera battery charger rental |  |
@@ -1090,6 +1137,7 @@ Building construction; repair; installation services.
 | 136 | 泵的修理和保养 | pump repair and maintenance |  |
 | 137 | 乐器修复 | restoration of musical instruments | 370127 |
 | 138 | 珠宝首饰保养 | jewelry maintenance |  |
+| 139 | 玻璃纤维表面的翻新 | refinishing of fibreglass surfaces | 370187 |
 
 ---
 
@@ -1097,4 +1145,4 @@ Building construction; repair; installation services.
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*Snapshot synced 18 November 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

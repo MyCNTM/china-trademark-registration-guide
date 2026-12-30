@@ -1,12 +1,12 @@
-# Class 14 — Jewelry / 珠宝钟表
+# Class 14 — 珠宝钟表 / Jewellery and watches
 
 [← Class 13](class-13-firearms.md) · [All 45 classes](README.md) · [Class 15 →](class-15-musical-instruments.md) · [Search in Class 14](search.md?class=14)
 
-> **Nice Classification, Class 14** — 5 similar groups (类似群) and **317 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 14** — 5 similar groups (类似群) and **315 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
-| **珠宝钟表** | **Jewelry** |
+| **珠宝钟表** | **Jewellery and watches** |
 
 **Class heading (中文)**
 
@@ -24,7 +24,7 @@ Precious metals and their alloys and goods in precious metals or coated therewit
 |---|---|---|
 | 1401 | 贵重金属及其合金 | 29 |
 | 1402 | 贵重金属盒 | 18 |
-| 1403 | 珠宝，首饰，宝石及贵重金属制纪念品 | 185 |
+| 1403 | 珠宝，首饰，宝石及贵重金属制纪念品 | 183 |
 | 1404 | 钟，表，计时器及其零部件 | 84 |
 | 1405 | 类似群 1405 | 1 |
 
@@ -32,9 +32,11 @@ Precious metals and their alloys and goods in precious metals or coated therewit
 
 ### 1401 — 贵重金属及其合金
 
+[Browse group 1401 and check cross-search notes](https://china-trademark.net/classification/1401.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 未加工的金或金箔 | gold, unwrought or beaten | 140063 |
+| 1 | 未加工的金或金箔 | unwrought gold or gold leaf | 140063 |
 | 2 | 铑 | rhodium | 140083 |
 | 3 | 钌 | ruthenium | 140085 |
 | 4 | 铱 | iridium | 140045 |
@@ -47,7 +49,7 @@ Precious metals and their alloys and goods in precious metals or coated therewit
 | 11 | 锇 | osmium | 140066 |
 | 12 | 铂锭 | platinum ingots |  |
 | 13 | 未加工或半加工黄金 | unprocessed or semi-processed gold |  |
-| 14 | 未加工、未打造的银 | silver, unwrought or beaten | 140163 |
+| 14 | 未加工、未打造的银 | unprocessed, unwrought silver | 140163 |
 | 15 | 金条 | gold bars |  |
 | 16 | 贵金属合金 | alloys of precious metal | 140104 |
 | 17 | 铂（金属） | platinum [metal] | 140075 |
@@ -66,14 +68,16 @@ Precious metals and their alloys and goods in precious metals or coated therewit
 
 ### 1402 — 贵重金属盒
 
+[Browse group 1402 and check cross-search notes](https://china-trademark.net/classification/1402.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 贵金属制盒 | boxes of precious metal | 140113 |
 | 2 | 首饰盒 | jewellery boxes | 140166 |
-| 3 | 首饰专用袋 | jewelry-specific bags |  |
+| 3 | 首饰专用袋 | bags specially adapted for jewellery |  |
 | 4 | 木制珠宝盒 | wooden jewelry box |  |
 | 5 | 存储用首饰包 | jewelry storage bags |  |
-| 6 | 旅行用首饰收纳卷包 | travel jewelry storage roll bag |  |
+| 6 | 旅行用首饰收纳卷包 | travel jewellery rolls |  |
 | 7 | 非贵金属制首饰盒 | non-precious metal jewelry boxes |  |
 | 8 | 贵金属制小首饰盒 | small jewelry box made of precious metals |  |
 | 9 | 皮革制首饰盒 | leather jewelry box |  |
@@ -84,20 +88,22 @@ Precious metals and their alloys and goods in precious metals or coated therewit
 | 14 | 贵金属制装饰盒 | decorative boxes made of precious metals |  |
 | 15 | 首饰收纳盒 | jewelry storage box |  |
 | 16 | 贵金属制首饰盒 | jewelry boxes made of precious metals |  |
-| 17 | 宝石用礼品盒 | jewelry gift box |  |
-| 18 | 音乐首饰盒 | music jewelry box |  |
+| 17 | 宝石用礼品盒 | gift boxes for gemstones |  |
+| 18 | 音乐首饰盒 | musical jewellery boxes |  |
 
 ### 1403 — 珠宝，首饰，宝石及贵重金属制纪念品
 
+[Browse group 1403 and check cross-search notes](https://china-trademark.net/classification/1403.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 钥匙链（带小饰物或短链饰物的扣环） | key rings [split rings with trinket or decorative fob] | 140162 |
-| 2 | 耳坠 | earrings |  |
-| 3 | 宝石 | precious stones | 140074 |
+| 1 | 钥匙链（带小饰物或短链饰物的扣环） | key chains [split rings with trinkets or decorative fobs] | 140162 |
+| 2 | 耳坠 | drop earrings |  |
+| 3 | 宝石 | gemstones | 140074 |
 | 4 | 钥匙用挂绳 | lanyards for keys | 140186 |
 | 5 | 橄榄石 | olivine |  |
 | 6 | 伸缩式钥匙圈 | retractable key rings | 140181 |
-| 7 | 伸缩式钥匙链 | retractable key rings | 140181 |
+| 7 | 伸缩式钥匙链 | retractable key chains | 140181 |
 | 8 | 帽子用装饰针 | decorative pins for hats |  |
 | 9 | 铜制代币 | copper tokens | 140049 |
 | 10 | 贵金属制丝线（首饰） | threads of precious metal [jewellery] | 140040 |
@@ -109,9 +115,9 @@ Precious metals and their alloys and goods in precious metals or coated therewit
 | 16 | 金红石（宝石） | rutile (gemstone) | C140001 |
 | 17 | 贵金属制雕像纪念杯 | commemorative statuary cups of precious metal | 140183 |
 | 18 | 别针（首饰） | pins [jewellery] | 140150 |
-| 19 | 人造珠宝 | paste jewellery | 140097 |
+| 19 | 人造珠宝 | imitation jewellery | 140097 |
 | 20 | 领带饰针 | tie pins | 140151 |
-| 21 | 勋章 | medal |  |
+| 21 | 勋章 | medals of honour |  |
 | 22 | 人造琥珀制珍珠（压制的琥珀） | pearls made of ambroid [pressed amber] | 140005 |
 | 23 | 环状耳环 | hoop earrings |  |
 | 24 | 贵重宝石 | precious stones |  |
@@ -120,23 +126,23 @@ Precious metals and their alloys and goods in precious metals or coated therewit
 | 27 | 绿宝石 | emerald |  |
 | 28 | 首饰链 | jewelry chain |  |
 | 29 | 人工养殖的珍珠 | cultured pearls |  |
-| 30 | 培育宝石 | cultured gemstones |  |
-| 31 | 制首饰用弧面宝石 | arc-faced gemstones for making jewelry |  |
-| 32 | 贵金属制雕塑纪念杯 | commemorative cup made from precious metals |  |
+| 30 | 培育宝石 | lab-grown gemstones |  |
+| 31 | 制首饰用弧面宝石 | cabochons for making jewellery |  |
+| 32 | 贵金属制雕塑纪念杯 | sculptural commemorative cups of precious metal |  |
 | 33 | 贵金属奖杯 | precious metal trophy |  |
 | 34 | 瓷制袖扣 | porcelain cufflinks |  |
 | 35 | 玉髓（宝石） | chalcedony (gemstone) |  |
 | 36 | 景泰蓝工艺品 | cloisonné craftworks | C140010 |
-| 37 | 玉雕艺术品 | jade carving artworks | C140004 |
+| 37 | 玉雕艺术品 | carved jade works of art | C140004 |
 | 38 | 碧玺 | tourmaline |  |
 | 39 | 塑料手镯（首饰） | plastic bracelets (jewelry) |  |
 | 40 | 贵金属制装饰钥匙圈 | decorative key rings made of precious metals |  |
 | 41 | 贵金属制钥匙链 | keychain made of precious metals |  |
-| 42 | 贵金属制袖扣 | silver cufflinks made from precious metals |  |
+| 42 | 贵金属制袖扣 | cufflinks of precious metal |  |
 | 43 | 贵金属制领带饰针 | tie pin made of precious metals |  |
 | 44 | 镀贵金属的首饰 | jewelry plated with precious metals |  |
-| 45 | 贵金属制钥匙圈（小饰物或短链饰物） | key ring made of precious metals (a small ornament or a short chain pendant) |  |
-| 46 | 贵金属制半身塑像 | half-length statue made of precious metals |  |
+| 45 | 贵金属制钥匙圈（小饰物或短链饰物） | key rings of precious metal with trinkets or decorative fobs |  |
+| 46 | 贵金属制半身塑像 | busts made of precious metal |  |
 | 47 | 贵金属及其合金制塑像 | statues made from precious metals and their alloys |  |
 | 48 | 贵金属及其合金制小塑像 | small statues made from precious metals and their alloys |  |
 | 49 | 手镯用贵金属链 | precious metal chains for bracelets |  |
@@ -146,23 +152,23 @@ Precious metals and their alloys and goods in precious metals or coated therewit
 | 53 | 贵金属制领口徽章 | lapel badge made of precious metals |  |
 | 54 | 镀贵金属的奖章 | medal plated with precious metals |  |
 | 55 | 首饰用贵金属制或镀有贵金属的小饰物 | small ornaments of precious metal or plated with precious metal for jewelry |  |
-| 56 | 缠丝玛瑙 | corded agate |  |
+| 56 | 缠丝玛瑙 | banded agate |  |
 | 57 | 景泰蓝首饰 | cloisonné jewellery | 140165 |
-| 58 | 墨玉饰品 | ornaments of jet | 140047 |
+| 58 | 墨玉饰品 | ornaments of black jade | 140047 |
 | 59 | 服装用贵金属制缝制标签 | sew-on tags of precious metal for clothing | 140185 |
 | 60 | 激光宝石 | laser gemstones | C140005 |
 | 61 | 奖牌 | medal |  |
 | 62 | 作为珠宝的玛瑙 | agate, as a type of jewelry |  |
 | 63 | 未加工玛瑙 | unprocessed agate |  |
-| 64 | 未加工缠丝玛瑙 | unprocessed filamented agate |  |
+| 64 | 未加工缠丝玛瑙 | unworked banded agate |  |
 | 65 | 使穿孔式耳环变为夹耳式耳环的首饰夹 | jewellery clips for converting pierced earrings into clip-on earrings |  |
 | 66 | 贵金属制珠宝首饰 | jewelry made from precious metals |  |
 | 67 | 坦桑石（宝石） | tanzanite (gemstone) |  |
 | 68 | 夹耳式耳环 | clip-on earrings |  |
-| 69 | 贵橄榄石 | olivine [gems] | 140062 |
+| 69 | 贵橄榄石 | peridot | 140062 |
 | 70 | 赞珠 | misbaha [prayer beads] | 140175 |
 | 71 | 绣花纺织品制手镯（首饰） | bracelets made of embroidered textile [jewellery] | 140176 |
-| 72 | 钥匙链用小饰物 | charms for key rings | 140177 |
+| 72 | 钥匙链用小饰物 | charms for key chains | 140177 |
 | 73 | 念珠 | rosaries | 140178 |
 | 74 | 首饰用小饰物 | jewellery charms | 140018 |
 | 75 | 帽子用首饰 | hat jewellery | 140117 |
@@ -173,7 +179,7 @@ Precious metals and their alloys and goods in precious metals or coated therewit
 | 80 | 丝巾扣（首饰） | silk scarf buckles (jewelry) |  |
 | 81 | 手镯（首饰） | bracelets [jewellery] | 140015 |
 | 82 | 耳环 | earrings | 140118 |
-| 83 | 纪念奖章 | memorial medals |  |
+| 83 | 纪念奖章 | commemorative medals |  |
 | 84 | 经雕琢的宝石 | carved gemstones |  |
 | 85 | 贵金属制耳环 | earrings made of precious metals |  |
 | 86 | 制首饰用珠子 | beads for making jewellery | 140167 |
@@ -184,100 +190,100 @@ Precious metals and their alloys and goods in precious metals or coated therewit
 | 91 | 红宝石 | rubies |  |
 | 92 | 王冠（首饰） | crowns (jewelry) |  |
 | 93 | 景泰蓝饰针 | cloisonné pins |  |
-| 94 | 硬币（收藏品） | coins (collectibles) |  |
-| 95 | 头戴王冠状首饰 | crown-shaped headwear jewelry |  |
-| 96 | 帽用饰针（首饰） | jewellery hat pins | 140182 |
-| 97 | 人造宝石（培育钻石制） | artificial gemstones made from lab-grown diamonds |  |
-| 98 | 贵金属制徽章 | badges of precious metal | 140152 |
-| 99 | 儿童首饰 | children's jewelry |  |
-| 100 | 尖晶石（宝石） | spinel [precious stones] | 140095 |
-| 101 | 钥匙链（小饰物或短链饰物） | key chains (small ornaments or short chain ornaments) |  |
-| 102 | 手链 | bracelets |  |
-| 103 | 手串 | bracelets |  |
-| 104 | 玉（珠宝） | jade (jewelry) |  |
-| 105 | 头戴首饰 | headwear jewelry |  |
-| 106 | 指环（小饰物） | rings (small ornaments) |  |
-| 107 | 金刚石（未加工的） | diamonds (unprocessed) |  |
-| 108 | 作为首饰用的钥匙链（小饰物或短链饰物） | key chains for use as jewelry (small ornaments or short chain ornaments) |  |
-| 109 | 装饰别针（首饰） | decorative pins (jewelry) |  |
-| 110 | 衣领饰针（首饰） | collar pins (jewelry) |  |
-| 111 | 瓷质袖扣 | porcelain cufflinks |  |
-| 112 | 金丝珠宝 | golden jewelry |  |
-| 113 | 衣领装饰徽章 | collar decoration badges |  |
-| 114 | 女士首饰 | women's jewelry |  |
-| 115 | 珠宝首饰（包括仿真珠宝首饰和塑料首饰） | jewelry (including imitation jewelry and plastic jewelry) |  |
-| 116 | 纪念币 | commemorative coin |  |
-| 117 | 领带夹 | tie clips | 140033 |
-| 118 | 人造珍珠 | artificial pearls |  |
-| 119 | 护身符（首饰） | amulets [jewellery] | 140006 |
-| 120 | 夹式耳环 | clip-on earrings |  |
-| 121 | 珠宝首饰 | jewellery | 140050 |
-| 122 | 蛋白石 | opals |  |
-| 123 | 链（首饰） | chains [jewellery] | 140024 |
-| 124 | 水晶首饰 | crystal jewelry |  |
-| 125 | 银制小雕像 | silver figurines |  |
-| 126 | 钥匙圈用小饰物 | charms for key rings | 140177 |
-| 127 | 金刚石 | diamonds | 140035 |
-| 128 | 耳钉 | stud earrings |  |
-| 129 | 戒指（首饰） | rings [jewellery] | 140107 |
-| 130 | 玛瑙 | agates | 140001 |
-| 131 | 铜纪念币 | copper commemorative coins |  |
-| 132 | 珠宝 | jewelry |  |
-| 133 | 人造金刚石 | artificial diamonds | C140002 |
-| 134 | 戒指 | rings |  |
-| 135 | 胸针（首饰） | brooches [jewellery] | 140019 |
-| 136 | 饰针（首饰） | ornamental pins | 140069 |
-| 137 | 弧面宝石 | cabochons | 140171 |
-| 138 | 木制手串 | wooden bracelets |  |
-| 139 | 贴颈短项链 | necklaces with clips |  |
-| 140 | 围领式项链 | collar-style necklaces |  |
-| 141 | 镀金耳环 | gold-plated earrings |  |
-| 142 | 银线（首饰） | silver thread [jewellery] | 140009 |
-| 143 | 制首饰用莱茵石 | rhinestones for jewelry making |  |
-| 144 | 金线（首饰） | gold thread [jewellery] | 140064 |
-| 145 | 合成宝石 | synthetic gemstones |  |
-| 146 | 人造宝石 | artificial gemstones |  |
-| 147 | 脚链 | anklets |  |
-| 148 | 磁性项链 | magnetic necklaces |  |
-| 149 | 衬衫袖扣 | cuff links | 140122 |
-| 150 | 衬衫袖口链扣 | shirt cuff links |  |
-| 151 | 结婚戒指 | wedding rings |  |
-| 152 | 蓝宝石 | sapphires |  |
-| 153 | 首饰用扣钩 | clasps for jewellery | 140168 |
-| 154 | 盒式项链坠 | lockets [jewellery] | 140051 |
-| 155 | 项链（首饰） | necklaces [jewellery] | 140031 |
-| 156 | 贵金属制钥匙圈 | split rings of precious metal for keys | 140172 |
-| 157 | 钻石首饰 | diamond jewelry |  |
-| 158 | 贵金属制奖杯 | prize cups of precious metal | 140184 |
-| 159 | 项链 | necklace |  |
-| 160 | 镀金戒指 | gold-plated ring |  |
-| 161 | 奖章 | medals | 140052 |
-| 162 | 珍珠（珠宝） | pearls [jewellery] | 140070 |
-| 163 | 小饰物（首饰） | accessories (jewelry) |  |
-| 164 | 已切割的钻石 | cut diamonds |  |
-| 165 | 项链吊坠 | necklace pendant |  |
-| 166 | 手镯 | bracelet |  |
-| 167 | 翡翠 | jadeite | C140003 |
-| 168 | 细银丝（银线） | spun silver [silver wire] | 140008 |
-| 169 | 首饰配件 | jewellery findings | 140169 |
-| 170 | 订婚戒指 | engagement rings |  |
-| 171 | 银制工艺品 | silver handicrafts | C140006 |
-| 172 | 橄榄石（宝石） | olivine [gems] | 140062 |
-| 173 | 贵金属塑像 | precious metal statues |  |
-| 174 | 角、骨、牙、介首饰及艺术品 | horns, bones, teeth, shell jewelry, and artworks | C140008 |
-| 175 | 未加工或半加工墨玉 | jet, unwrought or semi-wrought | 140048 |
-| 176 | 半宝石 | semi-precious stones | 140073 |
-| 177 | 钥匙圈（小饰物或短链饰物） | key rings (small ornaments or short chain ornaments) |  |
-| 178 | 珠宝吊坠 | jewelry pendants |  |
-| 179 | 贵金属制领带夹 | tie clips made of precious metals |  |
-| 180 | 琥珀吊坠 | amber pendants |  |
-| 181 | 人造琥珀制吊坠 | artificial amber pendants |  |
-| 182 | 玉雕首饰 | jade carving jewelry | C140007 |
-| 183 | 黄琥珀首饰 | jewellery of yellow amber | 140004 |
-| 184 | 用作首饰的钥匙链 | key chains for use as jewelry |  |
-| 185 | 贵金属徽章 | precious metal badges |  |
+| 94 | 头戴王冠状首饰 | crown-shaped jewellery for the head |  |
+| 95 | 帽用饰针（首饰） | jewellery hat pins | 140182 |
+| 96 | 人造宝石（培育钻石制） | artificial gemstones made from lab-grown diamonds |  |
+| 97 | 贵金属制徽章 | badges of precious metal | 140152 |
+| 98 | 儿童首饰 | children's jewelry |  |
+| 99 | 尖晶石（宝石） | spinel [precious stones] | 140095 |
+| 100 | 钥匙链（小饰物或短链饰物） | key chains with trinkets or decorative fobs |  |
+| 101 | 手链 | bracelets |  |
+| 102 | 手串 | beaded bracelets |  |
+| 103 | 玉（珠宝） | jade (jewelry) |  |
+| 104 | 头戴首饰 | jewellery for the head |  |
+| 105 | 指环（小饰物） | rings (small ornaments) |  |
+| 106 | 金刚石（未加工的） | diamonds (unprocessed) |  |
+| 107 | 作为首饰用的钥匙链（小饰物或短链饰物） | key chains with trinkets or decorative fobs for use as jewellery |  |
+| 108 | 装饰别针（首饰） | decorative pins (jewelry) |  |
+| 109 | 衣领饰针（首饰） | collar pins (jewelry) |  |
+| 110 | 瓷质袖扣 | porcelain cufflinks |  |
+| 111 | 金丝珠宝 | gold wire jewellery |  |
+| 112 | 衣领装饰徽章 | collar decoration badges |  |
+| 113 | 女士首饰 | women's jewelry |  |
+| 114 | 珠宝首饰（包括仿真珠宝首饰和塑料首饰） | jewelry (including imitation jewelry and plastic jewelry) |  |
+| 115 | 领带夹 | tie clips | 140033 |
+| 116 | 人造珍珠 | artificial pearls |  |
+| 117 | 护身符（首饰） | amulets [jewellery] | 140006 |
+| 118 | 夹式耳环 | clip-on earrings |  |
+| 119 | 珠宝首饰 | jewellery | 140050 |
+| 120 | 蛋白石 | opals |  |
+| 121 | 链（首饰） | chains [jewellery] | 140024 |
+| 122 | 水晶首饰 | crystal jewelry |  |
+| 123 | 银制小雕像 | silver figurines |  |
+| 124 | 钥匙圈用小饰物 | charms for key rings | 140177 |
+| 125 | 金刚石 | diamonds | 140035 |
+| 126 | 耳钉 | stud earrings |  |
+| 127 | 戒指（首饰） | rings [jewellery] | 140107 |
+| 128 | 玛瑙 | agates | 140001 |
+| 129 | 珠宝 | jewelry |  |
+| 130 | 人造金刚石 | artificial diamonds | C140002 |
+| 131 | 戒指 | rings |  |
+| 132 | 胸针（首饰） | brooches [jewellery] | 140019 |
+| 133 | 饰针（首饰） | ornamental pins | 140069 |
+| 134 | 弧面宝石 | cabochons | 140171 |
+| 135 | 木制手串 | wooden bead bracelets |  |
+| 136 | 贴颈短项链 | choker necklaces |  |
+| 137 | 围领式项链 | collar-style necklaces |  |
+| 138 | 镀金耳环 | gold-plated earrings |  |
+| 139 | 银线（首饰） | silver thread [jewellery] | 140009 |
+| 140 | 制首饰用莱茵石 | rhinestones for jewelry making |  |
+| 141 | 金线（首饰） | gold thread [jewellery] | 140064 |
+| 142 | 合成宝石 | synthetic gemstones |  |
+| 143 | 人造宝石 | artificial gemstones |  |
+| 144 | 脚链 | anklets |  |
+| 145 | 磁性项链 | magnetic necklaces |  |
+| 146 | 衬衫袖扣 | cuff links | 140122 |
+| 147 | 衬衫袖口链扣 | chain-link cufflinks |  |
+| 148 | 结婚戒指 | wedding rings |  |
+| 149 | 蓝宝石 | sapphires |  |
+| 150 | 首饰用扣钩 | clasps for jewellery | 140168 |
+| 151 | 盒式项链坠 | lockets [jewellery] | 140051 |
+| 152 | 项链（首饰） | necklaces [jewellery] | 140031 |
+| 153 | 贵金属制钥匙圈 | split rings of precious metal for keys | 140172 |
+| 154 | 钻石首饰 | diamond jewelry |  |
+| 155 | 贵金属制奖杯 | prize cups of precious metal | 140184 |
+| 156 | 项链 | necklace |  |
+| 157 | 镀金戒指 | gold-plated ring |  |
+| 158 | 奖章 | medals | 140052 |
+| 159 | 珍珠（珠宝） | pearls [jewellery] | 140070 |
+| 160 | 小饰物（首饰） | trinkets [jewellery] |  |
+| 161 | 已切割的钻石 | cut diamonds |  |
+| 162 | 项链吊坠 | necklace pendant |  |
+| 163 | 手镯 | bracelet |  |
+| 164 | 翡翠 | jadeite | C140003 |
+| 165 | 细银丝（银线） | spun silver [silver wire] | 140008 |
+| 166 | 首饰配件 | jewellery findings | 140169 |
+| 167 | 订婚戒指 | engagement rings |  |
+| 168 | 银制工艺品 | silver handicrafts | C140006 |
+| 169 | 橄榄石（宝石） | olivine [gems] | 140062 |
+| 170 | 贵金属塑像 | precious metal statues |  |
+| 171 | 角、骨、牙、介首饰及艺术品 | jewellery and works of art made of horn, bone, teeth or shell | C140008 |
+| 172 | 未加工或半加工墨玉 | black jade, unwrought or semi-wrought | 140048 |
+| 173 | 半宝石 | semi-precious stones | 140073 |
+| 174 | 钥匙圈（小饰物或短链饰物） | key rings with trinkets or decorative fobs |  |
+| 175 | 珠宝吊坠 | jewelry pendants |  |
+| 176 | 贵金属制领带夹 | tie clips made of precious metals |  |
+| 177 | 琥珀吊坠 | amber pendants |  |
+| 178 | 人造琥珀制吊坠 | artificial amber pendants |  |
+| 179 | 玉雕首饰 | carved jade jewellery | C140007 |
+| 180 | 黄琥珀首饰 | jewellery of yellow amber | 140004 |
+| 181 | 用作首饰的钥匙链 | key chains for use as jewelry |  |
+| 182 | 贵金属徽章 | precious metal badges |  |
+| 183 | 冠军腰带 | championship belts | 140190 |
 
 ### 1404 — 钟，表，计时器及其零部件
+
+[Browse group 1404 and check cross-search notes](https://china-trademark.net/classification/1404.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -291,8 +297,8 @@ Precious metals and their alloys and goods in precious metals or coated therewit
 | 8 | 表发条 | watch springs | 140058 |
 | 9 | 台钟 | desk clock |  |
 | 10 | 精密计时器 | chronometers | 140028 |
-| 11 | 落地钟 | standing clock |  |
-| 12 | 簧片（钟表制造） | anchors [clock- and watchmaking] | 140106 |
+| 11 | 落地钟 | floor-standing clocks |  |
+| 12 | 簧片（钟表制造） | spring strips for clock- and watchmaking | 140106 |
 | 13 | 摆钟 | pendulum clock |  |
 | 14 | 瞬时计 | chronoscopes | 140029 |
 | 15 | 运动表 | sports watch |  |
@@ -304,7 +310,7 @@ Precious metals and their alloys and goods in precious metals or coated therewit
 | 21 | 女士手表 | women's watches |  |
 | 22 | 手表机芯 | watch movement |  |
 | 23 | 潜水表 | diving watch |  |
-| 24 | 电子万年台历 | electronic perpetual calendars | C140012 |
+| 24 | 电子万年台历 | electronic perpetual desk calendars | C140012 |
 | 25 | 皮制手表带 | leather watch strap |  |
 | 26 | 手表表冠 | watch crown |  |
 | 27 | 表壳 | watch cases [parts of watches] | 140144 |
@@ -324,20 +330,20 @@ Precious metals and their alloys and goods in precious metals or coated therewit
 | 41 | 钟 | clocks | 140011 |
 | 42 | 手表带 | watch bands | 140017 |
 | 43 | 钟表 | clocks and watches |  |
-| 44 | 手表专用盒 | watch-specific box |  |
+| 44 | 手表专用盒 | boxes specially adapted for wristwatches |  |
 | 45 | 内嵌收音机的时钟 | clock with a built-in radio |  |
 | 46 | 计时器（手表） | chronographs [watches] | 140027 |
 | 47 | 表链 | watch chains | 140025 |
-| 48 | 全自动手表 | full-automatic watch |  |
+| 48 | 全自动手表 | automatic wristwatches |  |
 | 49 | 钟表的摆 | pendulum of a clock |  |
 | 50 | 落地摆钟 | floor-standing pendulum clock |  |
 | 51 | 语言报时钟 | talking clock | C140011 |
-| 52 | 电子钟表 | clocks and watches, electric | 140032 |
-| 53 | 手表自动上弦器 | watch automatic winding device |  |
+| 52 | 电子钟表 | electronic clocks and watches | 140032 |
+| 53 | 手表自动上弦器 | automatic watch winders |  |
 | 54 | 手表 | wristwatches | 140016 |
 | 55 | 主时钟 | control clocks [master clocks] | 140043 |
 | 56 | 钟表盘（钟表制造） | dials [clock- and watchmaking] | 140021 |
-| 57 | 钟表指针（钟表制造） | clock and watch pointers (clock and watch manufacturing) |  |
+| 57 | 钟表指针（钟表制造） | clock and watch hands for use in clockmaking and watchmaking |  |
 | 58 | 钟针 | clock hands | 140002 |
 | 59 | 运动用表 | sports watches |  |
 | 60 | 表玻璃 | watch glasses | 140059 |
@@ -345,19 +351,19 @@ Precious metals and their alloys and goods in precious metals or coated therewit
 | 62 | 钟表指针 | clock and watch hands |  |
 | 63 | 表蒙 | watch glasses | 140059 |
 | 64 | 怀表 | pocket watch |  |
-| 65 | 钟表制造用钟表盘 | clock dials for use in watchmaking |  |
+| 65 | 钟表制造用钟表盘 | clock and watch dials for use in horology |  |
 | 66 | 小型时钟 | small clock |  |
-| 67 | 座钟壳 | clock case |  |
-| 68 | 钟罩 | bell cover |  |
+| 67 | 座钟壳 | cases for table clocks |  |
+| 68 | 钟罩 | clock covers |  |
 | 69 | 计时装置和仪器 | timing devices and instruments |  |
 | 70 | 钟表发条 | clock and watch spring |  |
 | 71 | 闹钟 | alarm clocks | 140082 |
 | 72 | LED指环表 | LED ring watch |  |
 | 73 | 钟盘 | clock face |  |
-| 74 | 表盘 | dial |  |
+| 74 | 表盘 | watch dials |  |
 | 75 | 汽车用钟 | automotive clocks |  |
-| 76 | 表袋 | pocket watch case |  |
-| 77 | 记时器（手表） | timer (watch) |  |
+| 76 | 表袋 | watch pouches |  |
+| 77 | 记时器（手表） | chronographs [watches] |  |
 | 78 | 钟表机芯 | movements for clocks and watches | 140060 |
 | 79 | 原子钟 | atomic clocks | 140042 |
 | 80 | 表盒（礼品） | watch box (gift) |  |
@@ -367,6 +373,8 @@ Precious metals and their alloys and goods in precious metals or coated therewit
 | 84 | 表带 | watch bands | 140017 |
 
 ### 1405 — 类似群 1405
+
+[Browse group 1405 and check cross-search notes](https://china-trademark.net/classification/1405.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -378,4 +386,4 @@ Precious metals and their alloys and goods in precious metals or coated therewit
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*Snapshot synced 18 November 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

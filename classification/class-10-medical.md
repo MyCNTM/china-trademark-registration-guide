@@ -1,12 +1,12 @@
-# Class 10 — Medical apparatus / 医疗器械
+# Class 10 — 医疗器械 / Medical and surgical apparatus
 
 [← Class 09](class-09-electrical-scientific.md) · [All 45 classes](README.md) · [Class 11 →](class-11-environmental-control.md) · [Search in Class 10](search.md?class=10)
 
-> **Nice Classification, Class 10** — 11 similar groups (类似群) and **934 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 10** — 11 similar groups (类似群) and **942 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
-| **医疗器械** | **Medical apparatus** |
+| **医疗器械** | **Medical and surgical apparatus** |
 
 **Class heading (中文)**
 
@@ -22,26 +22,28 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 
 | 群组 | 类似群名称 | 商品项数 |
 |---|---|---|
-| 1001 | 外科、医疗和兽医用仪器、器械、设备，不包括电子、核子、电疗、医疗用Ｘ光设备、器械及仪器 | 445 |
+| 1001 | 外科、医疗和兽医用仪器、器械、设备，不包括电子、核子、电疗、医疗用Ｘ光设备、器械及仪器 | 447 |
 | 1002 | 牙科设备及器具 | 57 |
-| 1003 | 医疗用电子、核子、电疗和Ｘ光设备 | 88 |
-| 1004 | 医疗用辅助器具、设备和用品 | 161 |
+| 1003 | 医疗用电子、核子、电疗和Ｘ光设备 | 89 |
+| 1004 | 医疗用辅助器具、设备和用品 | 163 |
 | 1005 | 奶嘴，奶瓶 | 15 |
 | 1006 | 性用品 | 10 |
 | 1007 | 假肢，假发和假器官 | 47 |
-| 1008 | 矫形矫正用品 | 66 |
+| 1008 | 矫形矫正用品 | 67 |
 | 1009 | 缝合用材料 | 10 |
-| 1010 | 类似群 1010 | 3 |
-| 1011 | 类似群 1011 | 32 |
+| 1010 | 宠物用医疗辅助器具 | 4 |
+| 1011 | 类似群 1011 | 33 |
 
 ## Goods and services (中英对照)
 
 ### 1001 — 外科、医疗和兽医用仪器、器械、设备，不包括电子、核子、电疗、医疗用Ｘ光设备、器械及仪器
 
+[Browse group 1001 and check cross-search notes](https://china-trademark.net/classification/1001.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 外科医生用镜 | mirrors for surgeons | 100118 |
-| 2 | 腕式电子血压计 | wrist electronic blood pressure monitor |  |
+| 2 | 腕式电子血压计 | wrist-worn electronic blood pressure monitors |  |
 | 3 | 医用吸入剂给药装置 | apparatus for administering inhalants for medical purposes | 100182 |
 | 4 | （辅助发声用）电子喉 | electrolarynxes | 100324 |
 | 5 | 骨钳 | bone forceps |  |
@@ -55,14 +57,14 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 13 | 医用灯 | lamps for medical purposes | 100108 |
 | 14 | 血糖仪 | glucometers | 100273 |
 | 15 | 外科手术剪 | scissors for surgery | 100058 |
-| 16 | 采血用毛细管 | capillary for blood collection |  |
+| 16 | 采血用毛细管 | capillary tubes for blood collection |  |
 | 17 | 体外碎石机 | extracorporeal lithotripter |  |
 | 18 | 眼科手术用外科仪器及器械 | surgical instruments and apparatus for ophthalmic surgery |  |
 | 19 | 外科用小手术刀 | scalpels | 100030 |
 | 20 | 医用电击去心脏纤颤器 | defibrillators | 100211 |
 | 21 | 活检针 | biopsy needle |  |
-| 22 | 牲畜助产器 | obstetric apparatus for cattle | 100027 |
-| 23 | 医疗分析仪器 | testing apparatus for medical purposes | 100180 |
+| 22 | 牲畜助产器 | obstetric apparatus for livestock | 100027 |
+| 23 | 医疗分析仪器 | apparatus for use in medical analysis | 100180 |
 | 24 | 骨钉 | bone nail |  |
 | 25 | 复苏器 | resuscitation apparatus | 100135 |
 | 26 | 医疗器械 | medical apparatus |  |
@@ -85,11 +87,11 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 43 | 医用剪刀 | medical scissors |  |
 | 44 | 手术用注射枪 | surgical injection gun |  |
 | 45 | 牲畜用自动接种疫苗设备 | automatic vaccination apparatus for livestock | 100345 |
-| 46 | 医用黑头吸出器 | blackhead extractors for medical purposes | 100347 |
-| 47 | 医用粉刺吸出器 | blackhead extractors for medical purposes | 100347 |
+| 46 | 医用黑头吸出器 | blackhead suction devices for medical use | 100347 |
+| 47 | 医用粉刺吸出器 | comedone suction devices for medical use | 100347 |
 | 48 | 脸部按摩滚轮 | facial rollers for massage | 100348 |
 | 49 | 医用低温治疗设备 | cryogenic treatment apparatus for medical purposes | 100325 |
-| 50 | 医疗用颈颅刺激仪 | medical cervical stimulator |  |
+| 50 | 医疗用颈颅刺激仪 | medical devices for cervical and cranial stimulation |  |
 | 51 | 体外肺膜氧合机 | extracorporeal membrane oxygenation machines |  |
 | 52 | 激光消融手术设备 | laser ablation surgical apparatus |  |
 | 53 | 吸鼻器 | nasal aspirators | 100239 |
@@ -101,26 +103,26 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 59 | 手术钻 | surgical drill |  |
 | 60 | 医用呼吸面罩 | respiratory masks for medical purposes | 100310 |
 | 61 | 医用人体成分分析仪 | medical body composition analyzer |  |
-| 62 | 医用球囊导管用充气装置 | inflation apparatus for medical balloon catheter |  |
-| 63 | 球囊导管用充气装置 | inflation apparatus for balloon catheter |  |
+| 62 | 医用球囊导管用充气装置 | inflation devices for medical balloon catheters |  |
+| 63 | 球囊导管用充气装置 | inflation devices for balloon catheters |  |
 | 64 | 球囊导管（医疗器械） | balloon catheter (medical apparatus) |  |
 | 65 | 电子血压计 | electronic blood pressure monitor |  |
 | 66 | 医用恒温箱 | incubators for medical purposes | 100067 |
 | 67 | 橘皮组织治疗设备 | cellulite treatment apparatus |  |
 | 68 | 用于检测和测量抗体水平的免疫化学医学诊断测试仪器 | immunochemical medical diagnostic testing apparatus for detecting and measuring antibody levels |  |
-| 69 | 疫苗自动接种设备 | automatic vaccine inoculation apparatus |  |
+| 69 | 疫苗自动接种设备 | automatic vaccination equipment |  |
 | 70 | 听诊器 | stethoscopes | 100144 |
 | 71 | 子宫扩张器 | uterine dilator |  |
 | 72 | 听力计 | audiometers | 100293 |
 | 73 | 医用注射针筒 | injectors for medical purposes | 100100 |
-| 74 | 医用一次性皮下注射器 | medical disposable hypodermic syringe |  |
+| 74 | 医用一次性皮下注射器 | disposable hypodermic syringes for medical use |  |
 | 75 | 血球计 | haemocytometers | 100095 |
 | 76 | 手术刀片 | surgical blade |  |
 | 77 | 麻醉仪器 | anaesthetic apparatus | 100057 |
 | 78 | 验血仪器 | blood testing apparatus | 100087 |
 | 79 | 医用注射器 | syringes for medical purposes | 100164 |
 | 80 | 医疗器械箱 | cases fitted for medical instruments | 100116 |
-| 81 | 医用解剖器械 | medical anatomical apparatus |  |
+| 81 | 医用解剖器械 | dissecting instruments for medical use |  |
 | 82 | 髓内钉 | intramedullary nail |  |
 | 83 | 医用光密度计 | densitometers for medical purposes | 100317 |
 | 84 | 医学实验室用医用诊断设备 | diagnostic apparatus for medical purposes for use in medical laboratories | 100319 |
@@ -131,7 +133,7 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 89 | 医用冷冻探针 | medical cryoprobe |  |
 | 90 | 静脉输液管 | intravenous infusion tube |  |
 | 91 | 用于治疗儿童语言障碍的医疗机器人 | medical robot for treating children's language disorders |  |
-| 92 | 用于治疗儿童注意力缺陷的医疗机器人 | medical robot for treating children's attention deficit |  |
+| 92 | 用于治疗儿童注意力缺陷的医疗机器人 | medical robots for treating attention deficits in children |  |
 | 93 | 外科用钉 | surgical staple |  |
 | 94 | 外科用器械和仪器 | surgical instruments and apparatus |  |
 | 95 | 一次性阴道扩张器 | disposable vaginal dilator |  |
@@ -157,8 +159,8 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 115 | 医用制氧气机 | oxygen concentrators for medical purposes | 100285 |
 | 116 | 火罐 | cupping glasses | 100155 |
 | 117 | 压迫机（外科用） | compressors [surgical] | 100060 |
-| 118 | 医用纤维内窥镜 | medical fiberendoscope |  |
-| 119 | 外科用刀 | surgical cutlery | 100065 |
+| 118 | 医用纤维内窥镜 | fibre-optic endoscopes for medical use |  |
+| 119 | 外科用刀 | surgical knives | 100065 |
 | 120 | 振动按摩器 | vibromassage apparatus | 100158 |
 | 121 | 皮下注射器针头 | hypodermic syringe needle |  |
 | 122 | 探条（外科用） | probe (surgical) |  |
@@ -179,8 +181,8 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 137 | 人工呼吸用呼吸面罩 | respiratory masks for artificial respiration | 100242 |
 | 138 | 医用喉罩 | medical laryngeal mask |  |
 | 139 | 医用喷射型注射器 | medical jet injector |  |
-| 140 | 医用鲁尔接口注射器针头 | medical luer connector syringe needle |  |
-| 141 | 医用鲁尔接头 | medical luer connector |  |
+| 140 | 医用鲁尔接口注射器针头 | syringe needles with Luer fittings for medical use |  |
+| 141 | 医用鲁尔接头 | Luer connectors for medical use |  |
 | 142 | 胰岛素泵 | insulin pump |  |
 | 143 | 柳叶刀（外科用） | lancets | 100077 |
 | 144 | 针灸针 | acupuncture needles | 100199 |
@@ -190,8 +192,8 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 148 | 胰岛素注射器 | insulin syringe |  |
 | 149 | 支气管内导管 | endobronchial tube |  |
 | 150 | 切割组织用医疗器械 | medical apparatus for cutting tissue |  |
-| 151 | 外科手术镜 | surgical operation endoscope |  |
-| 152 | 外科手术锯 | surgical operation saw |  |
+| 151 | 外科手术镜 | surgical endoscopes |  |
+| 152 | 外科手术锯 | surgical saws |  |
 | 153 | 刀（外科用） | knife (surgical) |  |
 | 154 | 医用唾液采集器 | medical saliva collector |  |
 | 155 | 检眼镜 | ophthalmoscopes | 100123 |
@@ -200,7 +202,7 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 158 | 手术灯 | surgical lamp |  |
 | 159 | 电动按摩滚轮 | electric massage roller |  |
 | 160 | 医用氧气吸入器（未充氧） | medical oxygen inhaler (unfilled) |  |
-| 161 | 穴位指压按摩垫 | acupoint finger-pressure massage pad |  |
+| 161 | 穴位指压按摩垫 | acupressure massage mats |  |
 | 162 | 子宫探针 | uterine probe |  |
 | 163 | 缝合针 | suture needles | 100009 |
 | 164 | 医用石英灯 | quartz lamps for medical purposes | 100130 |
@@ -229,7 +231,7 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 187 | 自动体外除颤器 | automated external defibrillator |  |
 | 188 | 热气医疗装置 | hot air therapeutic apparatus | 100011 |
 | 189 | 骨牵引器 | bone traction apparatus |  |
-| 190 | 外科用手术钳 | surgical operation forceps |  |
+| 190 | 外科用手术钳 | forceps for surgical procedures |  |
 | 191 | 急救用骨盆夹 | first-aid pelvic clamp |  |
 | 192 | 外科手术用铂金烧灼器 | platinum cautery for surgical operations |  |
 | 193 | 医用电击去心脏纤颤器用电极 | electrode for medical defibrillator |  |
@@ -238,10 +240,10 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 196 | 用于切割人或动物组织和器官的医用和外科用切割器 | medical and surgical cutter for cutting human or animal tissue and organs |  |
 | 197 | 外科用器械和工具 | surgical instruments and tools |  |
 | 198 | 监测导管用亲水性导线 | hydrophilic lead wire for monitoring catheters |  |
-| 199 | 生物相容性涂层支架 | biocompatible coated stent |  |
+| 199 | 生物相容性涂层支架 | stents with biocompatible coatings |  |
 | 200 | 心脏内导管 | intracardiac catheter |  |
 | 201 | 医用插管用管 | tube for medical intubation |  |
-| 202 | 医用导管用管 | tube for medical catheter |  |
+| 202 | 医用导管用管 | tubing for medical catheters |  |
 | 203 | 脚部外科手术用仪器和器械 | apparatus and instruments for foot surgery |  |
 | 204 | 外科用牵引器 | surgical retractor |  |
 | 205 | 血糖测量设备 | blood glucose measuring apparatus |  |
@@ -251,7 +253,7 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 209 | 外科手术机器人 | surgical robots | 100253 |
 | 210 | 吸粘液器 | mucus aspirator |  |
 | 211 | 子宫托 | pessaries | 100010 |
-| 212 | 吸入器用分隔器 | chambers for inhalers | 100276 |
+| 212 | 吸入器用分隔器 | spacers for inhalers | 100276 |
 | 213 | 治疗中暑用医用冷却装置 | medical cooling apparatus for treating heatstroke | 100280 |
 | 214 | 治疗失温症用医用冷却装置 | medical cooling apparatus for use in therapeutic hypothermia | 100281 |
 | 215 | 医用听力计 | medical audiometer |  |
@@ -259,29 +261,29 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 217 | 宫腔镜 | hysteroscope |  |
 | 218 | 灌肠器 | enema apparatus |  |
 | 219 | 医用插管 | cannulae | 100042 |
-| 220 | 视力测定用自动验光仪 | automatic optometer for visual acuity measurement |  |
+| 220 | 视力测定用自动验光仪 | automatic refractometers for vision testing |  |
 | 221 | 乳突牵开器 | mastoid retractor |  |
 | 222 | 采血针 | blood collection needle |  |
-| 223 | 耳鼻喉科器械 | ear-nose-throat instruments | C100002 |
+| 223 | 耳鼻喉科器械 | ear, nose and throat instruments | C100002 |
 | 224 | 外科用拆钉器 | surgical staple remover |  |
-| 225 | 医用静脉输液港 | medical venous port |  |
+| 225 | 医用静脉输液港 | venous access ports for medical use |  |
 | 226 | 外科用穿孔器 | surgical perforator |  |
 | 227 | 医用胶囊内窥镜 | medical capsule endoscope |  |
-| 228 | 电子喉（辅助发声） | electronic larynx (voice assist) |  |
+| 228 | 电子喉（辅助发声） | electronic larynges for speech assistance |  |
 | 229 | 刮骨刀 | bone scraper |  |
 | 230 | 带容器的麻醉用插管 | anesthetic intubation tube with container |  |
 | 231 | 膀胱结石碎石设备 | bladder stone lithotripsy apparatus |  |
 | 232 | 兽医用阉割器具 | veterinary castration apparatus |  |
 | 233 | 按摩器械（医用） | massage apparatus (medical) |  |
 | 234 | 与植物性神经系统反应有关的医疗器械和仪器 | medical apparatus and instruments related to autonomic nervous system responses |  |
-| 235 | 促进药物吸入的医疗器械 | medical apparatus for promoting drug inhalation |  |
+| 235 | 促进药物吸入的医疗器械 | medical devices to facilitate the inhalation of medication |  |
 | 236 | 将药物制剂导入人体的医疗器械 | medical apparatus for introducing drug preparations into the human body |  |
 | 237 | 经皮气管切开术用医疗器械 | medical apparatus for percutaneous tracheotomy |  |
 | 238 | 医用螺旋接头 | medical screw connector |  |
 | 239 | 振动按摩设备 | vibration massage apparatus |  |
 | 240 | 医用检查台 | medical examination tables | 100277 |
 | 241 | 尿道探针 | urethral probes | 100153 |
-| 242 | 输精器 | semen introducer | C100005 |
+| 242 | 输精器 | artificial insemination instruments | C100005 |
 | 243 | 骨膜剥离器 | periosteal elevator |  |
 | 244 | 病毒检测用医疗诊断设备 | medical diagnostic apparatus for virus detection |  |
 | 245 | 用于发现反常病毒蛋白质的诊断测试设备 | diagnostic testing apparatus for detecting abnormal viral proteins |  |
@@ -301,7 +303,7 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 259 | 灸疗用玻璃罐 | glass jar for moxibustion |  |
 | 260 | 艾灸治疗用医疗器械 | medical apparatus for moxibustion treatment |  |
 | 261 | 测量瞳孔距离用瞳孔计 | pupillometer for measuring interpupillary distance |  |
-| 262 | 测量瞳孔反映性刺激用瞳孔计 | pupillometer for measuring pupillary light reflex |  |
+| 262 | 测量瞳孔反映性刺激用瞳孔计 | pupillometers for measuring pupillary responses to stimuli |  |
 | 263 | 医用基因检测设备 | medical genetic testing apparatus |  |
 | 264 | 呼吸监测仪 | respiration monitor |  |
 | 265 | 下体冲洗袋 | douche bags | 100218 |
@@ -319,12 +321,12 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 277 | 唇牵开器 | lip retractor |  |
 | 278 | 直肠扩张器 | rectal dilator |  |
 | 279 | 医用母乳检测装置 | apparatus for testing breast milk for medical purposes | 100295 |
-| 280 | 外科用剪 | clips, surgical | 100007 |
+| 280 | 外科用剪 | surgical scissors | 100007 |
 | 281 | 泌尿科器械及器具 | urological apparatus and instruments | 100102 |
 | 282 | 尿道导管 | urethral catheter |  |
 | 283 | 披肩式按摩器 | shoulder-wrap massager |  |
 | 284 | 脉搏测量装置 | pulse measuring apparatus |  |
-| 285 | 糖尿病监测仪 | diabetic monitoring apparatus | 100292 |
+| 285 | 糖尿病监测仪 | diabetes monitoring devices | 100292 |
 | 286 | 医用触觉反馈服 | haptic suits for medical purposes | 100294 |
 | 287 | 鼓膜穿刺管 | tympanic membrane puncture tube |  |
 | 288 | 刚性气管镜 | rigid tracheoscope |  |
@@ -344,7 +346,7 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 302 | 药物注射装置 | drug injection device |  |
 | 303 | 光瞳间距仪 | interpupillary distance meter |  |
 | 304 | 外科手术用钝口刮勺 | blunt curette for surgical operations |  |
-| 305 | 医用镊钳起子 | medical tweezers, forceps, and screwdriver |  |
+| 305 | 医用镊钳起子 | forceps, clamps and screwdrivers for medical purposes |  |
 | 306 | 复位钳 | reduction forceps |  |
 | 307 | 检查妇女生殖器官的妇科医疗器械 | gynecological medical apparatus for examining female reproductive organs |  |
 | 308 | 麻醉剂吸入器（空的） | anesthetic inhaler (empty) |  |
@@ -353,7 +355,7 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 311 | 颅内压测量设备 | intracranial pressure measuring apparatus |  |
 | 312 | 骨干用骨钉 | bone nail for diaphysis |  |
 | 313 | 敷料钳（外科用） | dressing forceps (surgical) |  |
-| 314 | 早产婴儿保育箱 | incubators for babies | 100177 |
+| 314 | 早产婴儿保育箱 | incubators for premature infants | 100177 |
 | 315 | 电动骨科手术机器 | electric orthopedic surgical machine |  |
 | 316 | 电动手术刀（外科用） | electric scalpel (surgical) |  |
 | 317 | 外科截肢器械 | surgical amputation apparatus |  |
@@ -363,7 +365,7 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 321 | 脉搏监测仪 | pulse monitor |  |
 | 322 | 尿道注射器 | urethral syringes | 100154 |
 | 323 | 医用内窥镜 | medical endoscope |  |
-| 324 | 检眼计 | keratometers | 100122 |
+| 324 | 检眼计 | ophthalmometers | 100122 |
 | 325 | 输血器 | blood transfusion apparatus | C100006 |
 | 326 | 输血设备 | blood transfusion apparatus |  |
 | 327 | 吹入器 | insufflators | 100103 |
@@ -383,7 +385,7 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 341 | 内瘘针 | internal fistula needle |  |
 | 342 | 医用切割设备 | medical cutting apparatus |  |
 | 343 | 医疗器械和仪器 | medical apparatus and instruments | 100114 |
-| 344 | 显微皮肤磨削仪 | micro-dermabrasion apparatus |  |
+| 344 | 显微皮肤磨削仪 | microdermabrasion apparatus |  |
 | 345 | 伤口引流器 | wound drain |  |
 | 346 | 医用热气颤振器 | hot air vibrators for medical purposes | 100012 |
 | 347 | 医用引流管 | drainage tubes for medical purposes | 100081 |
@@ -395,10 +397,10 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 353 | 医用体育活动器械 | physical exercise apparatus for medical purposes | 100176 |
 | 354 | 皮肤测试仪 | skin tester |  |
 | 355 | 胆固醇检测仪 | cholesterol meters | 100267 |
-| 356 | 医用磨皮肤机 | medical skin grinding machine |  |
+| 356 | 医用磨皮肤机 | dermabrasion machines for medical use |  |
 | 357 | 治疗用锻炼机器 | therapeutic exercise machine |  |
 | 358 | 已杀菌消毒的医疗器械 | sterilized medical apparatus | C100004 |
-| 359 | 外科手术探针 | surgical bougies | 100033 |
+| 359 | 外科手术探针 | surgical probes | 100033 |
 | 360 | 关节镜 | arthroscope |  |
 | 361 | 兽医用剪牙钳 | veterinary tooth-cutting forceps |  |
 | 362 | 治疗用输液器 | therapeutic infusion apparatus |  |
@@ -436,17 +438,17 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 394 | 医用喷雾器 | medical nebulizer |  |
 | 395 | 医用身体康复仪 | body rehabilitation apparatus for medical purposes | 100221 |
 | 396 | 静脉留置针 | intravenous indwelling needle |  |
-| 397 | 体温计 | thermometer |  |
+| 397 | 体温计 | body temperature thermometers |  |
 | 398 | 刷体腔用毛刷 | brushes for cleaning body cavities | 100178 |
 | 399 | 治疗用面罩 | therapeutic facial masks | 100270 |
-| 400 | 兽医用喂丸器 | balling guns | 100127 |
+| 400 | 兽医用喂丸器 | balling guns for veterinary use | 100127 |
 | 401 | 眼科检查设备 | ophthalmic examination apparatus |  |
 | 402 | 吸入器 | inhalers | 100099 |
 | 403 | 乳头切开刀 | papillotome |  |
 | 404 | 拔罐疗法用罐 | cupping therapy jar |  |
 | 405 | 可穿戴式医用生物特征数据监测器 | wearable medical biometric data monitor |  |
 | 406 | 血压测量仪器 | blood pressure measuring apparatus |  |
-| 407 | 医用钳 | forceps | 100090 |
+| 407 | 医用钳 | forceps for medical purposes | 100090 |
 | 408 | 心脏除颤电极 | cardiac defibrillation electrode |  |
 | 409 | 脑起搏器 | brain pacemakers | 100235 |
 | 410 | 植入型皮下给药装置 | implantable subcutaneous drug delivery devices | 100236 |
@@ -463,14 +465,14 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 421 | 脊椎牵开器 | vertebral retractor |  |
 | 422 | 毛细血管用引流管 | capillary drainage tube |  |
 | 423 | 医用牵引仪器 | traction apparatus for medical purposes | 100215 |
-| 424 | 兽医用弹力去势器 | veterinary elastic castrator |  |
+| 424 | 兽医用弹力去势器 | elastrators for veterinary castration |  |
 | 425 | 止鼾牙套 | anti-snoring dental appliance |  |
 | 426 | 兽医用脐带夹 | veterinary umbilical cord clamp |  |
 | 427 | 静脉输液用瓶 | intravenous infusion bottle |  |
 | 428 | 皮肤磨削机 | dermabrasion machine |  |
 | 429 | 椎间盘修复用医疗设备 | medical apparatus for intervertebral disc repair |  |
 | 430 | 医用滴瓶 | dropper bottles for medical purposes | 100089 |
-| 431 | 治疗血栓用药物洗脱支架 | drug-coated stents for thrombosis | 100298 |
+| 431 | 治疗血栓用药物洗脱支架 | drug-eluting stents for treating thrombosis | 100298 |
 | 432 | 医用剂量分配器 | dosage dispensers for medical use | 100306 |
 | 433 | 医用呼吸面罩用过滤器 | filters for respiratory masks for medical purposes | 100308 |
 | 434 | 医用过滤空气用呼吸器 | respirators for filtering air for medical purposes | 100309 |
@@ -484,9 +486,13 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 442 | 家用电动按摩装置 | household electric massage apparatus |  |
 | 443 | 艾灸器 | moxibustion apparatus |  |
 | 444 | 外科仪器和器械 | surgical apparatus and instruments | 100054 |
-| 445 | 血压计 | sphygmotensiometers | 100129 |
+| 445 | 血压计 | sphygmomanometers | 100129 |
+| 446 | 治疗用漂浮舱 | flotation tanks for therapeutic use | 100357 |
+| 447 | 医用呼吸训练器 | breathing exercisers for medical purposes | 100353 |
 
 ### 1002 — 牙科设备及器具
+
+[Browse group 1002 and check cross-search notes](https://china-trademark.net/classification/1002.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -510,8 +516,8 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 18 | 牙齿矫正器 | dental orthodontic appliance |  |
 | 19 | 牙科检查椅 | dental examination chair |  |
 | 20 | 牙科设备和仪器 | dental apparatus and instruments | 100073 |
-| 21 | 牙科专用镊钳 | dental-specific tweezers |  |
-| 22 | 牙科用修复工具 | dental repair tool |  |
+| 21 | 牙科专用镊钳 | dental tweezers |  |
+| 22 | 牙科用修复工具 | dental restoration instruments |  |
 | 23 | 牙基台支架 | dental abutment support |  |
 | 24 | 医用护牙套 | medical mouth guard |  |
 | 25 | 牙科用镜 | mirrors for dentists | 100078 |
@@ -534,7 +540,7 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 42 | 牙科用种植基牙 | dental implant abutment |  |
 | 43 | 牙科用种植桥 | dental implant bridge |  |
 | 44 | 牙科用印模托盘 | dental impression tray |  |
-| 45 | 全口假牙 | dentures | 100076 |
+| 45 | 全口假牙 | complete dentures | 100076 |
 | 46 | 牙科用固化灯 | dental curing light |  |
 | 47 | 牙科用比色板 | dental shade guide |  |
 | 48 | 电动牙科设备 | dental apparatus, electric | 100179 |
@@ -550,6 +556,8 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 
 ### 1003 — 医疗用电子、核子、电疗和Ｘ光设备
 
+[Browse group 1003 and check cross-search notes](https://china-trademark.net/classification/1003.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 诊断和治疗期同位素设备和器械 | isotope apparatus and instruments for diagnosis and treatment | C100008 |
@@ -562,7 +570,7 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 8 | 医用放射屏幕 | radiology screens for medical purposes | 100083 |
 | 9 | 医用带（电） | belts, electric, for medical purposes | 100175 |
 | 10 | 放射医疗设备 | radiotherapy apparatus | 100134 |
-| 11 | 电子针灸仪 | electric acupuncture instruments | 100202 |
+| 11 | 电子针灸仪 | electronic acupuncture instruments | 100202 |
 | 12 | 外科用激光器 | surgical laser apparatus |  |
 | 13 | 核磁共振成像诊断设备 | nuclear magnetic resonance imaging diagnostic apparatus |  |
 | 14 | 医用电热毯 | blankets, electric, for medical purposes | 100191 |
@@ -577,7 +585,7 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 23 | 医用激光指示器 | medical laser pointer |  |
 | 24 | 医用X光装置 | X-ray apparatus for medical purposes | 100024 |
 | 25 | 兽医用超声设备 | veterinary ultrasonic apparatus |  |
-| 26 | 体外反搏治疗仪 | enhanced external counterpulsation therapy apparatus |  |
+| 26 | 体外反搏治疗仪 | external counterpulsation therapy apparatus |  |
 | 27 | 医用X光照片 | X-ray photographs for medical purposes | 100132 |
 | 28 | 医疗用超声器械 | medical ultrasonic apparatus | C100007 |
 | 29 | 皮肤治疗用激光器 | laser apparatus for skin treatment |  |
@@ -585,12 +593,12 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 31 | 医用紫外线灯 | ultraviolet ray lamps for medical purposes | 100105 |
 | 32 | 高频电磁治疗设备 | high-frequency electromagnetic therapy apparatus |  |
 | 33 | 血压监测仪 | blood pressure monitor |  |
-| 34 | 心电探头 | ecg probe |  |
+| 34 | 心电探头 | ECG probes |  |
 | 35 | 医用电泳仪 | medical electrophoresis apparatus |  |
 | 36 | LED面部美容治疗仪 | LED facial beauty treatment apparatus |  |
-| 37 | 电疗器械 | galvanic therapeutic appliances | 100091 |
-| 38 | 动态心电监测仪 | dynamic ecg monitor |  |
-| 39 | 口腔扫描仪 | oral scanner |  |
+| 37 | 电疗器械 | electrotherapy devices | 100091 |
+| 38 | 动态心电监测仪 | ambulatory ECG monitors |  |
+| 39 | 口腔扫描仪 | intraoral scanners |  |
 | 40 | 医用激光手术刀 | medical laser scalpel |  |
 | 41 | 牙科CT扫描仪 | dental CT scanner |  |
 | 42 | 医疗放射设备 | medical radiation apparatus |  |
@@ -604,19 +612,19 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 50 | 超声波治疗装置 | ultrasonic therapy apparatus |  |
 | 51 | 医用超声诊断装置 | medical ultrasonic diagnostic apparatus |  |
 | 52 | 治疗用紫外线放射装置 | therapeutic ultraviolet radiation apparatus |  |
-| 53 | 医用电刺激带 | galvanic belts for medical purposes | 100023 |
-| 54 | 心电电极 | ecg electrode |  |
+| 53 | 医用电刺激带 | electrical stimulation belts for medical use | 100023 |
+| 54 | 心电电极 | ECG electrodes |  |
 | 55 | 医用磁场发生器 | medical magnetic field generator |  |
 | 56 | 超声波面部美容治疗仪 | ultrasonic facial beauty treatment apparatus |  |
 | 57 | 医用单光子发射计算机断层成像扫描仪 | medical single-photon emission computed tomography scanner |  |
 | 58 | 静电治疗仪器 | electrostatic therapy apparatus |  |
-| 59 | 脑电图扫描仪 | eeg scanner |  |
+| 59 | 脑电图扫描仪 | EEG scanners |  |
 | 60 | 放射同位素治疗器械和仪器 | radioisotope therapy apparatus and instruments |  |
 | 61 | 牙科成像用X光仪器 | X-ray apparatus for dental imaging |  |
 | 62 | 医用超声设备 | medical ultrasonic apparatus |  |
 | 63 | 医用热疗装置 | medical hyperthermia apparatus |  |
 | 64 | 牙科和医学用X光装置 | X-ray apparatus for dental and medical use |  |
-| 65 | LED光疗面罩 | LED masks for therapeutic purposes | 100284 |
+| 65 | LED光疗面罩 | LED phototherapy masks | 100284 |
 | 66 | 全身CT扫描机 | whole-body CT scanner |  |
 | 67 | 治疗用碳棒弧光灯装置 | therapeutic carbon arc lamp apparatus |  |
 | 68 | 放射治疗用测定放射量的医疗器械 | medical apparatus for measuring radiation dose in radiotherapy |  |
@@ -633,15 +641,18 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 79 | 治疗用红外线辐射装置 | therapeutic infrared radiation apparatus |  |
 | 80 | 医用磁共振成像（MRI）装置 | magnetic resonance imaging [MRI] apparatus for medical purposes | 100258 |
 | 81 | 医用X光管 | X-ray tubes for medical purposes | 100136 |
-| 82 | 医用热疗灯 | medical hyperthermia lamp |  |
+| 82 | 医用热疗灯 | heat therapy lamps for medical use |  |
 | 83 | 电热敷布（外科） | thermo-electric compresses [surgery] | 100059 |
 | 84 | 医用X光防护装置 | protection devices against X-rays, for medical purposes | 100137 |
 | 85 | 医疗用脑机接口电极 | medical brain-computer interface electrode |  |
 | 86 | 磁共振成像诊断仪器 | magnetic resonance imaging diagnostic apparatus |  |
 | 87 | 医用镭管 | radium tubes for medical purposes | 100017 |
 | 88 | 医用X光产生装置和设备 | apparatus and installations for the production of X-rays, for medical purposes | 100131 |
+| 89 | 医用射频发生器 | radiofrequency generators for medical purposes | 100354 |
 
 ### 1004 — 医疗用辅助器具、设备和用品
+
+[Browse group 1004 and check cross-search notes](https://china-trademark.net/classification/1004.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -652,21 +663,21 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 5 | 医学检查手套 | medical examination gloves |  |
 | 6 | 带轮担架 | stretchers, wheeled | 100036 |
 | 7 | 用于防止打鼾的治疗用鼻夹 | therapeutic nasal clips for preventing snoring |  |
-| 8 | 卧床病人用尿壶 | urinals being vessels | 100110 |
-| 9 | 病人身上伤痛处防压垫 | pads for preventing pressure sores on patient bodies | 100195 |
+| 8 | 卧床病人用尿壶 | urinals for bedridden patients | 100110 |
+| 9 | 病人身上伤痛处防压垫 | pads to relieve pressure on sore or injured areas of the body | 100195 |
 | 10 | 失禁用床垫 | incontinence mattress |  |
 | 11 | 指压带 | acupressure bands | 100265 |
 | 12 | 病人检查袍 | patient examination gowns | 100268 |
 | 13 | 生物磁疗环 | biomagnetic rings for therapeutic or medical purposes | 100269 |
 | 14 | 药丸压碎器 | pill crushers | 100272 |
-| 15 | 肥胖症病人用担架 | stretcher for obese patients |  |
+| 15 | 肥胖症病人用担架 | bariatric stretchers |  |
 | 16 | 月经杯 | menstrual cups | 100241 |
 | 17 | 医用助听器械 | medical hearing aid apparatus |  |
 | 18 | 医院用轮床 | hospital wheeled bed |  |
 | 19 | 医用防尘卫生口罩 | medical dustproof sanitary mask |  |
 | 20 | 医用隔尘卫生口罩 | medical dust-isolating sanitary mask |  |
-| 21 | 医用滴眼管 | medical eye drop tube |  |
-| 22 | 医用洗耳球 | medical ear washing bulb |  |
+| 21 | 医用滴眼管 | eye droppers for medical use |  |
+| 22 | 医用洗耳球 | ear irrigation bulbs for medical use |  |
 | 23 | 医用肘部托架 | medical elbow support |  |
 | 24 | 医院用病床 | hospital beds | 100313 |
 | 25 | 宠物用除虱梳 | pet lice comb |  |
@@ -674,10 +685,10 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 27 | 医用颈椎枕 | medical cervical pillow |  |
 | 28 | 卫生口罩 | sanitary masks | 100302 |
 | 29 | 口罩 | face masks | C100010 |
-| 30 | 手术用消毒盖布 | surgical drapes | 100207 |
-| 31 | 病床用吸水床单 | draw-sheets for sick beds | 100013 |
+| 30 | 手术用消毒盖布 | sterile surgical drapes | 100207 |
+| 31 | 病床用吸水床单 | absorbent sheets for hospital beds | 100013 |
 | 32 | 助听器 | hearing aids | 100005 |
-| 33 | 脐疝带 | umbilical belts | 100121 |
+| 33 | 脐疝带 | umbilical hernia belts | 100121 |
 | 34 | 医用防护面罩 | protective masks for medical purposes | 100283 |
 | 35 | 医用护肘 | medical elbow protector |  |
 | 36 | 造瘘袋 | ostomy bag |  |
@@ -689,25 +700,25 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 42 | 听力保护器 | hearing protectors | 100124 |
 | 43 | 抗风湿手环 | anti-rheumatism bracelets | 100250 |
 | 44 | 抗风湿指环 | anti-rheumatism rings | 100251 |
-| 45 | 手术衣 | clothing especially for operating rooms | 100200 |
+| 45 | 手术衣 | surgical gowns |  |
 | 46 | 医用膝关节护具 | medical knee protector |  |
-| 47 | 带有内窥镜的便携式挖耳勺 | portable earpicks with endoscopy function | 100299 |
+| 47 | 带有内窥镜的便携式挖耳勺 | portable ear picks with built-in endoscopes | 100299 |
 | 48 | 可重复使用的纱布制卫生口罩 | reusable sanitary masks made of gauze | 100303 |
 | 49 | 震颤患者用勺 | spoons for patients with tremor | 100305 |
 | 50 | 医用冰袋托 | medical ice bag holder |  |
 | 51 | 医院用检验台 | hospital examination table |  |
 | 52 | 治疗用重力毯 | therapeutic weighted blanket |  |
-| 53 | 月经杯（女性生理期用阴道内置器具） | menstrual cup (vaginal internal apparatus for women's periods) |  |
+| 53 | 月经杯（女性生理期用阴道内置器具） | menstrual cups [intravaginal devices for menstrual use] |  |
 | 54 | 防风湿手环 | anti-rheumatic wristband |  |
 | 55 | 防风湿指环 | anti-rheumatic ring |  |
 | 56 | 医用手镯 | bracelets for medical purposes | 100252 |
-| 57 | 急救用热敷袋 | thermal packs for first aid purposes | 100209 |
+| 57 | 急救用热敷袋 | heat packs for first aid | 100209 |
 | 58 | 医用面罩 | medical mask |  |
 | 59 | 医用垫 | cushions for medical purposes | 100064 |
 | 60 | 切药片器 | pill cutter |  |
 | 61 | 医用靴 | boots for medical purposes | 100031 |
 | 62 | 医用充气垫 | medical inflatable cushion |  |
-| 63 | 病人身上伤痛处防压垫（袋） | anti-pressure pad (bag) for patient's painful areas |  |
+| 63 | 病人身上伤痛处防压垫（袋） | pads or bags for relieving pressure on sore or injured areas of the body |  |
 | 64 | 医用气垫 | medical air cushion |  |
 | 65 | 医用足底按摩拖鞋 | medical foot massage slippers |  |
 | 66 | 治疗用一次性热敷蒸汽面罩 | disposable steam-heated masks for therapeutic purposes | 100288 |
@@ -716,7 +727,7 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 69 | 解剖台 | dissection table |  |
 | 70 | 电动操作的助听器 | electrically operated hearing aid |  |
 | 71 | （医院用来移动病人的）轮床 | wheeled bed (for moving patients in hospital) |  |
-| 72 | 医疗器械、注射器和其他医疗污染废物的专用处理容器 | specialized disposal container for medical apparatus, syringes and other medical contaminated waste |  |
+| 72 | 医疗器械、注射器和其他医疗污染废物的专用处理容器 | special containers for the disposal of medical instruments, syringes and other contaminated medical waste |  |
 | 73 | 已配备医疗设备的隔离间 | isolation booths fitted with medical equipment | 100323 |
 | 74 | 喇叭状助听器 | ear trumpets | 100006 |
 | 75 | 医用样本杯 | medical sample cup |  |
@@ -724,26 +735,26 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 77 | 无菌罩布（外科用） | sterile sheets, surgical | 100172 |
 | 78 | 数码助听器 | digital hearing aid |  |
 | 79 | 病人用担架 | patient stretcher |  |
-| 80 | 兽医用伊丽莎白项圈 | veterinary elizabethan collar |  |
+| 80 | 兽医用伊丽莎白项圈 | Elizabethan collars for veterinary use |  |
 | 81 | 医用磁性手镯 | medical magnetic bracelet |  |
 | 82 | 医用入鼻式过滤器 | medical nasal filter |  |
 | 83 | 医用气枕 | medical air pillow |  |
 | 84 | 医用防护服 | medical protective clothing |  |
-| 85 | 卧床病人用便盆 | bed pans | 100025 |
+| 85 | 卧床病人用便盆 | bedpans for bedridden patients | 100025 |
 | 86 | 急救用冷却垫 | first-aid cooling pad |  |
 | 87 | 游泳用耳塞 | ear plugs for swimmers | 100316 |
 | 88 | 病人用安全约束装置 | patient safety restraint apparatus |  |
-| 89 | 无纺布制医用消毒盖布 | non-woven medical disinfection drape |  |
+| 89 | 无纺布制医用消毒盖布 | sterile nonwoven drapes for medical use |  |
 | 90 | 隔音用耳塞（非医用） | sound-insulating earplug (non-medical) |  |
 | 91 | 医用气褥垫 | medical air mattress |  |
 | 92 | 医用冷敷贴 | cooling patches for medical purposes | 100260 |
 | 93 | 烧伤患者专用床 | special bed for burn patients |  |
-| 94 | 听力保护器（无复制和传送声音功能） | hearing protector (without sound reproduction and transmission function) |  |
+| 94 | 听力保护器（无复制和传送声音功能） | hearing protectors without sound reproduction or transmission capabilities |  |
 | 95 | 分娩褥垫 | childbirth mattresses | 100004 |
 | 96 | 疝气带 | hernia trusses | 100039 |
-| 97 | 残疾人移位专用吊索 | sling specially for disabled person transfer |  |
+| 97 | 残疾人移位专用吊索 | transfer slings adapted for people with disabilities |  |
 | 98 | 医用手套 | gloves for medical purposes | 100043 |
-| 99 | 医用喂药杯 | medical medication cup |  |
+| 99 | 医用喂药杯 | cups for administering medication for medical use |  |
 | 100 | 外科口罩 | surgical mask |  |
 | 101 | 失禁用垫单 | incontinence sheets | 100014 |
 | 102 | 可重复使用的防病毒感染卫生口罩 | reusable sanitary mask for preventing viral infection |  |
@@ -762,12 +773,12 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 115 | 医用卫生口罩 | medical sanitary mask |  |
 | 116 | 外科用海绵 | surgical sponges | 100053 |
 | 117 | 失眠用催眠枕头 | soporific pillows for insomnia | 100101 |
-| 118 | 滴眼药水辅助器 | eye drop assist apparatus |  |
+| 118 | 滴眼药水辅助器 | aids for administering eye drops |  |
 | 119 | 担架 | stretcher |  |
 | 120 | 置于浴缸上的肢体残障人士专用洗澡板 | bath boards adapted for persons with physical disabilities | 100321 |
 | 121 | 带有降噪功能的助听器 | hearing aid with noise reduction function |  |
 | 122 | 挖耳勺 | ear picks | 100071 |
-| 123 | 呕吐盘 | vomit tray |  |
+| 123 | 呕吐盘 | emesis basins |  |
 | 124 | 救护车用担架 | ambulance stretchers | 100037 |
 | 125 | 医用充气床垫 | air mattresses for medical purposes | 100163 |
 | 126 | 医用腹部护垫 | medical abdominal pad |  |
@@ -806,15 +817,19 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 159 | 肛门脱垂带 | anal prolapse belt |  |
 | 160 | 医用耳塞 | medical earplug |  |
 | 161 | 大便座椅 | commode chairs | 100210 |
+| 162 | 手术室用无菌刷手服 | sterile surgical scrubs for operating rooms | 100356 |
+| 163 | 手术室用无菌服 | sterile garments for operating rooms | 100200 |
 
 ### 1005 — 奶嘴，奶瓶
+
+[Browse group 1005 and check cross-search notes](https://china-trademark.net/classification/1005.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 母乳存储瓶 | breast milk storage bottle |  |
 | 2 | 婴儿奶瓶的奶嘴 | nipple for baby bottles |  |
 | 3 | 婴儿牙龈按摩器 | gum massagers for babies | 100271 |
-| 4 | 婴儿安抚奶嘴用带链夹 | clips for dummies | 100266 |
+| 4 | 婴儿安抚奶嘴用带链夹 | pacifier clips with chains for babies | 100266 |
 | 5 | 吸奶器专用包 | bags specially adapted for breast pumps |  |
 | 6 | 喂奶瓶 | feeding bottle |  |
 | 7 | 婴儿用安抚奶嘴 | dummies for babies | 100145 |
@@ -825,9 +840,11 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 12 | 出牙咬环 | teething rings | 100018 |
 | 13 | 奶瓶 | feeding bottles | 100028 |
 | 14 | 阻止幼儿吮吸用塑料拇指套 | plastic thumb guard to prevent infant thumb-sucking |  |
-| 15 | 婴儿用奶嘴式喂辅食器 | baby feeding dummies | 100254 |
+| 15 | 婴儿用奶嘴式喂辅食器 | pacifier-style feeders for introducing solid foods to infants | 100254 |
 
 ### 1006 — 性用品
+
+[Browse group 1006 and check cross-search notes](https://china-trademark.net/classification/1006.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -844,6 +861,8 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 
 ### 1007 — 假肢，假发和假器官
 
+[Browse group 1007 and check cross-search notes](https://china-trademark.net/classification/1007.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 人造心脏瓣膜 | artificial heart valve |  |
@@ -857,8 +876,8 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 9 | 人造骨 | artificial bone |  |
 | 10 | 人造颚 | artificial jaws | 100111 |
 | 11 | 植入用人造骨 | artificial bone for implantation |  |
-| 12 | 外科移植用假眼球 | lenses [intraocular prostheses] for surgical implantation | 100194 |
-| 13 | 外科整形用人造髋关节 | artificial hip joint for orthopedic plastic surgery |  |
+| 12 | 外科移植用假眼球 | prosthetic eyes for surgical implantation | 100194 |
+| 13 | 外科整形用人造髋关节 | artificial hip joints for reconstructive surgery |  |
 | 14 | 人造角膜 | artificial cornea |  |
 | 15 | 外科用人造皮肤 | artificial skin for surgical purposes | 100125 |
 | 16 | 人工晶体 | intraocular lens |  |
@@ -870,8 +889,8 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 22 | 人造软骨 | artificial cartilage |  |
 | 23 | 骨植入物（人造材料） | bone implant (artificial material) |  |
 | 24 | 假肢 | artificial limbs | 100117 |
-| 25 | 医用机械外骨骼 | robotic exoskeleton suits for medical purposes | 100264 |
-| 26 | 植发用毛发 | hair prostheses | 100192 |
+| 25 | 医用机械外骨骼 | mechanical exoskeletons for medical use | 100264 |
+| 26 | 植发用毛发 | hair for transplantation | 100192 |
 | 27 | 人造材料制人工耳蜗 | cochlear implants made of artificial materials |  |
 | 28 | 人造血管移植物 | artificial blood vessel graft |  |
 | 29 | 人造乳房植入物 | artificial breast implant |  |
@@ -890,11 +909,13 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 42 | 人造韧带 | artificial ligament |  |
 | 43 | 人造心脏 | artificial heart |  |
 | 44 | 移植物（人造材料） | graft (artificial material) |  |
-| 45 | 用于固定假肢的假肢接受腔 | prosthetic socket for securing prosthesis |  |
+| 45 | 用于固定假肢的假肢接受腔 | prosthetic sockets for securing artificial limbs |  |
 | 46 | 内置假体 | internal prosthesis |  |
 | 47 | 外科植入用心瓣膜 | surgically implantable heart valve |  |
 
 ### 1008 — 矫形矫正用品
+
+[Browse group 1008 and check cross-search notes](https://china-trademark.net/classification/1008.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -918,18 +939,18 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 18 | 外科用弹力袜 | elastic stockings for surgical purposes | 100165 |
 | 19 | 矫形用鞋内底 | orthopedic shoe insole |  |
 | 20 | 矫形带 | orthopaedic belts | 100047 |
-| 21 | 畸形足矫形器械 | clubfoot orthopedic apparatus |  |
+| 21 | 畸形足矫形器械 | orthopaedic devices for correcting foot deformities |  |
 | 22 | 医用踝部支具 | medical ankle orthosis |  |
 | 23 | 颈托 | cervical collar |  |
 | 24 | 带轮助行器 | wheeled walkers to aid mobility | 100256 |
 | 25 | 手指夹板 | finger splint |  |
 | 26 | 矫形用关节绷带 | orthopedic joint bandage |  |
-| 27 | 石膏夹板（外科） | splints, surgical | 100021 |
+| 27 | 石膏夹板（外科） | plaster splints for surgical use | 100021 |
 | 28 | 下腹托带 | hypogastric belts | 100002 |
 | 29 | 矫形用支撑物 | orthopedic support |  |
 | 30 | 矫形用石膏绷带 | plaster bandages for orthopaedic purposes | 100206 |
 | 31 | 医用穿戴式步行辅助机器人 | medical wearable walking-assistance robot |  |
-| 32 | 紧身腹围 | abdominal corsets | 100003 |
+| 32 | 紧身腹围 | abdominal corsets |  |
 | 33 | 非包扎用弹性绷带 | elastic bandages, not for dressings | 100022 |
 | 34 | 矫形鞋底 | orthopaedic soles | 100171 |
 | 35 | 拐杖 | crutches | 100168 |
@@ -941,14 +962,14 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 41 | 矫形垫 | orthopedic pad |  |
 | 42 | 压力衣 | compression garments | 100233 |
 | 43 | 矫形护具用衬垫 | padding for orthopedic braces |  |
-| 44 | 静脉曲张用长袜 | stockings for varices | 100166 |
+| 44 | 静脉曲张用长袜 | stockings for varicose veins | 100166 |
 | 45 | 吊带（支撑绷带） | slings [support bandages] | 100217 |
 | 46 | 医用助行器 | walking aids for medical purposes | 100346 |
 | 47 | 医用孕妇托腹带 | medical maternity support belt |  |
 | 48 | 拐杖头 | tips for crutches | 100126 |
-| 49 | 梯度压力袜 | gradient compression stockings |  |
+| 49 | 梯度压力袜 | graduated compression stockings |  |
 | 50 | 矫形袜 | orthopedic socks |  |
-| 51 | 拘束衣 | strait jackets | 100041 |
+| 51 | 拘束衣 | straitjackets | 100041 |
 | 52 | 医用吊带 | medical sling |  |
 | 53 | 伤残人用拐杖 | crutches for disabled persons |  |
 | 54 | 残障者用助行架 | walking frames for persons with disabilities | 100226 |
@@ -964,8 +985,11 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 64 | 矫形鞋垫 | orthopedic insole |  |
 | 65 | 腹带（医用） | abdominal belt (medical) |  |
 | 66 | 术后压力衣 | postoperative compression garment |  |
+| 67 | 视力障碍者用手杖 | walking sticks for people with visual impairments | 100352 |
 
 ### 1009 — 缝合用材料
+
+[Browse group 1009 and check cross-search notes](https://china-trademark.net/classification/1009.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -980,15 +1004,20 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 9 | 外科用缝合材料 | surgical suture material |  |
 | 10 | 缝合材料 | suture materials | 100149 |
 
-### 1010 — 类似群 1010
+### 1010 — 宠物用医疗辅助器具
+
+[Browse group 1010 and check cross-search notes](https://china-trademark.net/classification/1010.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 宠物用助听器 | hearing aids for pets |  |
-| 2 | 宠物助行器 | mobility aids for pets | 100327 |
-| 3 | 宠物用太阳镜 | pet sunglasses | 100340 |
+| 2 | 宠物助行器 | mobility aids for pets |  |
+| 3 | 宠物用太阳镜 | sunglasses for pets | 100340 |
+| 4 | 行动不便宠物用助行器 | walking aids for pets with impaired mobility | 100327 |
 
 ### 1011 — 类似群 1011
+
+[Browse group 1011 and check cross-search notes](https://china-trademark.net/classification/1011.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -1002,17 +1031,17 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 8 | 太阳镜挂绳 | sunglasses lanyard |  |
 | 9 | 夹鼻眼镜挂绳 | pince-nez lanyard |  |
 | 10 | 眼镜挂绳 | eyeglass cords | 100332 |
-| 11 | 色觉缺陷矫正眼镜 | color-deficiency corrective glasses | 100333 |
+| 11 | 色觉缺陷矫正眼镜 | spectacles for correcting colour vision deficiency | 100333 |
 | 12 | 眼镜盒 | spectacle cases | 100334 |
-| 13 | 眼镜套 | spectacle cases | 100334 |
+| 13 | 眼镜套 | spectacle sleeves | 100334 |
 | 14 | 隐形眼镜 | contact lenses | 100335 |
 | 15 | 隐形眼镜盒 | containers for contact lenses | 100336 |
-| 16 | 具有超声波清洗功能的隐形眼镜盒 | contact lens case with ultrasonic cleaning function | 100337 |
+| 16 | 具有超声波清洗功能的隐形眼镜盒 | contact lens cases incorporating ultrasonic cleaning functions | 100337 |
 | 17 | 矫正镜片 | corrective lenses | 100338 |
 | 18 | 防眩光眼镜 | anti-glare glasses | 100341 |
 | 19 | 夹鼻眼镜 | pince-nez | 100342 |
 | 20 | 太阳镜 | sunglasses | 100339 |
-| 21 | 老花镜 | reading glasses |  |
+| 21 | 老花镜 | glasses for presbyopia |  |
 | 22 | 眼镜（光学） | spectacles (optical) |  |
 | 23 | 太阳镜框 | sunglass frames |  |
 | 24 | 眼镜用鼻托 | spectacle nose pads |  |
@@ -1024,6 +1053,7 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 30 | 眼镜链 | eyeglass chains | 100331 |
 | 31 | 隐形眼镜用吸棒 | suction holders for contact lenses |  |
 | 32 | 眼镜用硅胶鼻托 | silicone nose pads for spectacles |  |
+| 33 | 辅助人眼调焦功能的电子眼镜 | electronic eyeglasses to assist the eyes in focusing | 100358 |
 
 ---
 
@@ -1031,4 +1061,4 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*Snapshot synced 18 November 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

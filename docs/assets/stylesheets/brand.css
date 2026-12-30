@@ -63,3 +63,6 @@
   .md-typeset .stat span {font-size: .5rem; letter-spacing: 0;}
   .md-typeset .hero__actions>p,.md-typeset .hero__actions .md-button {width: 100%; text-align: center;}
 }
+
+/* Preserve brand casing. */
+.md-nav--primary .md-nav__title, .cntm-wordmark, .hero__eyebrow { text-transform: none; }

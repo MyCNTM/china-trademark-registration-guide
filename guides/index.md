@@ -1,6 +1,6 @@
 # China trademark filing guides
 
-Practical guidance for planning a China filing, maintained by [MY CNTM](https://china-trademark.net/). Reviewed 18 November 2026.
+Practical guidance for planning a China filing, maintained by [MyCNTM](https://china-trademark.net/). Reviewed 18 November 2026.
 
 | Your question | Start here |
 |---|---|

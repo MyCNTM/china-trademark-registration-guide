@@ -1,12 +1,12 @@
-# Class 26 — Fancy goods / 钮扣拉链
+# Class 26 — 钮扣拉链 / Sewing notions and trimmings
 
 [← Class 25](class-25-clothing.md) · [All 45 classes](README.md) · [Class 27 →](class-27-floor-coverings.md) · [Search in Class 26](search.md?class=26)
 
-> **Nice Classification, Class 26** — 10 similar groups (类似群) and **260 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 26** — 10 similar groups (类似群) and **261 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
-| **钮扣拉链** | **Fancy goods** |
+| **钮扣拉链** | **Sewing notions and trimmings** |
 
 **Class heading (中文)**
 
@@ -23,7 +23,7 @@ Lace and embroidery, ribbons and braid; buttons, hooks and eyes, pins and needle
 | 群组 | 类似群名称 | 商品项数 |
 |---|---|---|
 | 2601 | 花边，饰品及编带 | 58 |
-| 2602 | 不属别类的服饰品，饰针 | 64 |
+| 2602 | 不属别类的服饰品，饰针 | 65 |
 | 2603 | 钮扣，领钩扣，拉链 | 41 |
 | 2604 | 假发，假胡须 | 20 |
 | 2605 | 缝纫用具（线除外） | 38 |
@@ -37,25 +37,27 @@ Lace and embroidery, ribbons and braid; buttons, hooks and eyes, pins and needle
 
 ### 2601 — 花边，饰品及编带
 
+[Browse group 2601 and check cross-search notes](https://china-trademark.net/classification/2601.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 朝鲜发饰用束发丝带（唐只） | hair ribbons (tang-only) for use in Korean hairstyles |  |
-| 2 | 服装镶边用双绞带 | double-twisted belts for clothing trim |  |
+| 1 | 朝鲜发饰用束发丝带（唐只） | ribbons for tying hair in traditional Korean hairstyles |  |
+| 2 | 服装镶边用双绞带 | double-twisted braid for trimming clothing |  |
 | 3 | 绣花饰品 | embroidered decorations |  |
 | 4 | 线轮带 | wire reel | C260009 |
-| 5 | 饰带（缝纫用品） | decorative belts (sewing supplies) |  |
+| 5 | 饰带（缝纫用品） | decorative ribbons [haberdashery] |  |
 | 6 | 服装用挂绳 | lanyard cords for clothing | 260150 |
 | 7 | 胸罩延长带 | bra extension straps |  |
 | 8 | 胸罩肩带延长带 | bra strap extenders | 260155 |
 | 9 | 衣服饰边 | edgings for clothing | 260018 |
 | 10 | 荷包袋 | pocket pouch | C260011 |
-| 11 | 帽边 | brim of the hat | C260002 |
-| 12 | 纺织材料制饰带 | decorative belts made from textile materials |  |
+| 11 | 帽边 | hat edgings | C260002 |
+| 12 | 纺织材料制饰带 | decorative ribbons of textile |  |
 | 13 | 裙子荷叶边 | skirt flounces | 260084 |
-| 14 | 包装用纺织带 | textile belts for packaging |  |
+| 14 | 包装用纺织带 | textile ribbons for packaging |  |
 | 15 | 提花花边 | jacquard lace |  |
-| 16 | 装饰饰带 | decorative belts |  |
-| 17 | 束发用松紧带 | elastic belts for hair |  |
+| 16 | 装饰饰带 | decorative ribbons |  |
+| 17 | 束发用松紧带 | hair elastics |  |
 | 18 | 马尾辫发带 | ponytail hair bands |  |
 | 19 | 假褶边 | false hems | 260056 |
 | 20 | 流苏（缝纫用品） | tassels [haberdashery] | 260063 |
@@ -66,20 +68,20 @@ Lace and embroidery, ribbons and braid; buttons, hooks and eyes, pins and needle
 | 25 | 饰边带 | cords for trimming | 260096 |
 | 26 | 花边 | lace for edgings | 260019 |
 | 27 | 金线制绣品 | gold embroidery | 260094 |
-| 28 | 绳编工艺品 | rope woven handicrafts | C260023 |
+| 28 | 绳编工艺品 | handicrafts made of braided cord | C260023 |
 | 29 | 服装褶边 | frills for clothing | 260086 |
 | 30 | 饰边小环（花边） | picot [lace] | 260080 |
 | 31 | 花线扎带 | flower string tie | C260008 |
-| 32 | 花哨的小商品（绣制品） | embroidery | 260028 |
+| 32 | 花哨的小商品（绣制品） | fancy goods [embroidery] | 260028 |
 | 33 | 花彩装饰（绣制品） | festoons [embroidery] | 260057 |
 | 34 | 刺绣品 | embroidery | 260028 |
-| 35 | 衣服的金银饰带 | lace trimmings | 260068 |
+| 35 | 衣服的金银饰带 | gold and silver braid for clothing | 260068 |
 | 36 | 花边饰品 | lace trimmings | 260068 |
 | 37 | 橡胶发带 | rubber hair bands |  |
 | 38 | 帽带 | hatbands | 260139 |
 | 39 | 拉链带 | zipper tape | C260005 |
 | 40 | 窗帘边幅带 | tapes for curtain headings | 260120 |
-| 41 | 衣边带 | cords for clothing | 260047 |
+| 41 | 衣边带 | edging tapes for clothing | 260047 |
 | 42 | 绣金制品 | gold-embroidered products |  |
 | 43 | 线带 | ribbon | C260006 |
 | 44 | 松紧带 | elastic ribbons | 260095 |
@@ -87,18 +89,20 @@ Lace and embroidery, ribbons and braid; buttons, hooks and eyes, pins and needle
 | 46 | 发带 | hair bands | 260013 |
 | 47 | 胸罩加长排扣 | bra extenders | 260154 |
 | 48 | 箍袖带 | expanding bands for holding sleeves | 260023 |
-| 49 | 梭结花边 | knotted lace |  |
-| 50 | 飘带 | ribbon | C260007 |
+| 49 | 梭结花边 | tatted lace |  |
+| 50 | 飘带 | streamers [ribbons] | C260007 |
 | 51 | 银线制绣品 | silver embroidery | 260093 |
-| 52 | 编带 | braid belts |  |
+| 52 | 编带 | braids [haberdashery] |  |
 | 53 | 毛线花边 | woollen laces | 260067 |
 | 54 | 花边（除刺绣花边） | lace (except embroidered lace) |  |
 | 55 | 背包带 | backpack straps | C260003 |
 | 56 | 褶边（花边） | frills [lacework] | 260066 |
-| 57 | 服装镶边带 | trimming belts for clothing |  |
-| 58 | 丝边 | lace trim | C260001 |
+| 57 | 服装镶边带 | trimming tapes for clothing |  |
+| 58 | 丝边 | silk edgings | C260001 |
 
 ### 2602 — 不属别类的服饰品，饰针
+
+[Browse group 2602 and check cross-search notes](https://china-trademark.net/classification/2602.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -115,7 +119,7 @@ Lace and embroidery, ribbons and braid; buttons, hooks and eyes, pins and needle
 | 11 | 发扣 | hair clips |  |
 | 12 | 非贵金属制佩戴徽章 | badges for wear, not of precious metal | 260101 |
 | 13 | 衣服装饰用亮片 | spangles for clothing | 260077 |
-| 14 | 臂带（服装配件） | brassards | 260024 |
+| 14 | 臂带（服装配件） | armbands [clothing accessories] | 260024 |
 | 15 | 胸针（服装配件） | brooches [clothing accessories] | 260027 |
 | 16 | 发针 | hair pins | 260041 |
 | 17 | 臂章 | brassards | 260024 |
@@ -127,11 +131,11 @@ Lace and embroidery, ribbons and braid; buttons, hooks and eyes, pins and needle
 | 23 | 标记别针 | marking pins |  |
 | 24 | 帽子用非装饰别针 | non-decorative pins for hats |  |
 | 25 | 梳子状的发饰品 | comb-shaped hair accessory |  |
-| 26 | 日式传统发型发髻用穗状装饰物 | tassel ornament for Japanese traditional hairstyles |  |
+| 26 | 日式传统发型发髻用穗状装饰物 | tasselled ornaments for hair buns in traditional Japanese hairstyles |  |
 | 27 | 固定别针 | safety pins |  |
 | 28 | 和服带留 | obi clips (kimono sash clasps) |  |
 | 29 | 服装用人造花 | artificial flowers for clothing |  |
-| 30 | 非贵金属制鞋饰品 | non-precious metal shoe accessories |  |
+| 30 | 非贵金属制鞋饰品 | shoe ornaments of non-precious metal |  |
 | 31 | 电和非电的发卷（非手工具） | hair curlers, electric and non-electric, other than hand implements | 260127 |
 | 32 | 服装用胸针 | clothing brooch |  |
 | 33 | 非用于制造珠宝的珠子（服饰用） | beads for clothing, other than for use in the manufacture of jewellery |  |
@@ -149,16 +153,16 @@ Lace and embroidery, ribbons and braid; buttons, hooks and eyes, pins and needle
 | 45 | 小饰物（非首饰、非钥匙圈、非钥匙链用） | charms, other than for jewellery, key rings or key chains | 260133 |
 | 46 | 羽毛饰边 | feather trimmings |  |
 | 47 | 帽用别针（非首饰） | hat pins, other than jewellery | 260143 |
-| 48 | 发爪夹 | claw clip |  |
+| 48 | 发爪夹 | hair claw clips |  |
 | 49 | 帽用饰物 | hat trimmings | 260016 |
 | 50 | 鞋用饰物 | shoe trimmings | 260035 |
-| 51 | 云母亮片（服饰用） | mica spangles | 260071 |
+| 51 | 云母亮片（服饰用） | mica spangles for clothing | 260071 |
 | 52 | 卷发夹 | hair curling pins | 260039 |
 | 53 | 安全别针 | safety pin |  |
 | 54 | 别针（非首饰） | pins, other than jewellery | 260100 |
 | 55 | 羽毛（服装饰件） | feathers [clothing accessories] | 260082 |
 | 56 | 别针徽章扣 | pinback buttons | 260156 |
-| 57 | 卷发器（非手工具） | curling iron (not a hand tool) |  |
+| 57 | 卷发器（非手工具） | hair curlers, other than hand implements |  |
 | 58 | 发圈 | hair tie |  |
 | 59 | 玫瑰花饰（缝纫用品） | rosettes [haberdashery] | 260085 |
 | 60 | 装饰徽章（扣） | ornamental novelty badges [buttons] | 260113 |
@@ -166,8 +170,11 @@ Lace and embroidery, ribbons and braid; buttons, hooks and eyes, pins and needle
 | 62 | 头饰（小绒球） | top-knots [pompoms] | 260083 |
 | 63 | 长别针 | bodkins | 260090 |
 | 64 | 头发装饰品 | decorative articles for the hair | 260038 |
+| 65 | 包用装饰性小饰物 | decorative charms for bags | 260160 |
 
 ### 2603 — 钮扣，领钩扣，拉链
+
+[Browse group 2603 and check cross-search notes](https://china-trademark.net/classification/2603.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -177,37 +184,37 @@ Lace and embroidery, ribbons and braid; buttons, hooks and eyes, pins and needle
 | 4 | 鞋和靴用金属扣 | metal buckles for shoes and boots |  |
 | 5 | 包用扣钩 | clasps for bags | 260148 |
 | 6 | 零钱包用扣钩 | clasps for coin purses | 260152 |
-| 7 | 贵金属制皮带扣（服装用） | precious metal-made belt buckles (for clothing) |  |
+| 7 | 贵金属制皮带扣（服装用） | belt buckles of precious metal for clothing |  |
 | 8 | 皮带扣 | belt clasps | 260031 |
 | 9 | 鞋眼 | shoe eyelets | 260036 |
 | 10 | 包用拉链 | zippers for bags | 260087 |
-| 11 | 女衫纽扣 | blouse fasteners | 260048 |
+| 11 | 女衫纽扣 | blouse buttons | 260048 |
 | 12 | 地毯钩 | rug hooks | 260122 |
 | 13 | 服装扣眼 | eyelets for clothing | 260073 |
 | 14 | 纽扣 | buttons | 260021 |
 | 15 | 内衣胶带 | lingerie tapes | 260145 |
 | 16 | 服装纽扣 | clothing buttons |  |
-| 17 | 花式纽扣 | decorative buttons |  |
-| 18 | 服装带扣（服装扣） | clothing buttons (clothing fasteners) |  |
-| 19 | 揿扣（按扣和揿钮） | press studs (push studs and press buttons) |  |
-| 20 | 贵金属制扣子（服装配件） | metallic buttons (clothing accessories) |  |
+| 17 | 花式纽扣 | fancy buttons |  |
+| 18 | 服装带扣（服装扣） | buckles for clothing [clothing fasteners] |  |
+| 19 | 揿扣（按扣和揿钮） | press studs [snap fasteners] |  |
+| 20 | 贵金属制扣子（服装配件） | buttons of precious metal [clothing accessories] |  |
 | 21 | 装饰纽扣 | decorative buttons |  |
-| 22 | 粘扣带 | sticky fastening tape |  |
-| 23 | 日式厚底夹角袜用绊扣 | Japanese-style thick-soled cross-toe socks with hook-and-loop fasteners |  |
-| 24 | 胸衣扣 | blouse fasteners | 260048 |
-| 25 | 手提袋拉链 | zippers for bags | 260087 |
+| 22 | 粘扣带 | hook-and-loop fastening tape |  |
+| 23 | 日式厚底夹角袜用绊扣 | clasps for Japanese thick-soled split-toe socks |  |
+| 24 | 胸衣扣 | dress body fasteners | 260048 |
+| 25 | 手提袋拉链 | zippers for carrier bags | 260087 |
 | 26 | 服装扣 | fastenings for clothing | 260010 |
 | 27 | 扣子（服装配件） | buckles [clothing accessories] | 260097 |
 | 28 | 吊带钩扣 | fastenings for suspenders | 260026 |
 | 29 | 鞋钩 | shoe hooks | 260033 |
 | 30 | 紧身胸衣钩 | hooks for corsets | 260098 |
 | 31 | 衬衫纽扣 | shirt buttons |  |
-| 32 | 尼龙搭扣 | nylon fasteners | C260012 |
+| 32 | 尼龙搭扣 | nylon hook-and-loop fasteners | C260012 |
 | 33 | 骑自行车者用的裤夹 | trouser clips for cyclists | 260119 |
 | 34 | 背带钩扣 | fastenings for suspenders | 260026 |
 | 35 | 挂钩（缝纫用品） | hooks [haberdashery] | 260052 |
 | 36 | 搭扣带 | hook and pile fastening tapes | 260116 |
-| 37 | 拉链拉头 | zipper puller |  |
+| 37 | 拉链拉头 | zipper sliders |  |
 | 38 | 铆钉钮扣 | rivet buttons |  |
 | 39 | 揿扣 | snap fasteners | 260022 |
 | 40 | 鞋扣 | shoe buckles | 260088 |
@@ -215,9 +222,11 @@ Lace and embroidery, ribbons and braid; buttons, hooks and eyes, pins and needle
 
 ### 2604 — 假发，假胡须
 
+[Browse group 2604 and check cross-search notes](https://china-trademark.net/classification/2604.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 发束 | plaited hair | 260044 |
+| 1 | 发束 | tresses of hair | 260044 |
 | 2 | 接发片 | hair extensions | 260125 |
 | 3 | 遮秃假发 | toupees | 260089 |
 | 4 | 假胡子 | fake beard |  |
@@ -225,12 +234,12 @@ Lace and embroidery, ribbons and braid; buttons, hooks and eyes, pins and needle
 | 6 | 假发套 | wigs | 260079 |
 | 7 | 编织式人造发片 | braided synthetic hair pieces |  |
 | 8 | 编织式真人毛发发片 | braided human hair pieces |  |
-| 9 | 发辫 | plaited hair | 260044 |
-| 10 | 日式传统发型用假发 | Japanese traditional hairstyles using wigs |  |
-| 11 | 日式传统发型的燕尾部分用假发 | wigs for the tapered part of traditional Japanese hairstyles |  |
-| 12 | 日式传统发型用假发绺 | Japanese traditional hairstyles using fake hair braids |  |
-| 13 | 遮秃假发（假发） | baldness-concealing wigs (wigs) |  |
-| 14 | 日式传统发型用假发髻 | Japanese traditional hairstyles using fake buns |  |
+| 9 | 发辫 | hair braids | 260044 |
+| 10 | 日式传统发型用假发 | wigs for traditional Japanese hairstyles |  |
+| 11 | 日式传统发型的燕尾部分用假发 | hairpieces for the swallowtail section of traditional Japanese hairstyles |  |
+| 12 | 日式传统发型用假发绺 | false locks of hair for traditional Japanese hairstyles |  |
+| 13 | 遮秃假发（假发） | toupees [wigs] |  |
+| 14 | 日式传统发型用假发髻 | false hair buns for traditional Japanese hairstyles |  |
 | 15 | 小丑假发 | clown wig |  |
 | 16 | 人类的头发 | human hair | 260126 |
 | 17 | 假髭 | false moustaches | 260072 |
@@ -240,6 +249,8 @@ Lace and embroidery, ribbons and braid; buttons, hooks and eyes, pins and needle
 
 ### 2605 — 缝纫用具（线除外）
 
+[Browse group 2605 and check cross-search notes](https://china-trademark.net/classification/2605.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 针线盒 | sewing boxes | 260049 |
@@ -247,7 +258,7 @@ Lace and embroidery, ribbons and braid; buttons, hooks and eyes, pins and needle
 | 3 | 戳绣针 | punch needle (for punch embroidery) |  |
 | 4 | 梭编用梭 | tatting shuttles | 260159 |
 | 5 | 缝纫针匣 | boxes for sewing needles | 260092 |
-| 6 | 带椭圆形针眼的缝纫针 | sewing needle with an elliptical eyelet |  |
+| 6 | 带椭圆形针眼的缝纫针 | sewing needles with oval eyes |  |
 | 7 | 织渔网的梭 | shuttles for making fishing nets | 260058 |
 | 8 | 针插 | pin cushions | 260055 |
 | 9 | 划布轮 | tracing wheels | 260157 |
@@ -257,20 +268,20 @@ Lace and embroidery, ribbons and braid; buttons, hooks and eyes, pins and needle
 | 13 | 缝纫用顶针 | sewing thimbles | 260050 |
 | 14 | 缝纫夹 | sewing clips |  |
 | 15 | 贵金属制缝纫针盒 | sewing needle box made of precious metals |  |
-| 16 | 编织针专用盒 | dedicated box for knitting needles |  |
-| 17 | 织榻榻米用针 | needle for sewing tatami |  |
+| 16 | 编织针专用盒 | cases specially adapted for knitting needles |  |
+| 17 | 织榻榻米用针 | needles for weaving tatami mats |  |
 | 18 | 成套编织用品 | knitting kits | 260153 |
 | 19 | 针盒 | needle cases | 260091 |
-| 20 | 编织用钩针 | crochet hook for knitting |  |
+| 20 | 编织用钩针 | crochet needles |  |
 | 21 | 缝纫针 | sewing needles | 260004 |
 | 22 | 钩针 | crochet hooks | 260051 |
-| 23 | 缝帆布针 | sewing canvas needle |  |
+| 23 | 缝帆布针 | needles for sewing canvas |  |
 | 24 | 手工编织针 | hand-knitting needles |  |
 | 25 | 固定昆虫标本用金属针 | metal pins for fixing insect specimens |  |
 | 26 | 缝针穿线器 | needle-threaders | 260134 |
 | 27 | 贵金属制针盒 | needle box made of precious metals |  |
 | 28 | 针 | needles | 260002 |
-| 29 | 毛衣针 | sweater needle | C260020 |
+| 29 | 毛衣针 | knitting needles for sweaters | C260020 |
 | 30 | 织补针 | darning needles | 260007 |
 | 31 | 绣花针 | embroidery needles | 260132 |
 | 32 | 针线套装 | sewing kits | 260130 |
@@ -278,36 +289,40 @@ Lace and embroidery, ribbons and braid; buttons, hooks and eyes, pins and needle
 | 34 | 装订针 | binding needles | 260006 |
 | 35 | 编织针 | knitting needles | 260009 |
 | 36 | 针匣 | needle box |  |
-| 37 | 罗纹针 | ribbed needle | C260015 |
+| 37 | 罗纹针 | needles for rib knitting | C260015 |
 | 38 | 双头针 | double-headed needle | C260016 |
 
 ### 2606 — 假花
 
+[Browse group 2606 and check cross-search notes](https://china-trademark.net/classification/2606.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 人造圣诞花环 | artificial christmas wreaths |  |
+| 1 | 人造圣诞花环 | artificial Christmas wreaths |  |
 | 2 | 人造盆景 | artificial bonsai | C260021 |
 | 3 | 室外人造树叶 | outdoor artificial leaves |  |
-| 4 | 服饰用人造小花 | artificial flowers for clothing |  |
+| 4 | 服饰用人造小花 | small artificial flowers for clothing |  |
 | 5 | 塑料制人造花 | plastic artificial flowers |  |
 | 6 | 人造水果 | artificial fruit | 260061 |
-| 7 | 带灯饰的人造圣诞花环 | artificial christmas wreath with lighting decorations |  |
-| 8 | 带灯饰的人造花制圣诞花环 | christmas wreath made of artificial flowers with lighting decorations |  |
+| 7 | 带灯饰的人造圣诞花环 | artificial Christmas wreaths incorporating lights |  |
+| 8 | 带灯饰的人造花制圣诞花环 | Christmas wreaths of artificial flowers incorporating lights |  |
 | 9 | 带灯饰的人造花环 | artificial garlands incorporating lights | 260136 |
 | 10 | 人造花制花环 | wreaths of artificial flowers | 260099 |
 | 11 | 纸制人造花 | paper artificial flowers |  |
-| 12 | 绢花 | artificial flowers |  |
+| 12 | 绢花 | artificial silk flowers |  |
 | 13 | 人造花环 | artificial garlands | 260065 |
 | 14 | 人造花 | artificial flowers | 260059 |
 | 15 | 人造蔬菜 | artificial vegetables |  |
-| 16 | 带灯饰的人造花制花环 | artificial wreaths incorporating lights | 260138 |
+| 16 | 带灯饰的人造花制花环 | wreaths of artificial flowers incorporating lights | 260138 |
 | 17 | 纺织品制人造花 | artificial flowers made of textiles |  |
 | 18 | 人造灌木 | artificial shrubs |  |
 | 19 | 人造盆景树 | artificial bonsai trees |  |
 | 20 | 除圣诞树以外的人造植物 | artificial plants, other than Christmas trees | 260129 |
-| 21 | 人造树木（圣诞树除外） | artificial trees (except for christmas trees) |  |
+| 21 | 人造树木（圣诞树除外） | artificial trees, other than Christmas trees |  |
 
 ### 2607 — 硬托衬骨
+
+[Browse group 2607 and check cross-search notes](https://china-trademark.net/classification/2607.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -315,13 +330,15 @@ Lace and embroidery, ribbons and braid; buttons, hooks and eyes, pins and needle
 | 2 | 领撑 | collar stay (collar support) |  |
 | 3 | 妇女紧身衣上衬骨 | corset busks | 260012 |
 | 4 | 织补架 | darning lasts | 260020 |
-| 5 | 胸罩衬骨 | bra underwire |  |
+| 5 | 胸罩衬骨 | boning for brassieres |  |
 | 6 | 胸罩用可拆卸丰胸垫 | removable breast enhancer pads used in bras | 260158 |
 | 7 | 衣领撑 | collar stays | 260046 |
 | 8 | 胸罩用钢圈 | underwires for brassieres | 260149 |
 | 9 | 衣领托 | collar stay |  |
 
 ### 2608 — 修补纺织品用热粘胶片
+
+[Browse group 2608 and check cross-search notes](https://china-trademark.net/classification/2608.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -331,15 +348,19 @@ Lace and embroidery, ribbons and braid; buttons, hooks and eyes, pins and needle
 
 ### 2609 — 亚麻布标记用品
 
+[Browse group 2609 and check cross-search notes](https://china-trademark.net/classification/2609.html#cross)
+
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 亚麻织品标记用数字 | numerals for marking linen | 260045 |
 | 2 | 亚麻织品标记用字母 | letters for marking linen | 260069 |
 | 3 | 竞赛者用号码 | competitors' numbers | 260112 |
-| 4 | 亚麻织品标记用交织字母饰片 | interlaced letter ornaments for marking linen products |  |
+| 4 | 亚麻织品标记用交织字母饰片 | monograms for marking linen |  |
 | 5 | 亚麻织品标记用数字或字母 | numerals or letters for marking linen goods |  |
 
 ### 2611 — 单一商品
+
+[Browse group 2611 and check cross-search notes](https://china-trademark.net/classification/2611.html#cross)
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
@@ -351,4 +372,4 @@ Lace and embroidery, ribbons and braid; buttons, hooks and eyes, pins and needle
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*Snapshot synced 18 November 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
