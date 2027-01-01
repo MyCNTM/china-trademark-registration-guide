@@ -23,14 +23,14 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 群组 | 类似群名称 | 商品项数 |
 |---|---|---|
 | 1201 | 火车及其零部件 | 45 |
-| 1202 | 汽车、电车、摩托车及其零部件（不包括轮胎） | 388 |
+| 1202 | 汽车、电车、摩托车及其零部件（不包括轮胎） | 389 |
 | 1204 | 自行车、三轮车及其零部件（不包括轮胎） | 130 |
 | 1205 | 缆车，架空运输设备 | 14 |
 | 1206 | 轮椅，手推车，儿童推车 | 48 |
 | 1207 | 畜力车辆 | 7 |
 | 1208 | 轮胎及轮胎修理工具 | 57 |
 | 1209 | 空用运载工具（不包括飞机轮胎） | 55 |
-| 1210 | 水用运载工具 | 103 |
+| 1210 | 水用运载工具 | 102 |
 | 1211 | 运载工具零部件 | 94 |
 
 ## Goods and services (中英对照)
@@ -481,6 +481,7 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 386 | 车辆油箱盖 | vehicle fuel tank cap |  |
 | 387 | 陆地车辆用推进器 | propellers for land vehicles | 120362 |
 | 388 | 送货机器人 | delivery robots | 120335 |
+| 389 | 电动四轮车 | electric quadricycles | C120025 |
 
 ### 1204 — 自行车、三轮车及其零部件（不包括轮胎）
 
@@ -872,78 +873,77 @@ Vehicles; apparatus for locomotion by land, air or water.
 | 29 | 充气船 | inflatable boat |  |
 | 30 | 皮艇 | kayaks | 120348 |
 | 31 | 帆船 | sailing boat |  |
-| 32 | 螺旋桨 | screw-propellers |  |
-| 33 | 油轮 | oil tankers |  |
-| 34 | 船舶烟囱 | funnels for ships | 120073 |
-| 35 | 水上摩托 | water scooters |  |
-| 36 | 船用导缆钳 | cable fairleads for ships |  |
-| 37 | 转舵装置 | steering gear |  |
-| 38 | 船舶用蒸汽操舵装置 | steam steering devices for ships |  |
-| 39 | 船舶用舵轮 | steering wheels for ships |  |
-| 40 | 舷窗（船用） | portholes for ships |  |
-| 41 | 船用电力操舵装置 | electric steering devices for ships |  |
-| 42 | 运载工具用螺旋桨 | propellers for vehicles |  |
-| 43 | 航空母舰 | aircraft carriers | 120344 |
-| 44 | 船和海上运载工具专用盖罩 | special covers for ships and marine vehicles |  |
-| 45 | 船（小船和船舰） | boats and ships |  |
-| 46 | 载人潜水器 | manned submersibles |  |
-| 47 | 无篷小船 | uncovered small boats |  |
-| 48 | 船的水翼 | hydrofoils for ships |  |
-| 49 | 娱乐用喷气船 | recreational jet boats |  |
-| 50 | 船舶转向舵 | steering rudder of a ship |  |
-| 51 | 充气救生艇 | inflatable lifeboats |  |
-| 52 | 客船 | passenger ship |  |
-| 53 | 水上运载工具 | water vehicles | 120149 |
-| 54 | 气垫船 | air cushion vehicles | 120237 |
-| 55 | 船体 | ship hulls | 120035 |
-| 56 | 船舶转向装置 | steering gears for ships | 120037 |
-| 57 | 浮桥（橡胶制） | floating bridge (made of rubber) | C120008 |
-| 58 | 船舵 | ship's rudder |  |
-| 59 | 船壳 | ship hulls | 120035 |
-| 60 | 汽艇 | launches | 120064 |
-| 61 | 油船 | oil tankers |  |
-| 62 | 摩托艇 | motorboats |  |
-| 63 | 轮船 | ships | 120150 |
-| 64 | 渔船 | fishing boats |  |
-| 65 | 船舶护舷垫 | fenders for ships | 120252 |
-| 66 | 潜水钟 | diving bells | 120322 |
-| 67 | 船舶下水台 | slipways for launching ships | 120039 |
-| 68 | 遥控运载工具（非玩具） | remote control vehicles, other than toys | 120257 |
-| 69 | 救生艇 | lifeboats | 120355 |
-| 70 | 船 | boats | 120021 |
-| 71 | 渡船 | ferry boats | 120028 |
-| 72 | 护卫舰 | frigates |  |
-| 73 | 平底小船 | flat-bottomed boats |  |
-| 74 | 战列舰 | battleships | 120343 |
-| 75 | 船用齿轮箱 | ship gearboxes |  |
-| 76 | 船的木龙骨 | wooden keels for ships | 120082 |
-| 77 | 船用桅杆 | masts for boats | 120259 |
-| 78 | 船钩头篙 | boat hooks | 120036 |
-| 79 | 系索耳（航海） | mooring cleats [nautical] |  |
-| 80 | 船舶操舵装置 | steering gear for ships |  |
-| 81 | 双桨艇用桨 | sculls | 120131 |
-| 82 | 船用导缆器 | fairleads for ships |  |
-| 83 | 独木舟桨 | paddles for canoes | 120153 |
-| 84 | 货船 | cargo ships |  |
-| 85 | 浮船 | floating vessels |  |
-| 86 | 船屋 | houseboats |  |
-| 87 | 船桅 | masts for ships | 120118 |
-| 88 | 水上摩托艇（个人用船只） | water scooters [personal watercraft] | 120329 |
-| 89 | 救生船 | rescue boats | 120332 |
-| 90 | 船的压力水舱（船的结构部件） | ballast tanks for ships |  |
-| 91 | 船只护舷垫 | boat fenders |  |
-| 92 | 陆、空、水或铁路用机动运载工具 | vehicles for locomotion by land, air, water or rail | 120193 |
-| 93 | 船用钢制舱口盖 | steel hatch covers for ships |  |
-| 94 | 海底电缆铺设船 | submarine cable-laying ships |  |
-| 95 | 船舶的悬臂支架 | overhang brackets for ships |  |
-| 96 | 船舵柄 | tillers for boats |  |
-| 97 | 水下远程操作的运输用运载工具（遥控潜水器） | remotely operated submersibles for transport |  |
-| 98 | 船用桁 | spars for ships |  |
-| 99 | 独木舟 | canoes | 120274 |
-| 100 | 水下探测用远程控制运载工具 | remotely operated vehicles for underwater inspections | 120294 |
-| 101 | 海底探测用自动潜航器 | autonomous underwater vehicles for seabed inspections | 120295 |
-| 102 | 系索耳（船用） | cleats [nautical] | 120179 |
-| 103 | 轮船用螺旋桨（推进器） | screws [propellers] for ships |  |
+| 32 | 油轮 | oil tankers |  |
+| 33 | 船舶烟囱 | funnels for ships | 120073 |
+| 34 | 水上摩托 | water scooters |  |
+| 35 | 船用导缆钳 | cable fairleads for ships |  |
+| 36 | 转舵装置 | steering gear |  |
+| 37 | 船舶用蒸汽操舵装置 | steam steering devices for ships |  |
+| 38 | 船舶用舵轮 | steering wheels for ships |  |
+| 39 | 舷窗（船用） | portholes for ships |  |
+| 40 | 船用电力操舵装置 | electric steering devices for ships |  |
+| 41 | 运载工具用螺旋桨 | propellers for vehicles |  |
+| 42 | 航空母舰 | aircraft carriers | 120344 |
+| 43 | 船和海上运载工具专用盖罩 | special covers for ships and marine vehicles |  |
+| 44 | 船（小船和船舰） | boats and ships |  |
+| 45 | 载人潜水器 | manned submersibles |  |
+| 46 | 无篷小船 | uncovered small boats |  |
+| 47 | 船的水翼 | hydrofoils for ships |  |
+| 48 | 娱乐用喷气船 | recreational jet boats |  |
+| 49 | 船舶转向舵 | steering rudder of a ship |  |
+| 50 | 充气救生艇 | inflatable lifeboats |  |
+| 51 | 客船 | passenger ship |  |
+| 52 | 水上运载工具 | water vehicles | 120149 |
+| 53 | 气垫船 | air cushion vehicles | 120237 |
+| 54 | 船体 | ship hulls | 120035 |
+| 55 | 船舶转向装置 | steering gears for ships | 120037 |
+| 56 | 浮桥（橡胶制） | floating bridge (made of rubber) | C120008 |
+| 57 | 船舵 | ship's rudder |  |
+| 58 | 船壳 | ship hulls | 120035 |
+| 59 | 汽艇 | launches | 120064 |
+| 60 | 油船 | oil tankers |  |
+| 61 | 摩托艇 | motorboats |  |
+| 62 | 轮船 | ships | 120150 |
+| 63 | 渔船 | fishing boats |  |
+| 64 | 船舶护舷垫 | fenders for ships | 120252 |
+| 65 | 潜水钟 | diving bells | 120322 |
+| 66 | 船舶下水台 | slipways for launching ships | 120039 |
+| 67 | 遥控运载工具（非玩具） | remote control vehicles, other than toys | 120257 |
+| 68 | 救生艇 | lifeboats | 120355 |
+| 69 | 船 | boats | 120021 |
+| 70 | 渡船 | ferry boats | 120028 |
+| 71 | 护卫舰 | frigates |  |
+| 72 | 平底小船 | flat-bottomed boats |  |
+| 73 | 战列舰 | battleships | 120343 |
+| 74 | 船用齿轮箱 | ship gearboxes |  |
+| 75 | 船的木龙骨 | wooden keels for ships | 120082 |
+| 76 | 船用桅杆 | masts for boats | 120259 |
+| 77 | 船钩头篙 | boat hooks | 120036 |
+| 78 | 系索耳（航海） | mooring cleats [nautical] |  |
+| 79 | 船舶操舵装置 | steering gear for ships |  |
+| 80 | 双桨艇用桨 | sculls | 120131 |
+| 81 | 船用导缆器 | fairleads for ships |  |
+| 82 | 独木舟桨 | paddles for canoes | 120153 |
+| 83 | 货船 | cargo ships |  |
+| 84 | 浮船 | floating vessels |  |
+| 85 | 船屋 | houseboats |  |
+| 86 | 船桅 | masts for ships | 120118 |
+| 87 | 水上摩托艇（个人用船只） | water scooters [personal watercraft] | 120329 |
+| 88 | 救生船 | rescue boats | 120332 |
+| 89 | 船的压力水舱（船的结构部件） | ballast tanks for ships |  |
+| 90 | 船只护舷垫 | boat fenders |  |
+| 91 | 陆、空、水或铁路用机动运载工具 | vehicles for locomotion by land, air, water or rail | 120193 |
+| 92 | 船用钢制舱口盖 | steel hatch covers for ships |  |
+| 93 | 海底电缆铺设船 | submarine cable-laying ships |  |
+| 94 | 船舶的悬臂支架 | overhang brackets for ships |  |
+| 95 | 船舵柄 | tillers for boats |  |
+| 96 | 水下远程操作的运输用运载工具（遥控潜水器） | remotely operated submersibles for transport |  |
+| 97 | 船用桁 | spars for ships |  |
+| 98 | 独木舟 | canoes | 120274 |
+| 99 | 水下探测用远程控制运载工具 | remotely operated vehicles for underwater inspections | 120294 |
+| 100 | 海底探测用自动潜航器 | autonomous underwater vehicles for seabed inspections | 120295 |
+| 101 | 系索耳（船用） | cleats [nautical] | 120179 |
+| 102 | 轮船用螺旋桨（推进器） | screws [propellers] for ships |  |
 
 ### 1211 — 运载工具零部件
 
@@ -1052,4 +1052,4 @@ Vehicles; apparatus for locomotion by land, air or water.
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 1 January 2027. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

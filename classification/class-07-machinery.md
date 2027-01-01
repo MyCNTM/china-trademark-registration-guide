@@ -30,7 +30,7 @@ Machines and machine tools; motors and engines (except for land vehicles); machi
 | 0706 | 纤维加工及纺织、针织工业用机械及部件 | 91 |
 | 0707 | 印染工业用机械 | 14 |
 | 0708 | 制茶工业用机械 | 10 |
-| 0709 | 食品业用机械及部件 | 88 |
+| 0709 | 食品业用机械及部件 | 89 |
 | 0710 | 酿造、饮料工业用机械 | 16 |
 | 0711 | 烟草工业用机械 | 3 |
 | 0712 | 皮革工业用机械 | 13 |
@@ -63,7 +63,7 @@ Machines and machine tools; motors and engines (except for land vehicles); machi
 | 0739 | 风力、水力动力设备 | 13 |
 | 0740 | 制办公用针钉机械 | 4 |
 | 0741 | 制钮扣拉链机械 | 2 |
-| 0742 | 金属切削机床， 切削工具和其他金属加工机械 | 163 |
+| 0742 | 金属切削机床， 切削工具和其他金属加工机械 | 162 |
 | 0743 | 非手动的手持工具 | 56 |
 | 0744 | 静电、电子工业用设备 | 25 |
 | 0745 | 光学工业用设备 | 2 |
@@ -614,6 +614,7 @@ Machines and machine tools; motors and engines (except for land vehicles); machi
 | 86 | 混合机（机器） | mixers [machines] | 070267 |
 | 87 | 压面机 | dough sheeters | C070100 |
 | 88 | 肉加工机器 | meat processing machine |  |
+| 89 | 食品用3D打印机 | 3D printers for food | 070632 |
 
 ### 0710 — 酿造、饮料工业用机械
 
@@ -1574,108 +1575,107 @@ Machines and machine tools; motors and engines (except for land vehicles); machi
 | 59 | 金属加工用珩磨机 | honing machines for metalworking |  |
 | 60 | 金属加工用镗床 | boring machines for metalworking |  |
 | 61 | 切割设备（机器部件） | cutting equipment (machine parts) |  |
-| 62 | 工业机器人 | industrial robots |  |
-| 63 | 铣床（金属加工用） | milling machines (for metalworking) |  |
-| 64 | 拉床（机器） | broaching machine |  |
-| 65 | 链锯 | chain saws | 070484 |
-| 66 | 磨刀机 | blade sharpening [stropping] machines | 070225 |
-| 67 | 水射流切割机 | water jet cutting machine | C070453 |
-| 68 | 机床用模具 | molds for machine tools |  |
-| 69 | 工业用尺寸可调切割机 | industrial cutting machines with adjustable cutting dimensions | 070013 |
-| 70 | 螺母攻丝机 | nut tapping machines | 070167 |
-| 71 | 刨床 | planing machines | 070321 |
-| 72 | 钻床 | drill press | C070299 |
-| 73 | 切割机 | cutting machines | 070146 |
-| 74 | 车床 | lathes [machine tools] | 070098 |
-| 75 | 金属加工用组合加工中心机床 | combination machining centres for metalworking |  |
-| 76 | 抛光机器和设备（电动的） | machines and apparatus for polishing [electric] | 070308 |
-| 77 | 进料器（机器部件） | feeders [parts of machines] | 070176 |
-| 78 | 钻头夹盘（机器部件） | drill chucks [parts of machines] | 070428 |
-| 79 | 磨床 | grinding machines | 070263 |
-| 80 | 罩套（机器部件） | housings [parts of machines] | 070040 |
-| 81 | 镗床 | boring machines | C070305 |
-| 82 | 滑雪橇用电动磨利机 | electric sharpening machines for skis |  |
-| 83 | 模切机 | die-cutting machines |  |
-| 84 | 夹盘（机器部件） | chucks [parts of machines] | 070194 |
-| 85 | 电动抛光机 | electric polishing machines |  |
-| 86 | 金属加工用机床 | machine tools for metalworking |  |
-| 87 | 铰床 | reaming machines |  |
-| 88 | 划玻璃刀（机器部件） | glaziers' diamonds [parts of machines] | 070494 |
-| 89 | 钻头刃磨机 | drill regrinders |  |
-| 90 | 螺栓套丝机 | bolt threading machine | C070304 |
-| 91 | 磨利机 | sharpening machines | 070387 |
-| 92 | 刻度机 | dividing machines | 070448 |
-| 93 | 抛丸清理机 | shot blasting machines |  |
-| 94 | 金属锯床 | metal sawing machines |  |
-| 95 | 电缆绕线机 | cable winding machines |  |
-| 96 | 整修机（机械加工装置） | trimming machines | 070159 |
-| 97 | 磨刀轮（机器部件） | sharpening wheels [parts of machines] | 070389 |
-| 98 | 砂带打磨机 | sanding belt grinder |  |
-| 99 | 金属加工用精研机 | lapping machines for metalworking |  |
-| 100 | 钻头（机器部件） | drilling heads [parts of machines] | 070125 |
-| 101 | 金属加工用剪切机 | shearing machine for metal processing |  |
-| 102 | 防护装置（机器部件） | guards [parts of machines] | 070075 |
-| 103 | 金属拉线机 | metal wire drawing machines |  |
-| 104 | 刨槽机 | grooving machine |  |
-| 105 | 螺帽攻丝机 | nut tapping machines | C070303 |
-| 106 | 电钻用钻头 | drill bits for power drills |  |
-| 107 | 刀具（机器部件） | tools [parts of machines] | 070285 |
-| 108 | 车刀 | turning tools | C070309 |
-| 109 | 装铠机 | cable armouring machines | C070294 |
-| 110 | 拉削刀具 | cutting tools for broaching | C070314 |
-| 111 | 金属加工用管磨机 | pipe grinding machine for metal processing |  |
-| 112 | 剪削刀（机器） | clippers [machines] | 070122 |
-| 113 | 带锯 | band saw | C070315 |
-| 114 | 开齿机 | tooth shaping machine | C070302 |
-| 115 | 钻孔机 | drilling machine |  |
-| 116 | 金属加工用车床 | lathe for metal processing |  |
-| 117 | 金属加工用刨床 | planer for metal processing |  |
-| 118 | 电钻用钻头夹盘 | drill chucks for power drills |  |
-| 119 | 螺纹加工刀具 | thread-cutting tools | C070312 |
-| 120 | 金属加工用切割机 | cutting machines for metal processing |  |
-| 121 | 机床防护板 | protective guards for machine tools | 070360 |
-| 122 | 自动操作机（机械手） | handling machines, automatic [manipulators] | 070421 |
-| 123 | 精研机（金属加工用） | lapping machines for metalworking |  |
-| 124 | 金属拉丝机 | metal wire drawing machines | 070183 |
-| 125 | 滚齿机 | gear hobbing machine | C070301 |
-| 126 | 金属加工机械用刀头 | cutting heads for metal processing machinery |  |
-| 127 | 动力驱动的磨光器 | power-driven polishers |  |
-| 128 | 往复锯 | reciprocating saw | C070319 |
-| 129 | 与机床配套使用的硬质合金刀尖 | carbide tool tips for use with machine tools |  |
-| 130 | 制钉机 | nail-making machine | C070307 |
-| 131 | 精加工机器 | finishing machines | 070193 |
-| 132 | 工业用机械臂 | industrial robotic arms |  |
-| 133 | 制钢丝绳机 | steel wire rope making machine | C070296 |
-| 134 | 金属丝织机 | wire weaving machine | C070298 |
-| 135 | 刀片（机器部件） | blades [parts of machines] | 070189 |
-| 136 | 配钥匙机 | key duplicating machines |  |
-| 137 | 铣床用铣刀 | milling cutters for milling machines |  |
-| 138 | 齿轮刀具（机械工具） | gear cutting tools (mechanical tools) |  |
-| 139 | 齿轮切削和修整机 | gear cutting and finishing machines |  |
-| 140 | 磨床（金属加工） | grinding machine (metal processing) |  |
-| 141 | 螺旋伞齿轮研磨机 | spiral bevel gear grinding machine |  |
-| 142 | 剪切机（金属加工用） | shearing machines for metalworking |  |
-| 143 | 珩磨机（金属加工机械） | honing machine (metal processing machinery) |  |
-| 144 | 摇臂钻 | radial arm drills |  |
-| 145 | 内表面磨床 | internal surface grinders |  |
-| 146 | 渐开线磨床 | involute grinders |  |
-| 147 | 拉削刀（机械工具） | broaching tools (machine tools) |  |
-| 148 | 车床（金属加工） | lathes (metalworking) |  |
-| 149 | 螺纹梳刀（机械工具） | thread chasers [machine tools] |  |
-| 150 | 金属加工机械的刀夹（机器部件） | tool holders for metalworking machines [machine parts] |  |
-| 151 | 电钻卡盘 | chucks for electric drills |  |
-| 152 | 铣刀（机械工具） | milling cutter (mechanical tool) |  |
-| 153 | 刨削机（金属加工） | planer (for metal processing) |  |
-| 154 | 喷砂装置 | sandblasting device |  |
-| 155 | 用于处理陶瓷和金属的铣床 | milling machine for processing ceramics and metals |  |
-| 156 | 处理陶瓷和金属的研磨机 | grinding machines for processing ceramics and metals |  |
-| 157 | 定心钻头（机器部件） | centering drill (a machine component) |  |
-| 158 | 金属线材挤压成型机 | metal wire extrusion molding machine |  |
-| 159 | 金属线材成型机 | metal wire forming machine |  |
-| 160 | 线材卷绕机 | wire winding machine |  |
-| 161 | 电动碾磨机用页盘 | flap discs for electric grinders |  |
-| 162 | 生产制造用工业机器人 | industrial robots for manufacturing | 070422 |
-| 163 | 电火花加工机（EDM）用电极 | electrodes for electrical discharge machines [EDM] | 070631 |
+| 62 | 铣床（金属加工用） | milling machines (for metalworking) |  |
+| 63 | 拉床（机器） | broaching machine |  |
+| 64 | 链锯 | chain saws | 070484 |
+| 65 | 磨刀机 | blade sharpening [stropping] machines | 070225 |
+| 66 | 水射流切割机 | water jet cutting machine | C070453 |
+| 67 | 机床用模具 | molds for machine tools |  |
+| 68 | 工业用尺寸可调切割机 | industrial cutting machines with adjustable cutting dimensions | 070013 |
+| 69 | 螺母攻丝机 | nut tapping machines | 070167 |
+| 70 | 刨床 | planing machines | 070321 |
+| 71 | 钻床 | drill press | C070299 |
+| 72 | 切割机 | cutting machines | 070146 |
+| 73 | 车床 | lathes [machine tools] | 070098 |
+| 74 | 金属加工用组合加工中心机床 | combination machining centres for metalworking |  |
+| 75 | 抛光机器和设备（电动的） | machines and apparatus for polishing [electric] | 070308 |
+| 76 | 进料器（机器部件） | feeders [parts of machines] | 070176 |
+| 77 | 钻头夹盘（机器部件） | drill chucks [parts of machines] | 070428 |
+| 78 | 磨床 | grinding machines | 070263 |
+| 79 | 罩套（机器部件） | housings [parts of machines] | 070040 |
+| 80 | 镗床 | boring machines | C070305 |
+| 81 | 滑雪橇用电动磨利机 | electric sharpening machines for skis |  |
+| 82 | 模切机 | die-cutting machines |  |
+| 83 | 夹盘（机器部件） | chucks [parts of machines] | 070194 |
+| 84 | 电动抛光机 | electric polishing machines |  |
+| 85 | 金属加工用机床 | machine tools for metalworking |  |
+| 86 | 铰床 | reaming machines |  |
+| 87 | 划玻璃刀（机器部件） | glaziers' diamonds [parts of machines] | 070494 |
+| 88 | 钻头刃磨机 | drill regrinders |  |
+| 89 | 螺栓套丝机 | bolt threading machine | C070304 |
+| 90 | 磨利机 | sharpening machines | 070387 |
+| 91 | 刻度机 | dividing machines | 070448 |
+| 92 | 抛丸清理机 | shot blasting machines |  |
+| 93 | 金属锯床 | metal sawing machines |  |
+| 94 | 电缆绕线机 | cable winding machines |  |
+| 95 | 整修机（机械加工装置） | trimming machines | 070159 |
+| 96 | 磨刀轮（机器部件） | sharpening wheels [parts of machines] | 070389 |
+| 97 | 砂带打磨机 | sanding belt grinder |  |
+| 98 | 金属加工用精研机 | lapping machines for metalworking |  |
+| 99 | 钻头（机器部件） | drilling heads [parts of machines] | 070125 |
+| 100 | 金属加工用剪切机 | shearing machine for metal processing |  |
+| 101 | 防护装置（机器部件） | guards [parts of machines] | 070075 |
+| 102 | 金属拉线机 | metal wire drawing machines |  |
+| 103 | 刨槽机 | grooving machine |  |
+| 104 | 螺帽攻丝机 | nut tapping machines | C070303 |
+| 105 | 电钻用钻头 | drill bits for power drills |  |
+| 106 | 刀具（机器部件） | tools [parts of machines] | 070285 |
+| 107 | 车刀 | turning tools | C070309 |
+| 108 | 装铠机 | cable armouring machines | C070294 |
+| 109 | 拉削刀具 | cutting tools for broaching | C070314 |
+| 110 | 金属加工用管磨机 | pipe grinding machine for metal processing |  |
+| 111 | 剪削刀（机器） | clippers [machines] | 070122 |
+| 112 | 带锯 | band saw | C070315 |
+| 113 | 开齿机 | tooth shaping machine | C070302 |
+| 114 | 钻孔机 | drilling machine |  |
+| 115 | 金属加工用车床 | lathe for metal processing |  |
+| 116 | 金属加工用刨床 | planer for metal processing |  |
+| 117 | 电钻用钻头夹盘 | drill chucks for power drills |  |
+| 118 | 螺纹加工刀具 | thread-cutting tools | C070312 |
+| 119 | 金属加工用切割机 | cutting machines for metal processing |  |
+| 120 | 机床防护板 | protective guards for machine tools | 070360 |
+| 121 | 自动操作机（机械手） | handling machines, automatic [manipulators] | 070421 |
+| 122 | 精研机（金属加工用） | lapping machines for metalworking |  |
+| 123 | 金属拉丝机 | metal wire drawing machines | 070183 |
+| 124 | 滚齿机 | gear hobbing machine | C070301 |
+| 125 | 金属加工机械用刀头 | cutting heads for metal processing machinery |  |
+| 126 | 动力驱动的磨光器 | power-driven polishers |  |
+| 127 | 往复锯 | reciprocating saw | C070319 |
+| 128 | 与机床配套使用的硬质合金刀尖 | carbide tool tips for use with machine tools |  |
+| 129 | 制钉机 | nail-making machine | C070307 |
+| 130 | 精加工机器 | finishing machines | 070193 |
+| 131 | 工业用机械臂 | industrial robotic arms |  |
+| 132 | 制钢丝绳机 | steel wire rope making machine | C070296 |
+| 133 | 金属丝织机 | wire weaving machine | C070298 |
+| 134 | 刀片（机器部件） | blades [parts of machines] | 070189 |
+| 135 | 配钥匙机 | key duplicating machines |  |
+| 136 | 铣床用铣刀 | milling cutters for milling machines |  |
+| 137 | 齿轮刀具（机械工具） | gear cutting tools (mechanical tools) |  |
+| 138 | 齿轮切削和修整机 | gear cutting and finishing machines |  |
+| 139 | 磨床（金属加工） | grinding machine (metal processing) |  |
+| 140 | 螺旋伞齿轮研磨机 | spiral bevel gear grinding machine |  |
+| 141 | 剪切机（金属加工用） | shearing machines for metalworking |  |
+| 142 | 珩磨机（金属加工机械） | honing machine (metal processing machinery) |  |
+| 143 | 摇臂钻 | radial arm drills |  |
+| 144 | 内表面磨床 | internal surface grinders |  |
+| 145 | 渐开线磨床 | involute grinders |  |
+| 146 | 拉削刀（机械工具） | broaching tools (machine tools) |  |
+| 147 | 车床（金属加工） | lathes (metalworking) |  |
+| 148 | 螺纹梳刀（机械工具） | thread chasers [machine tools] |  |
+| 149 | 金属加工机械的刀夹（机器部件） | tool holders for metalworking machines [machine parts] |  |
+| 150 | 电钻卡盘 | chucks for electric drills |  |
+| 151 | 铣刀（机械工具） | milling cutter (mechanical tool) |  |
+| 152 | 刨削机（金属加工） | planer (for metal processing) |  |
+| 153 | 喷砂装置 | sandblasting device |  |
+| 154 | 用于处理陶瓷和金属的铣床 | milling machine for processing ceramics and metals |  |
+| 155 | 处理陶瓷和金属的研磨机 | grinding machines for processing ceramics and metals |  |
+| 156 | 定心钻头（机器部件） | centering drill (a machine component) |  |
+| 157 | 金属线材挤压成型机 | metal wire extrusion molding machine |  |
+| 158 | 金属线材成型机 | metal wire forming machine |  |
+| 159 | 线材卷绕机 | wire winding machine |  |
+| 160 | 电动碾磨机用页盘 | flap discs for electric grinders |  |
+| 161 | 生产制造用工业机器人 | industrial robots for manufacturing | 070422 |
+| 162 | 电火花加工机（EDM）用电极 | electrodes for electrical discharge machines [EDM] | 070631 |
 
 ### 0743 — 非手动的手持工具
 
@@ -2502,4 +2502,4 @@ Machines and machine tools; motors and engines (except for land vehicles); machi
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 1 January 2027. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

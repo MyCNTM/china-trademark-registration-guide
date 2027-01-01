@@ -2,7 +2,7 @@
 
 [← Class 27](class-27-floor-coverings.md) · [All 45 classes](README.md) · [Class 29 →](class-29-meats-processed-foods.md) · [Search in Class 28](search.md?class=28)
 
-> **Nice Classification, Class 28** — 12 similar groups (类似群) and **1,018 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 28** — 12 similar groups (类似群) and **1,019 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
@@ -23,7 +23,7 @@ Games and playthings; gymnastic and sporting articles not included in other clas
 | 群组 | 类似群名称 | 商品项数 |
 |---|---|---|
 | 2801 | 娱乐器械，娱乐物品 | 79 |
-| 2802 | 玩具 | 270 |
+| 2802 | 玩具 | 271 |
 | 2803 | 棋，牌及辅助器材 | 59 |
 | 2804 | 球类及器材 | 183 |
 | 2805 | 健身器材 | 50 |
@@ -399,6 +399,7 @@ Games and playthings; gymnastic and sporting articles not included in other clas
 | 268 | 演戏面具 | theatrical masks | 280089 |
 | 269 | 含猫薄荷的宠物玩具 | pet toy containing catnip |  |
 | 270 | 玩具时钟 | toy clocks | 280297 |
+| 271 | 造型独特的荧光棒 | novelty glow sticks | 280302 |
 
 ### 2803 — 棋，牌及辅助器材
 
@@ -1145,4 +1146,4 @@ Games and playthings; gymnastic and sporting articles not included in other clas
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 1 January 2027. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

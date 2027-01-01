@@ -2,7 +2,7 @@
 
 [← Class 44](class-44-medical-beauty-agricultural.md) · [All 45 classes](README.md) · [Search in Class 45](search.md?class=45)
 
-> **Nice Classification, Class 45** — 6 similar groups (类似群) and **282 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 45** — 6 similar groups (类似群) and **283 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
@@ -26,7 +26,7 @@ Legal services; security services for the protection of property and individuals
 | 4502 | 提供人员服务 | 17 |
 | 4503 | 提供服饰服务 | 27 |
 | 4504 | 殡仪服务 | 17 |
-| 4505 | 单一服务 | 49 |
+| 4505 | 单一服务 | 50 |
 | 4506 | 法律服务 | 105 |
 
 ## Goods and services (中英对照)
@@ -242,6 +242,7 @@ Legal services; security services for the protection of property and individuals
 | 47 | 计划和安排婚礼服务 | planning and arranging of wedding ceremonies | 450217 |
 | 48 | 消防服务 | firefighting services |  |
 | 49 | 互联网聊天室内容审核 | content moderation for internet chatrooms | 450266 |
+| 50 | 伞出租 | rental of umbrellas | 450281 |
 
 ### 4506 — 法律服务
 
@@ -361,4 +362,4 @@ Legal services; security services for the protection of property and individuals
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 1 January 2027. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

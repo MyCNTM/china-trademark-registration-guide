@@ -2,7 +2,7 @@
 
 [← Class 19](class-19-non-metallic-building-materials.md) · [All 45 classes](README.md) · [Class 21 →](class-21-housewares-glass.md) · [Search in Class 20](search.md?class=20)
 
-> **Nice Classification, Class 20** — 14 similar groups (类似群) and **747 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 20** — 14 similar groups (类似群) and **743 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
@@ -30,11 +30,11 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 2006 | 未加工或半加工的骨、角、牙、介及不属别类的工艺品 | 77 |
 | 2007 | 非金属牌照 | 16 |
 | 2008 | 食品用塑料装饰品 | 3 |
-| 2009 | 禽、畜等动物用制品 | 29 |
+| 2009 | 禽、畜等动物用制品 | 27 |
 | 2010 | 非金属制身份鉴别手环 | 1 |
 | 2011 | 非金属棺材及附件 | 4 |
-| 2012 | 非金属家具附件 | 33 |
-| 2013 | 垫，枕 | 48 |
+| 2012 | 非金属家具附件 | 32 |
+| 2013 | 垫，枕 | 47 |
 | 2014 | 非金属紧固件及门窗附件 | 86 |
 
 ## Goods and services (中英对照)
@@ -606,7 +606,7 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 74 | 动物牙（未加工或半加工材料） | animal teeth (unprocessed or semi-processed materials) |  |
 | 75 | 塑料制艺术品 | plastic artworks |  |
 | 76 | 海螺壳 | conch shell |  |
-| 77 | 蜡、塑料或树脂制仿真食品模型 | imitation food models made of wax, plastic or resin | ‌200388 |
+| 77 | 蜡、塑料或树脂制仿真食品模型 | imitation food models made of wax, plastic or resin | 200388 |
 
 ### 2007 — 非金属牌照
 
@@ -671,11 +671,9 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 22 | 猫爬架 | cat trees | 200371 |
 | 23 | 饲料架 | fodder racks | 200117 |
 | 24 | 家养宠物用床 | beds for household pets | 200007 |
-| 25 | 家养宠物窝 | kennels for household pets |  |
-| 26 | 狗窝 | dog kennels |  |
-| 27 | 猫用床 | bed for cats |  |
-| 28 | 宠物笼（家具） | pet cages [furniture] | 200009 |
-| 29 | 宠物窝（家具） | pet beds [furniture] | 200009 |
+| 25 | 猫用床 | bed for cats |  |
+| 26 | 宠物笼（家具） | pet cages [furniture] | 200009 |
+| 27 | 宠物窝（家具） | pet beds [furniture] | 200009 |
 
 ### 2010 — 非金属制身份鉴别手环
 
@@ -732,9 +730,8 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 28 | 家具用防撞条 | anti-collision strips for furniture |  |
 | 29 | 家具腿 | legs for furniture | 200318 |
 | 30 | 家具门 | doors for furniture | 200170 |
-| 31 | 木制家具隔板 | furniture partitions of wood |  |
-| 32 | 瓷制球形把手 | spherical porcelain knobs |  |
-| 33 | 床用非金属附件 | bed fittings, not of metal | 200124 |
+| 31 | 瓷制球形把手 | spherical porcelain knobs |  |
+| 32 | 床用非金属附件 | bed fittings, not of metal | 200124 |
 
 ### 2013 — 垫，枕
 
@@ -756,40 +753,39 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 | 12 | 瑜伽垫枕 | yoga bolsters | 200384 |
 | 13 | 垫枕 | bolsters | 200195 |
 | 14 | 蚕丝枕 | silk pillow |  |
-| 15 | 草垫 | straw mattresses |  |
-| 16 | 颈枕 | neck pillow |  |
-| 17 | 孕妇用枕 | pillow for pregnant women |  |
-| 18 | 可重复使用的婴儿更换尿布用垫 | reusable baby changing mats | 200279 |
-| 19 | 乳胶枕头 | latex pillow |  |
-| 20 | 婴儿头部支撑垫 | head support cushions for babies | 200330 |
-| 21 | 椅垫 | cushion for chairs |  |
-| 22 | 颈部靠枕 | neck pillow |  |
-| 23 | 可充气颈垫 | inflatable neck pillow |  |
-| 24 | 颈部靠垫 | neck cushion |  |
-| 25 | 用毛发填充的软垫 | cushion filled with hair |  |
-| 26 | 哺乳枕 | nursing pillows | 200377 |
-| 27 | 荞麦填充枕 | buckwheat-filled pillow |  |
-| 28 | U形枕 | U-shaped pillows |  |
-| 29 | 头部支撑枕 | head support pillow |  |
-| 30 | 非医用气垫 | non-medical air cushion |  |
-| 31 | 非医用充气垫 | non-medical inflatable mattresses |  |
-| 32 | 竹枕 | bamboo pillow |  |
-| 33 | 婴儿游戏围栏用垫 | mats for infant playpens | 200275 |
-| 34 | 软垫（家具） | cushion (furniture) |  |
-| 35 | 非医用充气软垫 | air cushions, not for medical purposes | 200201 |
-| 36 | 玉枕 | jade pillow | C200034 |
-| 37 | 可充气枕头 | inflatable pillow |  |
-| 38 | 床用垫褥（床用织品除外） | bedding, except linen | 200077 |
-| 39 | 软垫 | cushions | 200078 |
-| 40 | 婴儿抱枕 | baby pillow |  |
-| 41 | 竹或草制凉席 | sleeping mats of bamboo or straw | 200368 |
-| 42 | 枕席 | pillow mats | C200044 |
-| 43 | 磁疗枕 | magnetic therapy pillow | C200035 |
-| 44 | 抱枕 | throw pillows |  |
-| 45 | 婴儿防滚垫 | anti-roll cushions for babies | 200331 |
-| 46 | 婴儿头部定型枕 | head positioning pillows for babies | 200332 |
-| 47 | 羽绒枕头 | down pillows | C200033 |
-| 48 | 非医用充气枕 | air pillows, not for medical purposes | 200158 |
+| 15 | 颈枕 | neck pillow |  |
+| 16 | 孕妇用枕 | pillow for pregnant women |  |
+| 17 | 可重复使用的婴儿更换尿布用垫 | reusable baby changing mats | 200279 |
+| 18 | 乳胶枕头 | latex pillow |  |
+| 19 | 婴儿头部支撑垫 | head support cushions for babies | 200330 |
+| 20 | 椅垫 | cushion for chairs |  |
+| 21 | 颈部靠枕 | neck pillow |  |
+| 22 | 可充气颈垫 | inflatable neck pillow |  |
+| 23 | 颈部靠垫 | neck cushion |  |
+| 24 | 用毛发填充的软垫 | cushion filled with hair |  |
+| 25 | 哺乳枕 | nursing pillows | 200377 |
+| 26 | 荞麦填充枕 | buckwheat-filled pillow |  |
+| 27 | U形枕 | U-shaped pillows |  |
+| 28 | 头部支撑枕 | head support pillow |  |
+| 29 | 非医用气垫 | non-medical air cushion |  |
+| 30 | 非医用充气垫 | non-medical inflatable mattresses |  |
+| 31 | 竹枕 | bamboo pillow |  |
+| 32 | 婴儿游戏围栏用垫 | mats for infant playpens | 200275 |
+| 33 | 软垫（家具） | cushion (furniture) |  |
+| 34 | 非医用充气软垫 | air cushions, not for medical purposes | 200201 |
+| 35 | 玉枕 | jade pillow | C200034 |
+| 36 | 可充气枕头 | inflatable pillow |  |
+| 37 | 床用垫褥（床用织品除外） | bedding, except linen | 200077 |
+| 38 | 软垫 | cushions | 200078 |
+| 39 | 婴儿抱枕 | baby pillow |  |
+| 40 | 竹或草制凉席 | sleeping mats of bamboo or straw | 200368 |
+| 41 | 枕席 | pillow mats | C200044 |
+| 42 | 磁疗枕 | magnetic therapy pillow | C200035 |
+| 43 | 抱枕 | throw pillows |  |
+| 44 | 婴儿防滚垫 | anti-roll cushions for babies | 200331 |
+| 45 | 婴儿头部定型枕 | head positioning pillows for babies | 200332 |
+| 46 | 羽绒枕头 | down pillows | C200033 |
+| 47 | 非医用充气枕 | air pillows, not for medical purposes | 200158 |
 
 ### 2014 — 非金属紧固件及门窗附件
 
@@ -890,4 +886,4 @@ Furniture, mirrors, picture frames; goods (not included in other classes) of woo
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 1 January 2027. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

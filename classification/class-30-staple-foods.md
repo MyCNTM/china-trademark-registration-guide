@@ -28,7 +28,7 @@ Coffee, tea, cocoa and artificial coffee; rice; tapioca and sago; flour and prep
 | 3004 | 糖果，南糖，糖 | 99 |
 | 3005 | 蜂蜜，蜂王浆等营养食品 | 35 |
 | 3006 | 面包，糕点 | 199 |
-| 3007 | 方便食品 | 113 |
+| 3007 | 方便食品 | 112 |
 | 3008 | 米，面粉（包括五谷杂粮） | 91 |
 | 3009 | 面条及米面制品 | 139 |
 | 3010 | 谷物膨化食品 | 32 |
@@ -36,7 +36,7 @@ Coffee, tea, cocoa and artificial coffee; rice; tapioca and sago; flour and prep
 | 3013 | 食用冰，冰制品 | 34 |
 | 3014 | 食盐 | 12 |
 | 3015 | 酱油，醋 | 15 |
-| 3016 | 芥末，味精，沙司，酱等调味品 | 178 |
+| 3016 | 芥末，味精，沙司，酱等调味品 | 179 |
 | 3017 | 酵母 | 22 |
 | 3018 | 食用香精，香料 | 6 |
 | 3019 | 单一商品 | 4 |
@@ -644,111 +644,110 @@ Coffee, tea, cocoa and artificial coffee; rice; tapioca and sago; flour and prep
 | 6 | 肉夹馍 | meat-stuffed bun |  |
 | 7 | 荷叶饭（用荷叶包裹的加馅料的米饭） | lotus leaf rice (rice wrapped in lotus leaves with fillings) |  |
 | 8 | 冷冻比萨饼 | frozen pizza |  |
-| 9 | 意大利汤团 | gnocchi |  |
-| 10 | 大米粥 | rice porridge |  |
-| 11 | 馕 | naan |  |
-| 12 | （墨西哥）炸玉米卷 | taco (from Mexico) |  |
-| 13 | 寿司 | sushi | 300170 |
-| 14 | 玉米粥 | corn porridge |  |
-| 15 | 椒盐卷饼 | pretzel |  |
-| 16 | 粗麦蒸糕 | couscous |  |
-| 17 | （意大利式）方形饺 | ravioli | 300117 |
-| 18 | 墨西哥式夹饼 | tacos | 300184 |
-| 19 | 墨西哥式薄饼 | tortillas | 300185 |
-| 20 | 日式煎菜饼（御好烧） | Japanese savory pancake (okonomiyaki) |  |
-| 21 | 饹馇 | fried gram-flour pancake (gezha) |  |
-| 22 | 碗团（以荞麦面为主蒸制而成的面食） | steamed buckwheat flour cakes [wantuo] |  |
-| 23 | 汤圆 | tangyuan [glutinous rice balls] |  |
-| 24 | 肉燕（福州馄饨） | rouyan [Fuzhou-style wontons] |  |
-| 25 | 元宵 | yuanxiao (sweet glutinous rice balls) | C300052 |
-| 26 | 大饼 | Chinese flatbread (dabing) | C300058 |
-| 27 | 幼儿面条餐 | noodle-based prepared meals for toddlers | 300307 |
-| 28 | 粥 | congee | C300049 |
-| 29 | 烧卖 | shaomai (steamed open dumplings) |  |
-| 30 | 春卷 | spring rolls | 300183 |
-| 31 | 乌克兰饺子 | Ukrainian dumplings |  |
-| 32 | 俄式肉饺 | pelmeni | 300224 |
-| 33 | 醪糟 | fermented glutinous rice (jiuniang) | C300056 |
-| 34 | 豆沙包 | red bean bun |  |
-| 35 | 馒头 | steamed buns | C300059 |
-| 36 | 粽子 | zongzi [leaf-wrapped glutinous rice dumplings] | C300051 |
-| 37 | 绿豆粥 | mung bean porridge |  |
-| 38 | 煎饼 | Chinese pancakes [jianbing] | C300053 |
-| 39 | 米团 | rice balls |  |
-| 40 | 墨西哥式厚玉米饼 | Mexican-style thick corn tortillas |  |
-| 41 | 中东传统薄面饼 | traditional Middle Eastern flatbread |  |
-| 42 | 以谷物组成的预制食物 | prepared foods made from cereals |  |
-| 43 | 豆包 | steamed buns with bean filling [doubao] | C300061 |
-| 44 | 泡粑 | steamed rice sponge cake (paoba) | C300065 |
-| 45 | 卷饼 | burritos | 300237 |
-| 46 | 肉馅饼 | meat pies | 300133 |
-| 47 | 红豆粥 | red bean porridge |  |
-| 48 | 干米饭 | dry rice |  |
-| 49 | 无酵面饼 | unleavened bread |  |
-| 50 | 乳酪碎肉末玉米饼 | shredded cheese and minced meat tacos |  |
-| 51 | 冷冻的花椰菜制比萨饼皮 | frozen cauliflower pizza crust |  |
-| 52 | 冷冻的披萨饼皮 | frozen pizza crust |  |
-| 53 | 面粉制饺子 | dumplings made from flour |  |
-| 54 | 意式加馅粗管面 | stuffed cannelloni |  |
-| 55 | 比萨饺 | calzones |  |
-| 56 | 家禽肉和猎物肉制馅饼 | pies made from poultry meat and game meat |  |
-| 57 | 蒸米饭 | steamed rice |  |
-| 58 | 八宝饭 | eight-treasure rice pudding | C300054 |
-| 59 | 甜醅 | sweet fermented grains [tianpei] |  |
-| 60 | 烙饼 | pan-cooked flatbread [laobing] |  |
-| 61 | 石锅拌饭 | bibimbap [rice mixed with vegetables and beef] | 300250 |
-| 62 | 比萨饼 | pizzas | 300112 |
-| 63 | 锅馅饼 | pot pie |  |
-| 64 | 发糕 | steamed rice cake |  |
-| 65 | 烧麦 | shao mai |  |
-| 66 | 西班牙海鲜饭 | Spanish seafood paella |  |
-| 67 | 肉馅卷饼 | meat-filled wraps |  |
-| 68 | 南瓜粥 | pumpkin porridge |  |
-| 69 | 糍粑 | ciba (glutinous rice cake) |  |
-| 70 | 熟米饭 | cooked rice |  |
-| 71 | 挪威土豆薄饼 | Norwegian potato pancakes |  |
-| 72 | 米饭 | cooked rice |  |
-| 73 | 烤饼 | scones |  |
-| 74 | 预包装午餐食品（以米为主，也包括肉、鱼或蔬菜） | prepackaged lunch foods (mainly based on rice, but also including meat, fish, or vegetables) |  |
-| 75 | 朝鲜拌饭（混合有蔬菜和牛肉的熟米饭） | Korean mixed rice (cooked rice mixed with vegetables and beef) |  |
-| 76 | 泡菜煎饼 | kimchi pancakes | 300269 |
-| 77 | 法式肉派 | pâtés en croûte | 300134 |
-| 78 | 墨西哥式炸卷饼 | Mexican-style deep-fried burritos |  |
-| 79 | 墨西哥式综合卷饼 | Mexican burritos with assorted fillings |  |
-| 80 | 墨西哥式辣椒乳酪肉馅玉米卷饼 | Mexican tortillas filled with meat, chilli and cheese |  |
-| 81 | 墨西哥式干酪馅夹饼 | cheese quesadillas |  |
-| 82 | 意大利式烩饭 | Italian-style risotto |  |
-| 83 | 软质椒盐卷饼 | soft pretzel |  |
-| 84 | 米粥 | rice porridge |  |
-| 85 | 土豆薄面饼 | potato-based flatbreads | 300265 |
-| 86 | 古斯古斯饭 | couscous | 300163 |
-| 87 | 方便米饭 | instant rice | 300252 |
-| 88 | 肉泡馍 | meat paomo (shredded bread stew with meat) | C300064 |
-| 89 | 火烧 | huoshao (baked flatbread) | C300057 |
-| 90 | 饭团 | onigiri | 300251 |
-| 91 | 馅饼 | pie |  |
-| 92 | 新鲜比萨饼 | fresh pizza |  |
-| 93 | 肉馅饼（已制好） | prepared meat pies |  |
-| 94 | 已加工的比萨饼 | processed pizza |  |
-| 95 | 糯米年糕 | glutinous rice cakes |  |
-| 96 | 食用薄饼 | edible thin pancakes |  |
-| 97 | （意大利式）方形饺（加工好的） | prepared ravioli |  |
-| 98 | 墨西哥式玉米面团包馅卷 | tamales [filled Mexican corn dough parcels] |  |
-| 99 | 咸薄饼 | savoury pancakes | 300235 |
-| 100 | 馄饨 | wonton |  |
-| 101 | 叶儿粑 | leaf-wrapped glutinous rice cake | C300066 |
-| 102 | 盒饭 | boxed lunches | C300062 |
-| 103 | 肉包 | meat bun |  |
-| 104 | 萨莫萨三角饺 | samosas |  |
-| 105 | 饺子 | Chinese dumplings [jiaozi] | 300233 |
-| 106 | 紫菜包饭 | prepared rice rolled in seaweed | 300238 |
-| 107 | 面粉制丸子 | flour-based dumplings |  |
-| 108 | 主要由米制成的冻干食品 | freeze-dried meals consisting primarily of rice | 300246 |
-| 109 | 生鱼片寿司 | sushi with raw fish |  |
-| 110 | 年糕 | New Year rice cakes | C300050 |
-| 111 | 炒饭 | fried rice | C300048 |
-| 112 | 意式面粉团子 | flour-based gnocchi | 300301 |
-| 113 | 无馅面粉丸子 | unfilled flour dumplings | 300243 |
+| 9 | 大米粥 | rice porridge |  |
+| 10 | 馕 | naan |  |
+| 11 | （墨西哥）炸玉米卷 | taco (from Mexico) |  |
+| 12 | 寿司 | sushi | 300170 |
+| 13 | 玉米粥 | corn porridge |  |
+| 14 | 椒盐卷饼 | pretzel |  |
+| 15 | 粗麦蒸糕 | couscous |  |
+| 16 | （意大利式）方形饺 | ravioli | 300117 |
+| 17 | 墨西哥式夹饼 | tacos | 300184 |
+| 18 | 墨西哥式薄饼 | tortillas | 300185 |
+| 19 | 日式煎菜饼（御好烧） | Japanese savory pancake (okonomiyaki) |  |
+| 20 | 饹馇 | fried gram-flour pancake (gezha) |  |
+| 21 | 碗团（以荞麦面为主蒸制而成的面食） | steamed buckwheat flour cakes [wantuo] |  |
+| 22 | 汤圆 | tangyuan [glutinous rice balls] |  |
+| 23 | 肉燕（福州馄饨） | rouyan [Fuzhou-style wontons] |  |
+| 24 | 元宵 | yuanxiao (sweet glutinous rice balls) | C300052 |
+| 25 | 大饼 | Chinese flatbread (dabing) | C300058 |
+| 26 | 幼儿面条餐 | noodle-based prepared meals for toddlers | 300307 |
+| 27 | 粥 | congee | C300049 |
+| 28 | 烧卖 | shaomai (steamed open dumplings) |  |
+| 29 | 春卷 | spring rolls | 300183 |
+| 30 | 乌克兰饺子 | Ukrainian dumplings |  |
+| 31 | 俄式肉饺 | pelmeni | 300224 |
+| 32 | 醪糟 | fermented glutinous rice (jiuniang) | C300056 |
+| 33 | 豆沙包 | red bean bun |  |
+| 34 | 馒头 | steamed buns | C300059 |
+| 35 | 粽子 | zongzi [leaf-wrapped glutinous rice dumplings] | C300051 |
+| 36 | 绿豆粥 | mung bean porridge |  |
+| 37 | 煎饼 | Chinese pancakes [jianbing] | C300053 |
+| 38 | 米团 | rice balls |  |
+| 39 | 墨西哥式厚玉米饼 | Mexican-style thick corn tortillas |  |
+| 40 | 中东传统薄面饼 | traditional Middle Eastern flatbread |  |
+| 41 | 以谷物组成的预制食物 | prepared foods made from cereals |  |
+| 42 | 豆包 | steamed buns with bean filling [doubao] | C300061 |
+| 43 | 泡粑 | steamed rice sponge cake (paoba) | C300065 |
+| 44 | 卷饼 | burritos | 300237 |
+| 45 | 肉馅饼 | meat pies | 300133 |
+| 46 | 红豆粥 | red bean porridge |  |
+| 47 | 干米饭 | dry rice |  |
+| 48 | 无酵面饼 | unleavened bread |  |
+| 49 | 乳酪碎肉末玉米饼 | shredded cheese and minced meat tacos |  |
+| 50 | 冷冻的花椰菜制比萨饼皮 | frozen cauliflower pizza crust |  |
+| 51 | 冷冻的披萨饼皮 | frozen pizza crust |  |
+| 52 | 面粉制饺子 | dumplings made from flour |  |
+| 53 | 意式加馅粗管面 | stuffed cannelloni |  |
+| 54 | 比萨饺 | calzones |  |
+| 55 | 家禽肉和猎物肉制馅饼 | pies made from poultry meat and game meat |  |
+| 56 | 蒸米饭 | steamed rice |  |
+| 57 | 八宝饭 | eight-treasure rice pudding | C300054 |
+| 58 | 甜醅 | sweet fermented grains [tianpei] |  |
+| 59 | 烙饼 | pan-cooked flatbread [laobing] |  |
+| 60 | 石锅拌饭 | bibimbap [rice mixed with vegetables and beef] | 300250 |
+| 61 | 比萨饼 | pizzas | 300112 |
+| 62 | 锅馅饼 | pot pie |  |
+| 63 | 发糕 | steamed rice cake |  |
+| 64 | 烧麦 | shao mai |  |
+| 65 | 西班牙海鲜饭 | Spanish seafood paella |  |
+| 66 | 肉馅卷饼 | meat-filled wraps |  |
+| 67 | 南瓜粥 | pumpkin porridge |  |
+| 68 | 糍粑 | ciba (glutinous rice cake) |  |
+| 69 | 熟米饭 | cooked rice |  |
+| 70 | 挪威土豆薄饼 | Norwegian potato pancakes |  |
+| 71 | 米饭 | cooked rice |  |
+| 72 | 烤饼 | scones |  |
+| 73 | 预包装午餐食品（以米为主，也包括肉、鱼或蔬菜） | prepackaged lunch foods (mainly based on rice, but also including meat, fish, or vegetables) |  |
+| 74 | 朝鲜拌饭（混合有蔬菜和牛肉的熟米饭） | Korean mixed rice (cooked rice mixed with vegetables and beef) |  |
+| 75 | 泡菜煎饼 | kimchi pancakes | 300269 |
+| 76 | 法式肉派 | pâtés en croûte | 300134 |
+| 77 | 墨西哥式炸卷饼 | Mexican-style deep-fried burritos |  |
+| 78 | 墨西哥式综合卷饼 | Mexican burritos with assorted fillings |  |
+| 79 | 墨西哥式辣椒乳酪肉馅玉米卷饼 | Mexican tortillas filled with meat, chilli and cheese |  |
+| 80 | 墨西哥式干酪馅夹饼 | cheese quesadillas |  |
+| 81 | 意大利式烩饭 | Italian-style risotto |  |
+| 82 | 软质椒盐卷饼 | soft pretzel |  |
+| 83 | 米粥 | rice porridge |  |
+| 84 | 土豆薄面饼 | potato-based flatbreads | 300265 |
+| 85 | 古斯古斯饭 | couscous | 300163 |
+| 86 | 方便米饭 | instant rice | 300252 |
+| 87 | 肉泡馍 | meat paomo (shredded bread stew with meat) | C300064 |
+| 88 | 火烧 | huoshao (baked flatbread) | C300057 |
+| 89 | 饭团 | onigiri | 300251 |
+| 90 | 馅饼 | pie |  |
+| 91 | 新鲜比萨饼 | fresh pizza |  |
+| 92 | 肉馅饼（已制好） | prepared meat pies |  |
+| 93 | 已加工的比萨饼 | processed pizza |  |
+| 94 | 糯米年糕 | glutinous rice cakes |  |
+| 95 | 食用薄饼 | edible thin pancakes |  |
+| 96 | （意大利式）方形饺（加工好的） | prepared ravioli |  |
+| 97 | 墨西哥式玉米面团包馅卷 | tamales [filled Mexican corn dough parcels] |  |
+| 98 | 咸薄饼 | savoury pancakes | 300235 |
+| 99 | 馄饨 | wonton |  |
+| 100 | 叶儿粑 | leaf-wrapped glutinous rice cake | C300066 |
+| 101 | 盒饭 | boxed lunches | C300062 |
+| 102 | 肉包 | meat bun |  |
+| 103 | 萨莫萨三角饺 | samosas |  |
+| 104 | 饺子 | Chinese dumplings [jiaozi] | 300233 |
+| 105 | 紫菜包饭 | prepared rice rolled in seaweed | 300238 |
+| 106 | 面粉制丸子 | flour-based dumplings |  |
+| 107 | 主要由米制成的冻干食品 | freeze-dried meals consisting primarily of rice | 300246 |
+| 108 | 生鱼片寿司 | sushi with raw fish |  |
+| 109 | 年糕 | New Year rice cakes | C300050 |
+| 110 | 炒饭 | fried rice | C300048 |
+| 111 | 意式面粉团子 | flour-based gnocchi | 300301 |
+| 112 | 无馅面粉丸子 | unfilled flour dumplings | 300243 |
 
 ### 3008 — 米，面粉（包括五谷杂粮）
 
@@ -1350,6 +1349,7 @@ Coffee, tea, cocoa and artificial coffee; rice; tapioca and sago; flour and prep
 | 176 | 丁香粉（调味品） | ground cloves [seasoning] |  |
 | 177 | 蛋黄酱 | mayonnaise | 300172 |
 | 178 | 腌制调料 | marinades |  |
+| 179 | 火锅底料（调味料） | hot pot soup bases [seasonings] |  |
 
 ### 3017 — 酵母
 
@@ -1410,4 +1410,4 @@ Coffee, tea, cocoa and artificial coffee; rice; tapioca and sago; flour and prep
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 1 January 2027. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

@@ -2,7 +2,7 @@
 
 [← Class 20](class-20-furniture.md) · [All 45 classes](README.md) · [Class 22 →](class-22-cordage-fibers.md) · [Search in Class 21](search.md?class=21)
 
-> **Nice Classification, Class 21** — 15 similar groups (类似群) and **1,258 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 21** — 15 similar groups (类似群) and **1,256 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
@@ -22,7 +22,7 @@ Household or kitchen utensils and containers; combs and sponges; brushes (except
 
 | 群组 | 类似群名称 | 商品项数 |
 |---|---|---|
-| 2101 | 厨房炊事用具及容器（包括不属别类的餐具） | 460 |
+| 2101 | 厨房炊事用具及容器（包括不属别类的餐具） | 461 |
 | 2102 | 不属别类的玻璃器皿 | 26 |
 | 2103 | 瓷器，陶器（茶具，酒具除外） | 15 |
 | 2104 | 玻璃、瓷、陶的工艺品 | 28 |
@@ -32,10 +32,10 @@ Household or kitchen utensils and containers; combs and sponges; brushes (except
 | 2108 | 刷牙用具 | 20 |
 | 2109 | 牙签 | 9 |
 | 2110 | 化妆用具 | 59 |
-| 2111 | 隔热用具 | 39 |
+| 2111 | 隔热用具 | 37 |
 | 2112 | 家务用具 | 85 |
 | 2113 | 未加工或半加工玻璃（不包括建筑用玻璃） | 44 |
-| 2114 | 不属别类的动植物器具 | 74 |
+| 2114 | 不属别类的动植物器具 | 73 |
 | 2115 | 家用灭虫、灭鼠用具 | 15 |
 
 ## Goods and services (中英对照)
@@ -506,6 +506,7 @@ Household or kitchen utensils and containers; combs and sponges; brushes (except
 | 458 | 非纸制、非纺织品制杯盘垫 | tablemats, not of paper or textile | 210371 |
 | 459 | 盛葡萄酒用长柄勺 | ladles for serving wine | 210390 |
 | 460 | 上菜勺 | serving ladles | 210383 |
+| 461 | 可重复使用的家用瓶塞 | reusable bottle stoppers for household purposes | 210487 |
 
 ### 2102 — 不属别类的玻璃器皿
 
@@ -1125,37 +1126,35 @@ Household or kitchen utensils and containers; combs and sponges; brushes (except
 | 6 | 冰块模 | ice cube moulds | 210099 |
 | 7 | 非电便携式冷藏箱 | portable cool boxes, non-electric | 210261 |
 | 8 | 鱼用非电动冷藏箱 | non-electric coolers for fish |  |
-| 9 | 冷却食物和饮料用冷却包 | cold packs for chilling food and beverages |  |
-| 10 | 可重复使用的冰块 | reusable ice cubes | 210370 |
-| 11 | 冰镇葡萄酒用小桶 | wine chilling buckets |  |
-| 12 | 保温袋 | isothermic bags | 210323 |
-| 13 | 家用罐装饮料保温容器 | insulated holders for canned beverages for household use |  |
-| 14 | 保温瓶 | insulating flasks | 210046 |
-| 15 | 暖水瓶 | thermos bottles | C210039 |
-| 16 | 葡萄酒冷却器 | wine cooler |  |
-| 17 | 冰酒器 | wine chiller |  |
-| 18 | 保温水壶 | insulated thermos flask |  |
-| 19 | 食物保温容器 | thermally insulated containers for food | 210007 |
-| 20 | 食物或饮料用保温袋 | insulated bags for food or drinks |  |
-| 21 | 隔热瓶 | insulating flasks | 210046 |
-| 22 | 便携式冷藏盒（非电） | portable coolers, non-electric |  |
-| 23 | 保温午餐袋 | thermally insulated lunch bags | 210466 |
-| 24 | 热水瓶 | thermos flask |  |
-| 25 | 非电冷酒器 | non-electric wine coolers |  |
-| 26 | 隔热容器 | heat-insulated containers |  |
-| 27 | 制冰和冷饮的金属容器 | metal containers for making ice and serving cold drinks |  |
-| 28 | 非电动制冰块和冰淇淋器 | vessels for making ices and ice cream, non-electric | 210211 |
-| 29 | 冰桶专用衬 | liner specifically designed for ice buckets |  |
-| 30 | 制备食物和饮料用发热包 | heating packs for preparing food and beverages | 210478 |
-| 31 | 冷藏瓶 | refrigerating bottles | 210047 |
-| 32 | 饮料隔热容器 | heat-insulated containers for beverages | 210035 |
-| 33 | 制冰格 | ice cube tray |  |
-| 34 | 保温罐 | insulated jars |  |
-| 35 | 冰桶 | ice buckets | 210196 |
-| 36 | 保温瓶（隔热瓶） | thermal flask (insulated bottle) |  |
-| 37 | 冷却容器（冰桶） | cooling containers [ice buckets] | 210196 |
-| 38 | 家用隔热容器 | thermally insulated containers for household use | 210062 |
-| 39 | 家用或厨房用冷却食物和饮料的冷却包 | cooling packs for chilling food and beverages for household or kitchen use | 210369 |
+| 9 | 可重复使用的冰块 | reusable ice cubes | 210370 |
+| 10 | 冰镇葡萄酒用小桶 | wine chilling buckets |  |
+| 11 | 保温袋 | isothermic bags | 210323 |
+| 12 | 家用罐装饮料保温容器 | insulated holders for canned beverages for household use |  |
+| 13 | 保温瓶 | insulating flasks | 210046 |
+| 14 | 暖水瓶 | thermos bottles | C210039 |
+| 15 | 葡萄酒冷却器 | wine cooler |  |
+| 16 | 冰酒器 | wine chiller |  |
+| 17 | 保温水壶 | insulated thermos flask |  |
+| 18 | 食物保温容器 | thermally insulated containers for food | 210007 |
+| 19 | 食物或饮料用保温袋 | insulated bags for food or drinks |  |
+| 20 | 隔热瓶 | insulating flasks | 210046 |
+| 21 | 便携式冷藏盒（非电） | portable coolers, non-electric |  |
+| 22 | 保温午餐袋 | thermally insulated lunch bags | 210466 |
+| 23 | 热水瓶 | thermos flask |  |
+| 24 | 非电冷酒器 | non-electric wine coolers |  |
+| 25 | 制冰和冷饮的金属容器 | metal containers for making ice and serving cold drinks |  |
+| 26 | 非电动制冰块和冰淇淋器 | vessels for making ices and ice cream, non-electric | 210211 |
+| 27 | 冰桶专用衬 | liner specifically designed for ice buckets |  |
+| 28 | 制备食物和饮料用发热包 | heating packs for preparing food and beverages | 210478 |
+| 29 | 冷藏瓶 | refrigerating bottles | 210047 |
+| 30 | 饮料隔热容器 | heat-insulated containers for beverages | 210035 |
+| 31 | 制冰格 | ice cube tray |  |
+| 32 | 保温罐 | insulated jars |  |
+| 33 | 冰桶 | ice buckets | 210196 |
+| 34 | 保温瓶（隔热瓶） | thermal flask (insulated bottle) |  |
+| 35 | 冷却容器（冰桶） | cooling containers [ice buckets] | 210196 |
+| 36 | 家用隔热容器 | thermally insulated containers for household use | 210062 |
+| 37 | 家用或厨房用冷却食物和饮料的冷却包 | cooling packs for chilling food and beverages for household or kitchen use | 210369 |
 
 ### 2112 — 家务用具
 
@@ -1338,48 +1337,47 @@ Household or kitchen utensils and containers; combs and sponges; brushes (except
 | 30 | 水缸（室内水族池） | indoor aquaria |  |
 | 31 | 室内植物培养箱 | indoor terrariums [plant cultivation] | 210305 |
 | 32 | 宠物自动喂食器 | automatic pet feeders |  |
-| 33 | 家养宠物用笼子 | cages for household pets |  |
-| 34 | 宠物喂食碗 | pet feeding bowls | 210414 |
-| 35 | 宠物饮水碗 | pet drinking bowls |  |
-| 36 | 动物饲料槽（牲畜食槽） | animal feeding trough (livestock trough) |  |
-| 37 | 动物梳毛手套 | animal grooming gloves | 210403 |
-| 38 | 家禽用鸟笼 | poultry cages |  |
-| 39 | 可便携式给宠物喂水的非机械化宠物饮水器 | portable non-mechanical pet waterers |  |
-| 40 | 养金鱼用玻璃碗 | glass bowl for keeping goldfish |  |
-| 41 | 宠物自动喂食碗 | pet feeding bowls, automatic | 210415 |
-| 42 | 宠物排泄用盒 | litter boxes for pets | 210306 |
-| 43 | 鸟食台 | bird feeding platform |  |
-| 44 | 人造留窝鸡蛋 | nest eggs, artificial | 210164 |
-| 45 | 室内昆虫栖息地 | indoor insect habitat |  |
-| 46 | 室内昆虫生态培养箱 | indoor insect terrariums |  |
-| 47 | 鸟笼 | birdcages | 210059 |
-| 48 | 爬宠饲养箱 | terrariums for pet reptiles |  |
-| 49 | 动物用室内生态培养箱 | indoor vivariums for animals |  |
-| 50 | 鸟用识别环 | bird identification ring |  |
-| 51 | 鸟食台（非建筑物） | bird tables, other than structures |  |
-| 52 | 装宠物零食用罐 | pet snack storage jar |  |
-| 53 | 昆虫用室内生态培养箱 | indoor terrariums for insects |  |
-| 54 | 宠物用自动便盆 | automatic litter box for pets |  |
-| 55 | 狗粮勺 | dog food scoops |  |
-| 56 | 养鱼用水箱 | fish tank |  |
-| 57 | 能刺激动物的牲畜喂食器 | livestock feeders for stimulating animal feeding |  |
-| 58 | 能刺激动物的牲畜饮水器 | livestock drinkers for stimulating animal drinking |  |
-| 59 | 宠物舔食垫 | pet lick mats | 210473 |
-| 60 | 水族池用抄鱼网 | fishing nets for aquaria | 210472 |
-| 61 | 室内蚂蚁生态巢 | indoor ant habitats |  |
-| 62 | 室内水族池 | indoor aquaria | 210336 |
-| 63 | 宠物排泄用盒（盘） | litter boxes [trays] for pets |  |
-| 64 | 宠物用笼子 | pet cages |  |
-| 65 | 动物自启动喂食器 | animal-activated feeders |  |
-| 66 | 动物自启动喝水器 | animal-activated water dispensers |  |
-| 67 | 鸟喂食台 | bird feeding stations |  |
-| 68 | 家禽环 | poultry rings | 210011 |
-| 69 | 饮水槽 | drinking troughs | 210001 |
-| 70 | 喂鸟器 | bird feeders |  |
-| 71 | 动物用饮水槽 | animal drinking troughs |  |
-| 72 | 水母缸 | jellyfish aquariums |  |
-| 73 | 鱼缸（室内水族池） | fish tanks [indoor aquaria] | 210336 |
-| 74 | 家养宠物用笼子（栖息地） | cages for household pets [habitats] | 210302 |
+| 33 | 宠物喂食碗 | pet feeding bowls | 210414 |
+| 34 | 宠物饮水碗 | pet drinking bowls |  |
+| 35 | 动物饲料槽（牲畜食槽） | animal feeding trough (livestock trough) |  |
+| 36 | 动物梳毛手套 | animal grooming gloves | 210403 |
+| 37 | 家禽用鸟笼 | poultry cages |  |
+| 38 | 可便携式给宠物喂水的非机械化宠物饮水器 | portable non-mechanical pet waterers |  |
+| 39 | 养金鱼用玻璃碗 | glass bowl for keeping goldfish |  |
+| 40 | 宠物自动喂食碗 | pet feeding bowls, automatic | 210415 |
+| 41 | 宠物排泄用盒 | litter boxes for pets | 210306 |
+| 42 | 鸟食台 | bird feeding platform |  |
+| 43 | 人造留窝鸡蛋 | nest eggs, artificial | 210164 |
+| 44 | 室内昆虫栖息地 | indoor insect habitat |  |
+| 45 | 室内昆虫生态培养箱 | indoor insect terrariums |  |
+| 46 | 鸟笼 | birdcages | 210059 |
+| 47 | 爬宠饲养箱 | terrariums for pet reptiles |  |
+| 48 | 动物用室内生态培养箱 | indoor vivariums for animals |  |
+| 49 | 鸟用识别环 | bird identification ring |  |
+| 50 | 鸟食台（非建筑物） | bird tables, other than structures |  |
+| 51 | 装宠物零食用罐 | pet snack storage jar |  |
+| 52 | 昆虫用室内生态培养箱 | indoor terrariums for insects |  |
+| 53 | 宠物用自动便盆 | automatic litter box for pets |  |
+| 54 | 狗粮勺 | dog food scoops |  |
+| 55 | 养鱼用水箱 | fish tank |  |
+| 56 | 能刺激动物的牲畜喂食器 | livestock feeders for stimulating animal feeding |  |
+| 57 | 能刺激动物的牲畜饮水器 | livestock drinkers for stimulating animal drinking |  |
+| 58 | 宠物舔食垫 | pet lick mats | 210473 |
+| 59 | 水族池用抄鱼网 | fishing nets for aquaria | 210472 |
+| 60 | 室内蚂蚁生态巢 | indoor ant habitats |  |
+| 61 | 室内水族池 | indoor aquaria | 210336 |
+| 62 | 宠物排泄用盒（盘） | litter boxes [trays] for pets |  |
+| 63 | 宠物用笼子 | pet cages |  |
+| 64 | 动物自启动喂食器 | animal-activated feeders |  |
+| 65 | 动物自启动喝水器 | animal-activated water dispensers |  |
+| 66 | 鸟喂食台 | bird feeding stations |  |
+| 67 | 家禽环 | poultry rings | 210011 |
+| 68 | 饮水槽 | drinking troughs | 210001 |
+| 69 | 喂鸟器 | bird feeders |  |
+| 70 | 动物用饮水槽 | animal drinking troughs |  |
+| 71 | 水母缸 | jellyfish aquariums |  |
+| 72 | 鱼缸（室内水族池） | fish tanks [indoor aquaria] | 210336 |
+| 73 | 家养宠物用笼子（栖息地） | cages for household pets [habitats] | 210302 |
 
 ### 2115 — 家用灭虫、灭鼠用具
 
@@ -1409,4 +1407,4 @@ Household or kitchen utensils and containers; combs and sponges; brushes (except
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 1 January 2027. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

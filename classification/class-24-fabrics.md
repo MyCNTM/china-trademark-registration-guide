@@ -2,7 +2,7 @@
 
 [← Class 23](class-23-yarns-threads.md) · [All 45 classes](README.md) · [Class 25 →](class-25-clothing.md) · [Search in Class 24](search.md?class=24)
 
-> **Nice Classification, Class 24** — 10 similar groups (类似群) and **379 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 24** — 10 similar groups (类似群) and **377 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
@@ -28,7 +28,7 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 | 2404 | 毡及毡制品 | 6 |
 | 2405 | 毛巾，浴巾，手帕 | 45 |
 | 2406 | 床上用品 | 84 |
-| 2407 | 室内遮盖物 | 57 |
+| 2407 | 室内遮盖物 | 55 |
 | 2409 | 特殊用布 | 2 |
 | 2410 | 旗 | 11 |
 | 2411 | 寿衣 | 1 |
@@ -392,62 +392,60 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
 | 1 | 布制小型装饰桌垫 | small decorative table mats of cloth |  |
-| 2 | 家具罩（宽大的） | covers [loose] for furniture |  |
-| 3 | 亚麻布制杯垫 | linen coasters |  |
-| 4 | 软垫套 | cushion cover |  |
-| 5 | 浴罩 | bath covers | C240047 |
-| 6 | 纺织品制窗帘圈 | textile-made curtain rings |  |
-| 7 | 餐桌用布 | tablecloth |  |
-| 8 | 塑料制日式包袱皮 | Japanese-style wrapping cloth made of plastic |  |
-| 9 | 纺织品制杯盘垫 | tablemats of textile | 240097 |
-| 10 | 台毯 | decorative table covers | C240046 |
-| 11 | 粗毛台毯 | drugget | 240044 |
-| 12 | 家具遮盖物 | furniture covers |  |
-| 13 | 餐桌用布（非纸制） | table linen, not of paper | 240070 |
-| 14 | 野餐垫 | picnic blankets | 240129 |
-| 15 | 纺织品挂帘 | textile curtain |  |
-| 16 | 塑料制成的家具遮盖物 | furniture covers made of plastic |  |
-| 17 | 纺织材料小帘 | small curtain made of textile materials |  |
-| 18 | 纺织品桌布 | textile tablecloths |  |
-| 19 | 纺织品制马桶盖罩 | fitted toilet lid covers of fabric | 240118 |
-| 20 | 家庭日用纺织品 | household linen | 240071 |
-| 21 | 浴帘 | shower curtain |  |
-| 22 | 日式仪式用包袱皮（帛纱） | Japanese ceremonial wrapping cloths [fukusa] |  |
-| 23 | 乙烯塑料帘 | polyethylene curtain |  |
-| 24 | 门帘 | door curtains | 240082 |
-| 25 | 油布（作桌布用） | oilcloth for use as tablecloths | 240025 |
-| 26 | 网状窗帘 | net curtains | 240093 |
-| 27 | 塑料家具罩 | furniture coverings of plastic | 240075 |
-| 28 | 纺织品制桌旗 | table runners of textile |  |
-| 29 | 非纸制桌旗 | table runners, not of paper | 240022 |
-| 30 | 桌布（非纸制） | tablecloths, not of paper | 240033 |
-| 31 | 纺织品制或塑料制帘 | curtains of textile or plastic | 240085 |
-| 32 | 波幔窗帘 | wave-style curtains |  |
-| 33 | 亚麻桌布 | linen tablecloth |  |
-| 34 | 纺织品制餐具垫 | place mats of textile | 240113 |
-| 35 | 垫子用罩 | covers for cushions | 240115 |
-| 36 | 纺织品制窗帘环 | textile-made curtain rings |  |
-| 37 | 纺织品制窗帘 | textile-made curtains |  |
-| 38 | 帷幔（厚垂帘） | heavy drapes |  |
-| 39 | 纺织品制家具罩 | furniture coverings of textile | 240117 |
-| 40 | 纺织品制窗帘扣 | curtain tie-backs of textile | 240047 |
-| 41 | 日式包袱皮 | Japanese wrapping cloth (furoshiki) |  |
-| 42 | 非纸制桌布 | non-paper tablecloths |  |
-| 43 | 帷幔 | curtains |  |
-| 44 | 家电遮盖物 | household appliance covers | C240044 |
-| 45 | 缝纫机罩 | sewing machine cover | C240045 |
-| 46 | 纺织品制餐桌用布 | tablecloth made from textiles |  |
-| 47 | 杯垫（餐桌用布） | coasters [table linen] |  |
-| 48 | 纺织品制或塑料制浴帘 | shower curtains of textile or plastic | 240119 |
-| 49 | 塑料桌旗 | plastic table runners |  |
-| 50 | 纺织品制马桶座圈专用罩 | fitted toilet seat covers of textile |  |
-| 51 | 纺织品制啤酒杯垫 | mats of textile for beer glasses | 240133 |
-| 52 | 非专用的家具织物罩 | unfitted fabric covers for furniture |  |
-| 53 | 纺织品制杯垫 | coasters of textile | 240096 |
-| 54 | 塑料窗帘 | plastic curtains |  |
-| 55 | 狭长桌布 | long, narrow tablecloths |  |
-| 56 | 纺织品窗帘 | textile curtains |  |
-| 57 | 可拆卸家具罩 | removable furniture covers | 240059 |
+| 2 | 亚麻布制杯垫 | linen coasters |  |
+| 3 | 软垫套 | cushion cover |  |
+| 4 | 浴罩 | bath covers | C240047 |
+| 5 | 纺织品制窗帘圈 | textile-made curtain rings |  |
+| 6 | 餐桌用布 | tablecloth |  |
+| 7 | 塑料制日式包袱皮 | Japanese-style wrapping cloth made of plastic |  |
+| 8 | 纺织品制杯盘垫 | tablemats of textile | 240097 |
+| 9 | 台毯 | decorative table covers | C240046 |
+| 10 | 粗毛台毯 | drugget | 240044 |
+| 11 | 餐桌用布（非纸制） | table linen, not of paper | 240070 |
+| 12 | 野餐垫 | picnic blankets | 240129 |
+| 13 | 纺织品挂帘 | textile curtain |  |
+| 14 | 塑料制成的家具遮盖物 | furniture covers made of plastic |  |
+| 15 | 纺织材料小帘 | small curtain made of textile materials |  |
+| 16 | 纺织品桌布 | textile tablecloths |  |
+| 17 | 纺织品制马桶盖罩 | fitted toilet lid covers of fabric | 240118 |
+| 18 | 家庭日用纺织品 | household linen | 240071 |
+| 19 | 浴帘 | shower curtain |  |
+| 20 | 日式仪式用包袱皮（帛纱） | Japanese ceremonial wrapping cloths [fukusa] |  |
+| 21 | 乙烯塑料帘 | polyethylene curtain |  |
+| 22 | 门帘 | door curtains | 240082 |
+| 23 | 油布（作桌布用） | oilcloth for use as tablecloths | 240025 |
+| 24 | 网状窗帘 | net curtains | 240093 |
+| 25 | 塑料家具罩 | furniture coverings of plastic | 240075 |
+| 26 | 纺织品制桌旗 | table runners of textile |  |
+| 27 | 非纸制桌旗 | table runners, not of paper | 240022 |
+| 28 | 桌布（非纸制） | tablecloths, not of paper | 240033 |
+| 29 | 纺织品制或塑料制帘 | curtains of textile or plastic | 240085 |
+| 30 | 波幔窗帘 | wave-style curtains |  |
+| 31 | 亚麻桌布 | linen tablecloth |  |
+| 32 | 纺织品制餐具垫 | place mats of textile | 240113 |
+| 33 | 垫子用罩 | covers for cushions | 240115 |
+| 34 | 纺织品制窗帘环 | textile-made curtain rings |  |
+| 35 | 纺织品制窗帘 | textile-made curtains |  |
+| 36 | 帷幔（厚垂帘） | heavy drapes |  |
+| 37 | 纺织品制家具罩 | furniture coverings of textile | 240117 |
+| 38 | 纺织品制窗帘扣 | curtain tie-backs of textile | 240047 |
+| 39 | 日式包袱皮 | Japanese wrapping cloth (furoshiki) |  |
+| 40 | 非纸制桌布 | non-paper tablecloths |  |
+| 41 | 帷幔 | curtains |  |
+| 42 | 家电遮盖物 | household appliance covers | C240044 |
+| 43 | 缝纫机罩 | sewing machine cover | C240045 |
+| 44 | 纺织品制餐桌用布 | tablecloth made from textiles |  |
+| 45 | 杯垫（餐桌用布） | coasters [table linen] |  |
+| 46 | 纺织品制或塑料制浴帘 | shower curtains of textile or plastic | 240119 |
+| 47 | 塑料桌旗 | plastic table runners |  |
+| 48 | 纺织品制马桶座圈专用罩 | fitted toilet seat covers of textile |  |
+| 49 | 纺织品制啤酒杯垫 | mats of textile for beer glasses | 240133 |
+| 50 | 非专用的家具织物罩 | unfitted fabric covers for furniture |  |
+| 51 | 纺织品制杯垫 | coasters of textile | 240096 |
+| 52 | 塑料窗帘 | plastic curtains |  |
+| 53 | 狭长桌布 | long, narrow tablecloths |  |
+| 54 | 纺织品窗帘 | textile curtains |  |
+| 55 | 可拆卸家具罩 | removable furniture covers | 240059 |
 
 ### 2409 — 特殊用布
 
@@ -490,4 +488,4 @@ Textiles and textile goods, not included in other classes; bed covers; table cov
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 1 January 2027. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

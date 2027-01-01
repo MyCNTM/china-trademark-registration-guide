@@ -2,7 +2,7 @@
 
 [← Class 10](class-10-medical.md) · [All 45 classes](README.md) · [Class 12 →](class-12-vehicles.md) · [Search in Class 11](search.md?class=11)
 
-> **Nice Classification, Class 11** — 13 similar groups (类似群) and **1,044 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 11** — 13 similar groups (类似群) and **1,045 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
@@ -27,7 +27,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 1104 | 烹调及民用电气加热设备（不包括厨房用手工用具，食品加工机器） | 186 |
 | 1105 | 制冷、冷藏设备（不包括冷藏车） | 55 |
 | 1106 | 干燥、通风、空调设备（包括冷暖房设备） | 161 |
-| 1107 | 加温、蒸汽设备（包括工业用炉、锅炉，不包括机车锅炉、锅驼机锅炉、蒸汽机锅炉） | 156 |
+| 1107 | 加温、蒸汽设备（包括工业用炉、锅炉，不包括机车锅炉、锅驼机锅炉、蒸汽机锅炉） | 157 |
 | 1108 | 水暖管件 | 69 |
 | 1109 | 卫生设备（不包括盥洗室用具） | 97 |
 | 1110 | 消毒和净化设备 | 80 |
@@ -826,6 +826,7 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 | 154 | 乙炔燃烧器 | acetylene burners | 110003 |
 | 155 | 炉灰箱 | furnace ash boxes | 110154 |
 | 156 | 固体、液体、气体燃料加热器 | heating apparatus for solid, liquid or gaseous fuels | 110080 |
+| 157 | 养蜂喷烟器 | bee smokers | 110428 |
 
 ### 1108 — 水暖管件
 
@@ -1179,4 +1180,4 @@ Apparatus for lighting, heating, steam generating, cooking, refrigerating, dryin
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 1 January 2027. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

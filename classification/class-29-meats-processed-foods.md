@@ -2,7 +2,7 @@
 
 [← Class 28](class-28-toys-sporting-goods.md) · [All 45 classes](README.md) · [Class 30 →](class-30-staple-foods.md) · [Search in Class 29](search.md?class=29)
 
-> **Nice Classification, Class 29** — 13 similar groups (类似群) and **1,205 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 29** — 13 similar groups (类似群) and **1,204 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
@@ -28,7 +28,7 @@ Meat, fish, poultry and game; meat extracts; preserved, frozen, dried and cooked
 | 2904 | 腌渍、干制水果及制品 | 157 |
 | 2905 | 腌制、干制蔬菜 | 215 |
 | 2906 | 蛋品 | 97 |
-| 2907 | 奶及乳制品 | 164 |
+| 2907 | 奶及乳制品 | 163 |
 | 2908 | 食用油脂 | 69 |
 | 2910 | 食用果胶 | 12 |
 | 2911 | 加工过的坚果 | 43 |
@@ -1005,131 +1005,130 @@ Meat, fish, poultry and game; meat extracts; preserved, frozen, dried and cooked
 | 37 | 乡村奶酪 | cottage cheese | 290253 |
 | 38 | 牛奶替代品 | milk substitutes |  |
 | 39 | 牛奶制成的饮料 | milk-based beverages |  |
-| 40 | 酸牛奶 | soured milk |  |
-| 41 | 克非尔奶酒（奶饮料） | kephir | 290070 |
-| 42 | 豆奶（牛奶替代品） | soy milk (milk substitute) |  |
-| 43 | 奶粉 | powdered milk | 290192 |
-| 44 | 羊奶饮料（以羊奶为主） | beverages consisting primarily of goat's milk |  |
-| 45 | 无脂奶 | fat-free milk |  |
-| 46 | 羊奶制品 | goat milk products |  |
-| 47 | 搅打过的奶油 | whipped cream | 290141 |
-| 48 | 凝脂奶油 | clotted cream |  |
-| 49 | 乳酪 | cheese |  |
-| 50 | 液态鲜奶油 | liquid whipping cream |  |
-| 51 | 燕麦浆 | oat milk | 290204 |
-| 52 | 杏仁浆 | almond milk | 290218 |
-| 53 | 花生浆 | peanut milk | 290219 |
-| 54 | 椰浆 | coconut milk | 290220 |
-| 55 | 以椰浆为主的饮料 | coconut milk-based beverages | 290222 |
-| 56 | 以杏仁浆为主的饮料 | almond milk-based beverages | 290224 |
-| 57 | 以花生浆为主的饮料 | peanut milk-based beverages | 290225 |
-| 58 | 豆浆精 | soy milk concentrate | C290113 |
-| 59 | 软质白奶酪 | soft white cheese |  |
-| 60 | 软质白酸奶酪 | soft white sour cheese |  |
-| 61 | 新鲜生奶酪 | fresh cheese |  |
-| 62 | 以豆浆为主的饮料 | soy milk-based drinks |  |
-| 63 | 豆浆饮料 | soy milk drinks |  |
-| 64 | 高含奶量的牛奶饮料 | milk beverages with a high milk content |  |
-| 65 | 含水果的牛奶饮品 | milk beverages containing fruit |  |
-| 66 | 咖啡奶精（奶制品为主） | coffee creamer (mainly dairy) |  |
-| 67 | 蜂蜜黄油 | honey butter |  |
-| 68 | 固体奶 | solid milk |  |
-| 69 | 人造奶油（乳制品替代物） | margarine (dairy substitute) |  |
-| 70 | 含水果的牛奶饮料 | milk drinks with fruit |  |
-| 71 | 植物奶油 | vegetable-based cream | 290205 |
-| 72 | 羊乳制品 | goat milk products |  |
-| 73 | 成熟干酪 | ripened cheese |  |
-| 74 | 中老年人专用奶粉 | milk powder for middle-aged and older adults |  |
-| 75 | 无酒精蛋奶酒 | non-alcoholic eggnog | 290168 |
-| 76 | 夸克奶酪 | quark | 290252 |
-| 77 | 奶 | milk | 290039 |
-| 78 | 制饮料用奶油（奶制品） | cream for making beverages (dairy products) |  |
-| 79 | 椰子味牛奶（以奶为主） | coconut-flavored milk (milk-based) |  |
-| 80 | 调味奶 | flavored milk |  |
-| 81 | 以牛奶为主的饮料 | milk-based beverages |  |
-| 82 | 含香草的奶酪 | vanilla-flavored cheese |  |
-| 83 | 含香料的奶酪 | spice-flavored cheese |  |
-| 84 | 蘸食用的奶酪 | dipping cheese |  |
-| 85 | 蒜味黄油 | garlic butter |  |
-| 86 | 奶酪蘸酱 | cheese dips |  |
-| 87 | 牛奶饮料（以牛奶为主） | milk drinks (mainly milk) |  |
-| 88 | 牛奶酱 | milk sauce | C290097 |
-| 89 | 烹饪用奶发酵剂 | milk ferments for culinary purposes | 290178 |
-| 90 | 黄油 | butter | 290008 |
-| 91 | 奶饮料（以奶为主） | milk beverages, milk predominating | 290072 |
-| 92 | 白奶酪 | white cheese |  |
-| 93 | 布里奶酪 | Brie cheese |  |
-| 94 | 嗜酸乳杆菌乳 | acidophilus milk |  |
-| 95 | 奶制品 | milk products | 290074 |
-| 96 | 液态酸奶 | liquid yogurt |  |
-| 97 | 人造黄油 | margarine | 290078 |
-| 98 | 酸奶制成的饮料 | yogurt-based drinks |  |
-| 99 | 奶昔 | milk shakes | 290164 |
-| 100 | 加过调味品的牛奶 | milk with added seasonings |  |
-| 101 | 酸乳 | yogurt |  |
-| 102 | 蛋白质牛奶 | protein-enriched milk |  |
-| 103 | 酸奶制饮料 | yogurt drinks |  |
-| 104 | 淡奶 | evaporated milk |  |
-| 105 | 烹饪用牛奶发酵剂 | milk starter cultures for culinary purposes |  |
-| 106 | 混合奶酪 | mixed cheese |  |
-| 107 | 白脱牛奶 | buttermilk |  |
-| 108 | 米浆（牛奶替代品） | rice milk (milk substitute) |  |
-| 109 | 奶替代品 | milk substitutes | 290217 |
-| 110 | 乳清 | whey | 290073 |
-| 111 | 霉菌成熟干酪 | mould-ripened cheese |  |
-| 112 | 豆奶 | soya milk | 290163 |
-| 113 | 以牛奶为主的牛奶饮料 | milk-based drinks |  |
-| 114 | 蓝纹奶酪 | blue cheese |  |
-| 115 | 烟熏奶酪 | smoked cheese |  |
-| 116 | 食物用奶粉 | food-grade milk powder |  |
-| 117 | 发酵牛奶 | fermented milk |  |
-| 118 | 粉末状的奶酪 | powdered cheese |  |
-| 119 | 酥油 | clarified butter |  |
-| 120 | 全脂牛奶 | whole milk |  |
-| 121 | 羊奶茶（以羊奶为主） | goat milk tea (goat milk-based) |  |
-| 122 | 奶油（奶制品） | cream [dairy products] | 290033 |
-| 123 | 俄式熟酸乳 | Russian-style fermented baked milk |  |
-| 124 | 酸奶 | yogurt | 290065 |
-| 125 | 酸乳酒（牛奶饮料） | kefir (fermented milk drink) |  |
-| 126 | 低脂奶酱 | low-fat milk sauce |  |
-| 127 | 熟酸乳 | fermented baked milk | 290182 |
-| 128 | 乳清粉 | whey powder |  |
-| 129 | 脱脂奶 | skimmed milk |  |
-| 130 | 成熟奶酪 | mature cheese |  |
-| 131 | 奶酪 | cheese | 290034 |
-| 132 | 乳酒（奶饮料） | koumiss | 290071 |
-| 133 | 核桃乳 | walnut milk |  |
-| 134 | 椰浆粉 | coconut milk powder |  |
-| 135 | 澄清黄油 | clarified butter |  |
-| 136 | 鲜奶油 | whipping cream |  |
-| 137 | 孕妇、哺乳期妇女食用奶粉 | milk powder for pregnant and breastfeeding women |  |
-| 138 | 以奶为主的奶饮料 | milk-based beverages |  |
-| 139 | 可可奶（以奶为主） | cocoa milk (mainly milk-based) | C290070 |
-| 140 | 软质奶酪 | soft cheese |  |
-| 141 | 奶油粉 | cream powder |  |
-| 142 | 米浆 | rice milk | 290189 |
-| 143 | 杏仁乳 | almond milk |  |
-| 144 | 含水果的牛奶饮料（以牛奶为主） | milk drinks with fruit (milk-based) |  |
-| 145 | 干酪粉 | cheese powder |  |
-| 146 | 乳酸饮料 | lactic acid drinks | 290254 |
-| 147 | 酸奶饮料 | yogurt drinks |  |
-| 148 | 凝乳 | curd | 290161 |
-| 149 | 加水果的酸奶 | yogurt with fruit |  |
-| 150 | 奶油干酪 | cream cheese |  |
-| 151 | 饮用酸奶 | drinking yogurt |  |
-| 152 | 羊乳 | goat milk |  |
-| 153 | 斯美塔那酸奶油 | smetana | 290181 |
-| 154 | 豆奶粉 | soy milk powder | C290098 |
-| 155 | 牛奶制品 | cow's milk products |  |
-| 156 | 奶茶（以奶为主） | milk tea (mainly milk-based) | C290069 |
-| 157 | 豆浆 | soy milk | C290112 |
-| 158 | 蛋白奶 | albumin milk | 290174 |
-| 159 | 低脂牛奶 | low-fat milk |  |
-| 160 | 椰乳粉 | coconut milk powder |  |
-| 161 | 奶酪代用品 | cheese substitutes |  |
-| 162 | 牛奶 | cow's milk |  |
-| 163 | 脱乳清酸奶 | strained yoghurt | 290280 |
-| 164 | 酸味牛奶 | soured milk | 290183 |
+| 40 | 克非尔奶酒（奶饮料） | kephir | 290070 |
+| 41 | 豆奶（牛奶替代品） | soy milk (milk substitute) |  |
+| 42 | 奶粉 | powdered milk | 290192 |
+| 43 | 羊奶饮料（以羊奶为主） | beverages consisting primarily of goat's milk |  |
+| 44 | 无脂奶 | fat-free milk |  |
+| 45 | 羊奶制品 | goat milk products |  |
+| 46 | 搅打过的奶油 | whipped cream | 290141 |
+| 47 | 凝脂奶油 | clotted cream |  |
+| 48 | 乳酪 | cheese |  |
+| 49 | 液态鲜奶油 | liquid whipping cream |  |
+| 50 | 燕麦浆 | oat milk | 290204 |
+| 51 | 杏仁浆 | almond milk | 290218 |
+| 52 | 花生浆 | peanut milk | 290219 |
+| 53 | 椰浆 | coconut milk | 290220 |
+| 54 | 以椰浆为主的饮料 | coconut milk-based beverages | 290222 |
+| 55 | 以杏仁浆为主的饮料 | almond milk-based beverages | 290224 |
+| 56 | 以花生浆为主的饮料 | peanut milk-based beverages | 290225 |
+| 57 | 豆浆精 | soy milk concentrate | C290113 |
+| 58 | 软质白奶酪 | soft white cheese |  |
+| 59 | 软质白酸奶酪 | soft white sour cheese |  |
+| 60 | 新鲜生奶酪 | fresh cheese |  |
+| 61 | 以豆浆为主的饮料 | soy milk-based drinks |  |
+| 62 | 豆浆饮料 | soy milk drinks |  |
+| 63 | 高含奶量的牛奶饮料 | milk beverages with a high milk content |  |
+| 64 | 含水果的牛奶饮品 | milk beverages containing fruit |  |
+| 65 | 咖啡奶精（奶制品为主） | coffee creamer (mainly dairy) |  |
+| 66 | 蜂蜜黄油 | honey butter |  |
+| 67 | 固体奶 | solid milk |  |
+| 68 | 人造奶油（乳制品替代物） | margarine (dairy substitute) |  |
+| 69 | 含水果的牛奶饮料 | milk drinks with fruit |  |
+| 70 | 植物奶油 | vegetable-based cream | 290205 |
+| 71 | 羊乳制品 | goat milk products |  |
+| 72 | 成熟干酪 | ripened cheese |  |
+| 73 | 中老年人专用奶粉 | milk powder for middle-aged and older adults |  |
+| 74 | 无酒精蛋奶酒 | non-alcoholic eggnog | 290168 |
+| 75 | 夸克奶酪 | quark | 290252 |
+| 76 | 奶 | milk | 290039 |
+| 77 | 制饮料用奶油（奶制品） | cream for making beverages (dairy products) |  |
+| 78 | 椰子味牛奶（以奶为主） | coconut-flavored milk (milk-based) |  |
+| 79 | 调味奶 | flavored milk |  |
+| 80 | 以牛奶为主的饮料 | milk-based beverages |  |
+| 81 | 含香草的奶酪 | vanilla-flavored cheese |  |
+| 82 | 含香料的奶酪 | spice-flavored cheese |  |
+| 83 | 蘸食用的奶酪 | dipping cheese |  |
+| 84 | 蒜味黄油 | garlic butter |  |
+| 85 | 奶酪蘸酱 | cheese dips |  |
+| 86 | 牛奶饮料（以牛奶为主） | milk drinks (mainly milk) |  |
+| 87 | 牛奶酱 | milk sauce | C290097 |
+| 88 | 烹饪用奶发酵剂 | milk ferments for culinary purposes | 290178 |
+| 89 | 黄油 | butter | 290008 |
+| 90 | 奶饮料（以奶为主） | milk beverages, milk predominating | 290072 |
+| 91 | 白奶酪 | white cheese |  |
+| 92 | 布里奶酪 | Brie cheese |  |
+| 93 | 嗜酸乳杆菌乳 | acidophilus milk |  |
+| 94 | 奶制品 | milk products | 290074 |
+| 95 | 液态酸奶 | liquid yogurt |  |
+| 96 | 人造黄油 | margarine | 290078 |
+| 97 | 酸奶制成的饮料 | yogurt-based drinks |  |
+| 98 | 奶昔 | milk shakes | 290164 |
+| 99 | 加过调味品的牛奶 | milk with added seasonings |  |
+| 100 | 酸乳 | yogurt |  |
+| 101 | 蛋白质牛奶 | protein-enriched milk |  |
+| 102 | 酸奶制饮料 | yogurt drinks |  |
+| 103 | 淡奶 | evaporated milk |  |
+| 104 | 烹饪用牛奶发酵剂 | milk starter cultures for culinary purposes |  |
+| 105 | 混合奶酪 | mixed cheese |  |
+| 106 | 白脱牛奶 | buttermilk |  |
+| 107 | 米浆（牛奶替代品） | rice milk (milk substitute) |  |
+| 108 | 奶替代品 | milk substitutes | 290217 |
+| 109 | 乳清 | whey | 290073 |
+| 110 | 霉菌成熟干酪 | mould-ripened cheese |  |
+| 111 | 豆奶 | soya milk | 290163 |
+| 112 | 以牛奶为主的牛奶饮料 | milk-based drinks |  |
+| 113 | 蓝纹奶酪 | blue cheese |  |
+| 114 | 烟熏奶酪 | smoked cheese |  |
+| 115 | 食物用奶粉 | food-grade milk powder |  |
+| 116 | 发酵牛奶 | fermented milk |  |
+| 117 | 粉末状的奶酪 | powdered cheese |  |
+| 118 | 酥油 | clarified butter |  |
+| 119 | 全脂牛奶 | whole milk |  |
+| 120 | 羊奶茶（以羊奶为主） | goat milk tea (goat milk-based) |  |
+| 121 | 奶油（奶制品） | cream [dairy products] | 290033 |
+| 122 | 俄式熟酸乳 | Russian-style fermented baked milk |  |
+| 123 | 酸奶 | yogurt | 290065 |
+| 124 | 酸乳酒（牛奶饮料） | kefir (fermented milk drink) |  |
+| 125 | 低脂奶酱 | low-fat milk sauce |  |
+| 126 | 熟酸乳 | fermented baked milk | 290182 |
+| 127 | 乳清粉 | whey powder |  |
+| 128 | 脱脂奶 | skimmed milk |  |
+| 129 | 成熟奶酪 | mature cheese |  |
+| 130 | 奶酪 | cheese | 290034 |
+| 131 | 乳酒（奶饮料） | koumiss | 290071 |
+| 132 | 核桃乳 | walnut milk |  |
+| 133 | 椰浆粉 | coconut milk powder |  |
+| 134 | 澄清黄油 | clarified butter |  |
+| 135 | 鲜奶油 | whipping cream |  |
+| 136 | 孕妇、哺乳期妇女食用奶粉 | milk powder for pregnant and breastfeeding women |  |
+| 137 | 以奶为主的奶饮料 | milk-based beverages |  |
+| 138 | 可可奶（以奶为主） | cocoa milk (mainly milk-based) | C290070 |
+| 139 | 软质奶酪 | soft cheese |  |
+| 140 | 奶油粉 | cream powder |  |
+| 141 | 米浆 | rice milk | 290189 |
+| 142 | 杏仁乳 | almond milk |  |
+| 143 | 含水果的牛奶饮料（以牛奶为主） | milk drinks with fruit (milk-based) |  |
+| 144 | 干酪粉 | cheese powder |  |
+| 145 | 乳酸饮料 | lactic acid drinks | 290254 |
+| 146 | 酸奶饮料 | yogurt drinks |  |
+| 147 | 凝乳 | curd | 290161 |
+| 148 | 加水果的酸奶 | yogurt with fruit |  |
+| 149 | 奶油干酪 | cream cheese |  |
+| 150 | 饮用酸奶 | drinking yogurt |  |
+| 151 | 羊乳 | goat milk |  |
+| 152 | 斯美塔那酸奶油 | smetana | 290181 |
+| 153 | 豆奶粉 | soy milk powder | C290098 |
+| 154 | 牛奶制品 | cow's milk products |  |
+| 155 | 奶茶（以奶为主） | milk tea (mainly milk-based) | C290069 |
+| 156 | 豆浆 | soy milk | C290112 |
+| 157 | 蛋白奶 | albumin milk | 290174 |
+| 158 | 低脂牛奶 | low-fat milk |  |
+| 159 | 椰乳粉 | coconut milk powder |  |
+| 160 | 奶酪代用品 | cheese substitutes |  |
+| 161 | 牛奶 | cow's milk |  |
+| 162 | 脱乳清酸奶 | strained yoghurt | 290280 |
+| 163 | 酸味牛奶 | soured milk | 290183 |
 
 ### 2908 — 食用油脂
 
@@ -1340,4 +1339,4 @@ Meat, fish, poultry and game; meat extracts; preserved, frozen, dried and cooked
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 1 January 2027. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

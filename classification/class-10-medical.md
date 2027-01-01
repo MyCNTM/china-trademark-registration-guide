@@ -2,7 +2,7 @@
 
 [← Class 09](class-09-electrical-scientific.md) · [All 45 classes](README.md) · [Class 11 →](class-11-environmental-control.md) · [Search in Class 10](search.md?class=10)
 
-> **Nice Classification, Class 10** — 11 similar groups (类似群) and **942 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 10** — 11 similar groups (类似群) and **944 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
@@ -32,7 +32,7 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 1008 | 矫形矫正用品 | 67 |
 | 1009 | 缝合用材料 | 10 |
 | 1010 | 宠物用医疗辅助器具 | 4 |
-| 1011 | 类似群 1011 | 33 |
+| 1011 | 类似群 1011 | 35 |
 
 ## Goods and services (中英对照)
 
@@ -1054,6 +1054,8 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 | 31 | 隐形眼镜用吸棒 | suction holders for contact lenses |  |
 | 32 | 眼镜用硅胶鼻托 | silicone nose pads for spectacles |  |
 | 33 | 辅助人眼调焦功能的电子眼镜 | electronic eyeglasses to assist the eyes in focusing | 100358 |
+| 34 | 太阳镜用眼镜链 | chains for sunglasses |  |
+| 35 | 眼镜和太阳镜用盒 | cases for eyeglasses and sunglasses |  |
 
 ---
 
@@ -1061,4 +1063,4 @@ Surgical, medical, dental and veterinary apparatus and instruments, artificial l
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 1 January 2027. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

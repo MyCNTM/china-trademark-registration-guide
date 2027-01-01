@@ -2,7 +2,7 @@
 
 [← Class 37](class-37-construction-repair.md) · [All 45 classes](README.md) · [Class 39 →](class-39-transportation-storage.md) · [Search in Class 38](search.md?class=38)
 
-> **Nice Classification, Class 38** — 2 similar groups (类似群) and **251 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 38** — 2 similar groups (类似群) and **250 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
@@ -22,7 +22,7 @@ Telecommunications.
 
 | 群组 | 类似群名称 | 商品项数 |
 |---|---|---|
-| 3801 | 进行播放无线电或电视节目的服务 | 32 |
+| 3801 | 进行播放无线电或电视节目的服务 | 31 |
 | 3802 | 通讯服务 | 219 |
 
 ## Goods and services (中英对照)
@@ -33,38 +33,37 @@ Telecommunications.
 
 | # | 中文 | English | 编码 |
 |---:|---|---|---|
-| 1 | 新闻社服务 | news agency services |  |
-| 2 | 通过全球计算机网络播放节目 | program broadcasting via global computer networks |  |
-| 3 | 有线电视播放服务 | cable TV broadcasting services |  |
-| 4 | 广播设备出租 | rental of broadcasting equipment |  |
-| 5 | 无线电节目广播 | radio program broadcasting |  |
-| 6 | 视频播送 | video broadcasting |  |
-| 7 | 卫星电视广播 | satellite TV broadcasting |  |
-| 8 | 借助电视播放信息 | broadcasting of information by television |  |
-| 9 | 播放电视购物节目 | broadcasting of TV shopping programs |  |
-| 10 | 付费电视节目播放 | pay-TV broadcasting |  |
-| 11 | 按次付费电视传送服务 | pay-per-view TV transmission services |  |
-| 12 | 电子传送的新闻社服务 | electronic news agency services |  |
-| 13 | 有线广播服务 | cable broadcasting services |  |
-| 14 | 无线广播 | wireless broadcasting | 380048 |
-| 15 | 在全球通信网络、互联网和无线网络上同步播放电视 | simulcasting of television programmes over global communications networks, the Internet and wireless networks |  |
-| 16 | 向新闻报道机构传送新闻 | news transmission to news reporting agencies |  |
-| 17 | 互联网广播服务 | Internet broadcasting services |  |
-| 18 | 无线电节目播放 | radio program broadcasting |  |
-| 19 | 新闻传送 | news transmission |  |
-| 20 | 信息和其他节目的无线电广播 | radio broadcasting of information and other programs |  |
-| 21 | 无线电广播 | radio broadcasting | 380003 |
-| 22 | 电视节目播放 | TV program broadcasting |  |
-| 23 | 音频广播 | audio broadcasting |  |
-| 24 | 数字音频广播 | digital audio broadcasting |  |
-| 25 | 网络广播服务 | online broadcasting services |  |
-| 26 | 通过互联网播放节目 | program broadcasting via the Internet |  |
-| 27 | 有线电视播放 | cable television broadcasting | 380021 |
-| 28 | 电视播放 | television broadcasting | 380005 |
-| 29 | 有线电视节目播放 | cable TV program broadcasting |  |
-| 30 | 有线广播播放 | cable broadcasting |  |
-| 31 | 互联网无线电广播服务 | Internet radio broadcasting services |  |
-| 32 | 通讯社的新闻传播服务 | dissemination of news by news agencies | 380012 |
+| 1 | 通过全球计算机网络播放节目 | program broadcasting via global computer networks |  |
+| 2 | 有线电视播放服务 | cable TV broadcasting services |  |
+| 3 | 广播设备出租 | rental of broadcasting equipment |  |
+| 4 | 无线电节目广播 | radio program broadcasting |  |
+| 5 | 视频播送 | video broadcasting |  |
+| 6 | 卫星电视广播 | satellite TV broadcasting |  |
+| 7 | 借助电视播放信息 | broadcasting of information by television |  |
+| 8 | 播放电视购物节目 | broadcasting of TV shopping programs |  |
+| 9 | 付费电视节目播放 | pay-TV broadcasting |  |
+| 10 | 按次付费电视传送服务 | pay-per-view TV transmission services |  |
+| 11 | 电子传送的新闻社服务 | electronic news agency services |  |
+| 12 | 有线广播服务 | cable broadcasting services |  |
+| 13 | 无线广播 | wireless broadcasting | 380048 |
+| 14 | 在全球通信网络、互联网和无线网络上同步播放电视 | simulcasting of television programmes over global communications networks, the Internet and wireless networks |  |
+| 15 | 向新闻报道机构传送新闻 | news transmission to news reporting agencies |  |
+| 16 | 互联网广播服务 | Internet broadcasting services |  |
+| 17 | 无线电节目播放 | radio program broadcasting |  |
+| 18 | 新闻传送 | news transmission |  |
+| 19 | 信息和其他节目的无线电广播 | radio broadcasting of information and other programs |  |
+| 20 | 无线电广播 | radio broadcasting | 380003 |
+| 21 | 电视节目播放 | TV program broadcasting |  |
+| 22 | 音频广播 | audio broadcasting |  |
+| 23 | 数字音频广播 | digital audio broadcasting |  |
+| 24 | 网络广播服务 | online broadcasting services |  |
+| 25 | 通过互联网播放节目 | program broadcasting via the Internet |  |
+| 26 | 有线电视播放 | cable television broadcasting | 380021 |
+| 27 | 电视播放 | television broadcasting | 380005 |
+| 28 | 有线电视节目播放 | cable TV program broadcasting |  |
+| 29 | 有线广播播放 | cable broadcasting |  |
+| 30 | 互联网无线电广播服务 | Internet radio broadcasting services |  |
+| 31 | 通讯社的新闻传播服务 | dissemination of news by news agencies | 380012 |
 
 ### 3802 — 通讯服务
 
@@ -298,4 +297,4 @@ Telecommunications.
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 1 January 2027. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

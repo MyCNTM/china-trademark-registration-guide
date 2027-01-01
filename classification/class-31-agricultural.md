@@ -2,7 +2,7 @@
 
 [← Class 30](class-30-staple-foods.md) · [All 45 classes](README.md) · [Class 32 →](class-32-light-beverages.md) · [Search in Class 31](search.md?class=31)
 
-> **Nice Classification, Class 31** — 10 similar groups (类似群) and **635 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 31** — 10 similar groups (类似群) and **633 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
@@ -25,11 +25,11 @@ Grains and agricultural, horticultural and forestry products not included in oth
 | 3101 | 未加工的林业产品 | 25 |
 | 3102 | 未加工的谷物及农产品（不包括蔬菜，种子） | 39 |
 | 3103 | 花卉，园艺产品，草木植物 | 59 |
-| 3104 | 活动物 | 102 |
+| 3104 | 活动物 | 101 |
 | 3105 | 未加工的水果及干果 | 107 |
 | 3106 | 新鲜蔬菜 | 138 |
 | 3107 | 种子 | 28 |
-| 3108 | 可食用海藻，动物饲料 | 117 |
+| 3108 | 可食用海藻，动物饲料 | 116 |
 | 3109 | 麦芽 | 1 |
 | 3110 | 动物栖息用干草等制品 | 19 |
 
@@ -250,43 +250,42 @@ Grains and agricultural, horticultural and forestry products not included in oth
 | 63 | 活明虾 | live prawns |  |
 | 64 | 海兔（活的） | live sea hares |  |
 | 65 | 锦鲤（活的） | live koi carp | 310167 |
-| 66 | 供展览用动物 | menagerie animals |  |
-| 67 | 蝲蛄（活的） | live crayfish |  |
-| 68 | 鲅鱼（活的） | Spanish mackerel (live) |  |
-| 69 | 多春鱼（活的） | live capelin |  |
-| 70 | 雪蟹（活的） | snow crab (live) |  |
-| 71 | 活鲑鱼 | live salmon |  |
-| 72 | 多刺龙虾（活的） | live spiny lobsters | 310140 |
-| 73 | 蚕种 | silkworm eggs | 310090 |
-| 74 | 活墨鱼 | live cuttlefish |  |
-| 75 | 活的实验动物 | live laboratory animals |  |
-| 76 | 活鱼（非食用） | live fish (not for consumption) |  |
-| 77 | 昆虫（活的） | live insects |  |
-| 78 | 繁殖用蚕茧 | silkworm cocoons for breeding |  |
-| 79 | 鱿鱼（活的） | squid (live) |  |
-| 80 | 枪乌贼（活的） | squid (alive) |  |
-| 81 | 贻贝（活的） | live mussels | 310136 |
-| 82 | 活动物 | live animals | 310006 |
-| 83 | 活羊 | live sheep |  |
-| 84 | 活猎物 | live game animals |  |
-| 85 | 孵化蛋（活的） | eggs for incubation |  |
-| 86 | 狗 | live dogs |  |
-| 87 | 观赏鱼 | ornamental fish |  |
-| 88 | 鳀鱼（活的） | live anchovies | 310162 |
-| 89 | 可食用昆虫（活的） | live edible insects | 310163 |
-| 90 | 活山羊 | live goats |  |
-| 91 | 活鱼 | live fish | 310103 |
-| 92 | 活牛 | live cattle |  |
-| 93 | 活蜗牛 | live snails |  |
-| 94 | 软体动物（活的） | live molluscs | 310168 |
-| 95 | 海参（活的） | live sea cucumbers | 310145 |
-| 96 | 金鱼（活的） | live goldfish |  |
-| 97 | 活母鸡 | live hens |  |
-| 98 | 活绵羊 | live sheep |  |
-| 99 | 鸡（活的） | chicken (live) |  |
-| 100 | 龙虾（活的） | live lobsters | 310135 |
-| 101 | 鲽鱼（活的） | live flounder |  |
-| 102 | 鲫鱼（活的） | crucian carp (live) |  |
+| 66 | 蝲蛄（活的） | live crayfish |  |
+| 67 | 鲅鱼（活的） | Spanish mackerel (live) |  |
+| 68 | 多春鱼（活的） | live capelin |  |
+| 69 | 雪蟹（活的） | snow crab (live) |  |
+| 70 | 活鲑鱼 | live salmon |  |
+| 71 | 多刺龙虾（活的） | live spiny lobsters | 310140 |
+| 72 | 蚕种 | silkworm eggs | 310090 |
+| 73 | 活墨鱼 | live cuttlefish |  |
+| 74 | 活的实验动物 | live laboratory animals |  |
+| 75 | 活鱼（非食用） | live fish (not for consumption) |  |
+| 76 | 昆虫（活的） | live insects |  |
+| 77 | 繁殖用蚕茧 | silkworm cocoons for breeding |  |
+| 78 | 鱿鱼（活的） | squid (live) |  |
+| 79 | 枪乌贼（活的） | squid (alive) |  |
+| 80 | 贻贝（活的） | live mussels | 310136 |
+| 81 | 活动物 | live animals | 310006 |
+| 82 | 活羊 | live sheep |  |
+| 83 | 活猎物 | live game animals |  |
+| 84 | 孵化蛋（活的） | eggs for incubation |  |
+| 85 | 狗 | live dogs |  |
+| 86 | 观赏鱼 | ornamental fish |  |
+| 87 | 鳀鱼（活的） | live anchovies | 310162 |
+| 88 | 可食用昆虫（活的） | live edible insects | 310163 |
+| 89 | 活山羊 | live goats |  |
+| 90 | 活鱼 | live fish | 310103 |
+| 91 | 活牛 | live cattle |  |
+| 92 | 活蜗牛 | live snails |  |
+| 93 | 软体动物（活的） | live molluscs | 310168 |
+| 94 | 海参（活的） | live sea cucumbers | 310145 |
+| 95 | 金鱼（活的） | live goldfish |  |
+| 96 | 活母鸡 | live hens |  |
+| 97 | 活绵羊 | live sheep |  |
+| 98 | 鸡（活的） | chicken (live) |  |
+| 99 | 龙虾（活的） | live lobsters | 310135 |
+| 100 | 鲽鱼（活的） | live flounder |  |
+| 101 | 鲫鱼（活的） | crucian carp (live) |  |
 
 ### 3105 — 未加工的水果及干果
 
@@ -654,57 +653,56 @@ Grains and agricultural, horticultural and forestry products not included in oth
 | 64 | 冻干猫粮 | freeze-dried cat food |  |
 | 65 | 冻干狗粮 | freeze-dried dog food |  |
 | 66 | 牲畜食用玉米饼 | maize cake for cattle | 310083 |
-| 67 | 动物催肥剂 | animal fattening preparations |  |
-| 68 | 油渣饼 | oil cake | 310026 |
-| 69 | 鸟食 | bird food | 310035 |
-| 70 | 可食用的非活鱼饵 | edible non-live fish bait |  |
-| 71 | 马饲料 | horse feed |  |
-| 72 | 喂鸟的谷粒 | grains for feeding birds |  |
-| 73 | 动物食用海藻粉 | seaweed meal for animal consumption |  |
-| 74 | 狗食用饼干 | dog biscuits | 310031 |
-| 75 | 鸽子饲料 | pigeon feed |  |
-| 76 | 诱饵（活的） | bait (live) |  |
-| 77 | 牲畜用盐 | salt for cattle | 310014 |
-| 78 | 金鱼用鱼食 | fish food for goldfish |  |
-| 79 | 可消化的狗用咀嚼骨头 | digestible chew bones for dogs |  |
-| 80 | 鱼用食品 | fish feed |  |
-| 81 | 活鱼饵 | live fish bait |  |
-| 82 | 观赏鱼用鱼食 | fish food for ornamental fish |  |
-| 83 | 玉米皮（饲料） | corn husks (feed) |  |
-| 84 | 动物食用糠料 | bran mash for animal consumption | 310039 |
-| 85 | 牲畜用菜籽饼 | rapeseed cake for livestock | 310036 |
-| 86 | 鱼饵（活的） | live fishing bait | 310132 |
-| 87 | 家畜饲料 | livestock feed |  |
-| 88 | 鹦鹉饲料 | parrot feed |  |
-| 89 | 米粉饲料 | rice meal for forage | 310053 |
-| 90 | 宠物食用的鱼罐头 | canned fish for pets |  |
-| 91 | 家禽食用去壳谷物 | groats for poultry | 310069 |
-| 92 | 动物食用谷粉 | meal for animals | 310088 |
-| 93 | 下蛋家禽用备料 | feed preparations for laying poultry | 310111 |
-| 94 | 动物用牛奶替代品 | milk replacers for animals |  |
-| 95 | 猫用罐头食品 | canned cat food |  |
-| 96 | 动物食用菜籽粕 | rapeseed meal for animal feed |  |
-| 97 | 动物食用加工过的种子 | processed seeds for animal consumption |  |
-| 98 | 马用食品 | horse feed |  |
-| 99 | 农庄动物用食品 | farm animal feed |  |
-| 100 | 家畜用食品 | livestock food |  |
-| 101 | 狗用可消化咀嚼骨头 | digestible chew bones for dogs |  |
-| 102 | 家畜催肥熟饲料 | mash for fattening livestock | 310102 |
-| 103 | 动物饲料用氧化钙 | calcium oxide for animal feed | 310028 |
-| 104 | 动物可食用咀嚼物 | edible chews for animals | 310141 |
-| 105 | 宠物饮料 | beverages for pets | 310142 |
-| 106 | 配方饲料 | formula feed |  |
-| 107 | 小狗用食品 | puppy food |  |
-| 108 | 海洋动物用食品 | marine animal feed |  |
-| 109 | 羊用食品 | sheep feed |  |
-| 110 | 小牛用食品 | calf feed |  |
-| 111 | 小鸡用食品 | food for chicks |  |
-| 112 | 鸟用食品 | bird food |  |
-| 113 | 狗用罐头食品 | canned food for dogs |  |
-| 114 | 饲料饼 | cattle cake | 310026 |
-| 115 | 冻干鱼饵 | freeze-dried fishing bait | 310169 |
-| 116 | 活钓饵 | live bait |  |
-| 117 | 动物食用花生饼 | peanut cake for animals | 310128 |
+| 67 | 油渣饼 | oil cake | 310026 |
+| 68 | 鸟食 | bird food | 310035 |
+| 69 | 可食用的非活鱼饵 | edible non-live fish bait |  |
+| 70 | 马饲料 | horse feed |  |
+| 71 | 喂鸟的谷粒 | grains for feeding birds |  |
+| 72 | 动物食用海藻粉 | seaweed meal for animal consumption |  |
+| 73 | 狗食用饼干 | dog biscuits | 310031 |
+| 74 | 鸽子饲料 | pigeon feed |  |
+| 75 | 诱饵（活的） | bait (live) |  |
+| 76 | 牲畜用盐 | salt for cattle | 310014 |
+| 77 | 金鱼用鱼食 | fish food for goldfish |  |
+| 78 | 可消化的狗用咀嚼骨头 | digestible chew bones for dogs |  |
+| 79 | 鱼用食品 | fish feed |  |
+| 80 | 活鱼饵 | live fish bait |  |
+| 81 | 观赏鱼用鱼食 | fish food for ornamental fish |  |
+| 82 | 玉米皮（饲料） | corn husks (feed) |  |
+| 83 | 动物食用糠料 | bran mash for animal consumption | 310039 |
+| 84 | 牲畜用菜籽饼 | rapeseed cake for livestock | 310036 |
+| 85 | 鱼饵（活的） | live fishing bait | 310132 |
+| 86 | 家畜饲料 | livestock feed |  |
+| 87 | 鹦鹉饲料 | parrot feed |  |
+| 88 | 米粉饲料 | rice meal for forage | 310053 |
+| 89 | 宠物食用的鱼罐头 | canned fish for pets |  |
+| 90 | 家禽食用去壳谷物 | groats for poultry | 310069 |
+| 91 | 动物食用谷粉 | meal for animals | 310088 |
+| 92 | 下蛋家禽用备料 | feed preparations for laying poultry | 310111 |
+| 93 | 动物用牛奶替代品 | milk replacers for animals |  |
+| 94 | 猫用罐头食品 | canned cat food |  |
+| 95 | 动物食用菜籽粕 | rapeseed meal for animal feed |  |
+| 96 | 动物食用加工过的种子 | processed seeds for animal consumption |  |
+| 97 | 马用食品 | horse feed |  |
+| 98 | 农庄动物用食品 | farm animal feed |  |
+| 99 | 家畜用食品 | livestock food |  |
+| 100 | 狗用可消化咀嚼骨头 | digestible chew bones for dogs |  |
+| 101 | 家畜催肥熟饲料 | mash for fattening livestock | 310102 |
+| 102 | 动物饲料用氧化钙 | calcium oxide for animal feed | 310028 |
+| 103 | 动物可食用咀嚼物 | edible chews for animals | 310141 |
+| 104 | 宠物饮料 | beverages for pets | 310142 |
+| 105 | 配方饲料 | formula feed |  |
+| 106 | 小狗用食品 | puppy food |  |
+| 107 | 海洋动物用食品 | marine animal feed |  |
+| 108 | 羊用食品 | sheep feed |  |
+| 109 | 小牛用食品 | calf feed |  |
+| 110 | 小鸡用食品 | food for chicks |  |
+| 111 | 鸟用食品 | bird food |  |
+| 112 | 狗用罐头食品 | canned food for dogs |  |
+| 113 | 饲料饼 | cattle cake | 310026 |
+| 114 | 冻干鱼饵 | freeze-dried fishing bait | 310169 |
+| 115 | 活钓饵 | live bait |  |
+| 116 | 动物食用花生饼 | peanut cake for animals | 310128 |
 
 ### 3109 — 麦芽
 
@@ -746,4 +744,4 @@ Grains and agricultural, horticultural and forestry products not included in oth
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 1 January 2027. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

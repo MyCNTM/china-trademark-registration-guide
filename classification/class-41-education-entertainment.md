@@ -2,7 +2,7 @@
 
 [← Class 40](class-40-material-treatment.md) · [All 45 classes](README.md) · [Class 42 →](class-42-computer-software.md) · [Search in Class 41](search.md?class=41)
 
-> **Nice Classification, Class 41** — 7 similar groups (类似群) and **750 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 41** — 7 similar groups (类似群) and **749 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
@@ -22,11 +22,11 @@ Education; providing of training; entertainment; sporting and cultural activitie
 
 | 群组 | 类似群名称 | 商品项数 |
 |---|---|---|
-| 4101 | 教育 | 130 |
+| 4101 | 教育 | 131 |
 | 4102 | 组织和安排教育、文化、娱乐等活动 | 116 |
 | 4103 | 图书馆服务 | 14 |
 | 4104 | 出版服务 | 39 |
-| 4105 | 文娱、体育活动的服务 | 433 |
+| 4105 | 文娱、体育活动的服务 | 431 |
 | 4106 | 驯兽 | 12 |
 | 4107 | 单一服务 | 6 |
 
@@ -168,6 +168,7 @@ Education; providing of training; entertainment; sporting and cultural activitie
 | 128 | 商业管理培训 | business management training |  |
 | 129 | 簿记培训 | bookkeeping training |  |
 | 130 | 为娱乐目的提供逃脱游戏 | providing escape games for entertainment purposes | 410247 |
+| 131 | 健身指导课程 | conducting fitness classes | 410194 |
 
 ### 4102 — 组织和安排教育、文化、娱乐等活动
 
@@ -575,229 +576,227 @@ Education; providing of training; entertainment; sporting and cultural activitie
 | 208 | 旱冰鞋出租 | rental of roller skates |  |
 | 209 | 录像带、盒式录像带和录像片出租 | rental of videotapes, videocassettes and video films |  |
 | 210 | 电影DVD盘出租 | rental of movies on DVD |  |
-| 211 | 健身指导课程 | conducting fitness classes |  |
-| 212 | 筹划聚会 | planning of parties |  |
-| 213 | 提供室内滑雪设施 | provision of indoor skiing facilities |  |
-| 214 | 诙谐诗创作 | writing humorous verse | C410006 |
-| 215 | 美术馆展览服务 | art gallery exhibition services |  |
-| 216 | 出租家用电视游戏机 | rental of home video game consoles |  |
-| 217 | 电视片制作 | production of television films |  |
-| 218 | 提供台球室 | provision of a billiard room |  |
-| 219 | 足球训练营 | soccer training camps |  |
-| 220 | 摄影 | photography | 410101 |
-| 221 | 公园 | parks | C410009 |
-| 222 | 芭蕾舞表演（娱乐） | ballet performance (entertainment) |  |
-| 223 | 摔跤比赛（娱乐） | wrestling competition (entertainment) |  |
-| 224 | 绘画和书法作品出租 | rental of paintings and works of calligraphy |  |
-| 225 | 飞行表演（娱乐） | air show (entertainment) |  |
-| 226 | 交响乐团表演（娱乐） | symphony orchestra performance (entertainment) |  |
-| 227 | 竞赛体育场馆设施的出租 | rental of competition stadium facilities |  |
-| 228 | 选美大赛（娱乐） | beauty pageant (entertainment) |  |
-| 229 | 制作隐藏式字幕电视节目 | production of closed-captioned television programmes |  |
-| 230 | 冰球训练 | ice hockey training |  |
-| 231 | 口琴表演（娱乐） | harmonica performance (entertainment) |  |
-| 232 | 盲文翻译 | Braille translation |  |
-| 233 | 艺术展览服务 | art exhibition services |  |
-| 234 | 电影院 | cinema |  |
-| 235 | 夜总会的娱乐服务 | entertainment services in nightclubs |  |
-| 236 | 放映电影 | screening of films |  |
-| 237 | 广播电视节目制作 | radio and television programme production |  |
-| 238 | 现场音乐表演 | live music performance |  |
-| 239 | 提供关于消遣活动的信息 | providing information relating to recreational activities | 410064 |
-| 240 | 为娱乐或文化目的提供用户评价 | providing user reviews for entertainment or cultural purposes | 410226 |
-| 241 | 为娱乐或文化目的提供用户排名 | providing user rankings for entertainment or cultural purposes | 410227 |
-| 242 | 剧院或电视演播室用灯光设备出租 | rental of lighting apparatus for theatrical sets or television studios | 410086 |
-| 243 | 演出厅出租 | rental of performance halls |  |
-| 244 | 录像磁带出租 | rental of video tapes |  |
-| 245 | 提供舞厅 | provision of a ballroom |  |
-| 246 | 植物园 | botanical gardens | C410010 |
-| 247 | 通过计算机网络在线提供的游戏服务 | game services provided online from a computer network | 410094 |
-| 248 | 舞蹈表演（娱乐） | dance performance (entertainment) |  |
-| 249 | 羽毛球训练 | badminton training |  |
-| 250 | 单板滑雪训练 | snowboarding training |  |
-| 251 | 滑雪训练 | ski training |  |
-| 252 | 收音机出租 | radio rental |  |
-| 253 | 假日野营娱乐服务 | holiday camp services [entertainment] | 410055 |
-| 254 | 提供娱乐设施 | providing recreation facilities | 410014 |
-| 255 | 通过互联网提供不可下载的数字音乐 | provision of non-downloadable digital music via the Internet |  |
-| 256 | 提供体育信息 | provision of sports information |  |
-| 257 | 提供高尔夫球设施 | providing golf facilities | 410053 |
-| 258 | 语言翻译 | language translation |  |
-| 259 | 电影特效制作 | film special effects production |  |
-| 260 | 筹划聚会（娱乐） | party planning [entertainment] | 410060 |
-| 261 | 画展 | exhibitions of paintings |  |
-| 262 | 翻译 | translation | 410104 |
-| 263 | 摄影服务 | photography services |  |
-| 264 | 提供彩弹游戏设施 | provision of paintball game facilities |  |
-| 265 | 提供滑雪场 | providing ski slopes |  |
-| 266 | 反转片出租 | reversal film rental |  |
-| 267 | 演出制作 | production of shows | 410030 |
-| 268 | 提供骑马设施 | provision of horse riding facilities |  |
-| 269 | 通过视频点播传输提供电影（不可下载） | provision of movies via video-on-demand transmission (non-downloadable) |  |
-| 270 | 合气道训练 | aikido instruction | 410211 |
-| 271 | 滑雪设备出租 | ski equipment rental |  |
-| 272 | 娱乐 | entertainment |  |
-| 273 | 有线电视节目制作 | cable TV program production |  |
-| 274 | 音乐表演 | music performance |  |
-| 275 | 无线电文娱节目 | radio entertainment | 410015 |
-| 276 | 虚拟体能训练服务 | virtual physical training services |  |
-| 277 | 钓鱼指导 | fishing instruction |  |
-| 278 | 电视新闻娱乐节目 | television news and entertainment programs |  |
-| 279 | 游乐园表演（娱乐服务） | amusement park performances (entertainment services) |  |
-| 280 | 为听力障碍观众提供电视直播节目的字幕 | provision of subtitles for live television programmes for viewers with hearing impairments |  |
-| 281 | 马戏表演 | presentation of circus performances | 410009 |
-| 282 | 视频编辑 | video editing |  |
-| 283 | 现场音乐剧表演 | live performances of musicals |  |
-| 284 | 游艇比赛（娱乐） | yacht racing (entertainment) |  |
-| 285 | 轮滑训练 | roller skating training |  |
-| 286 | 高尔夫训练 | golf training |  |
-| 287 | 柔术训练 | jujitsu training |  |
-| 288 | 体能训练 | physical fitness training |  |
-| 289 | 电影放映 | cinema presentations | 410057 |
-| 290 | 沙滩排球训练 | beach volleyball training |  |
-| 291 | 口译服务 | interpreting services |  |
-| 292 | 体育比赛计时 | timing of sports events | 410073 |
-| 293 | 在计算机网络上提供在线虚拟现实游戏 | providing online virtual reality games on computer networks |  |
-| 294 | 电子游戏厅服务 | arcade game services |  |
-| 295 | 电影放映设备出租 | rental of movie projection equipment |  |
-| 296 | 视频游戏机出租 | rental of video game consoles |  |
-| 297 | 演出设施出租 | rental of performance facilities |  |
-| 298 | 提供网球场 | providing tennis courts |  |
-| 299 | 沙滩排球场出租 | rental of beach volleyball courts |  |
-| 300 | 投币启动的投篮机出租 | rental of coin-operated basketball arcade machines |  |
-| 301 | 游戏机器和设备出租 | rental of gaming machines and equipment |  |
-| 302 | 提供在线计算机游戏 | provision of online computer games |  |
-| 303 | 导演节目 | directing of shows | 410232 |
-| 304 | 提供卡拉OK设施服务 | provision of karaoke facilities and services |  |
-| 305 | 拳击训练 | boxing training |  |
-| 306 | 提供音频或视频录制室 | provision of audio or video recording rooms |  |
-| 307 | 网球场出租 | rental of tennis courts | 410087 |
-| 308 | 提供轮滑设施 | provision of roller skating facilities |  |
-| 309 | 空中摄像服务 | aerial videography services |  |
-| 310 | 提供网球场设施 | provision of tennis court facilities |  |
-| 311 | 提供棒球场地 | providing baseball fields |  |
-| 312 | 手语翻译 | sign language interpretation | 410105 |
-| 313 | 无人机婚礼摄影服务 | drone wedding photography services |  |
-| 314 | 私人健身教练服务 | personal trainer services [fitness training] | 410193 |
-| 315 | 网球训练 | tennis training |  |
-| 316 | 植物展览 | plant exhibition | C410011 |
-| 317 | 录像带剪辑 | videotape editing | 410090 |
-| 318 | 视频显示屏出租 | rental of video displays |  |
-| 319 | 娱乐信息 | entertainment information |  |
-| 320 | 音乐视频制作 | music video production |  |
-| 321 | 摄像机出租 | rental of video cameras | 410088 |
-| 322 | 照相机出租 | camera rental |  |
-| 323 | 为体育比赛提供设施 | providing facilities for sports competitions |  |
-| 324 | 提供保龄球馆 | providing bowling alleys |  |
-| 325 | 票务代理服务（娱乐） | ticket agency services [entertainment] | 410183 |
-| 326 | 航空摄影 | aerial photography |  |
-| 327 | 管弦乐团 | orchestra services | 410028 |
-| 328 | 电影外语配音 | foreign language dubbing for movies | C410005 |
-| 329 | 选美比赛（娱乐） | beauty pageants (entertainment) |  |
-| 330 | 提供实境角色扮演游戏设施 | providing facilities for playing Live Action Role Playing [LARP] games | 410254 |
-| 331 | 提供在线虚拟导游 | providing online virtual guided tours | 410253 |
-| 332 | 虚拟现实游戏厅服务 | virtual reality arcade services |  |
-| 333 | 提供在线翻译服务 | online translation services |  |
-| 334 | 广播娱乐节目制作 | production of radio entertainment programmes |  |
-| 335 | 体育训练服务 | sports training services |  |
-| 336 | 游戏厅服务 | providing amusement arcade services | 410084 |
-| 337 | 提供溜冰场服务 | providing ice rink services |  |
-| 338 | 玩具出租 | toy rental | 410197 |
-| 339 | 文稿撰写 | writing of texts |  |
-| 340 | 轮滑鞋出租 | rental of roller skates |  |
-| 341 | （冰刀）冰鞋出租 | rental of ice skates |  |
-| 342 | 电影发行 | film distribution | 410217 |
-| 343 | 运动场出租 | rental of sports grounds | 410190 |
-| 344 | 游泳训练 | swimming training |  |
-| 345 | 视频制作服务 | video production services |  |
-| 346 | 体育裁判 | sports refereeing | 410272 |
-| 347 | 电视剧本编写 | TV scriptwriting |  |
-| 348 | 电影制作 | film production |  |
-| 349 | 录像机出租 | rental of video recorders | 410068 |
-| 350 | 电视文娱节目发行 | distribution of television entertainment programs |  |
-| 351 | 艺术展览 | art exhibition | C410014 |
-| 352 | 现场表演 | presentation of live performances | 410056 |
-| 353 | 油画出租 | oil painting rental |  |
-| 354 | 微距摄影服务 | macro photography services |  |
-| 355 | 提供游泳池服务 | swimming pool services |  |
-| 356 | 提供桌面游戏设施 | providing facilities for tabletop games |  |
-| 357 | 口译 | language interpretation | 410192 |
-| 358 | 电视演播室用灯光设备出租 | rental of lighting equipment for TV studios |  |
-| 359 | 迪斯科舞厅 | discotheque services | 410047 |
-| 360 | 电影放映机出租 | rental of movie projectors |  |
-| 361 | 音乐主持服务 | disc jockey services | 410191 |
-| 362 | 剧本编写 | scriptwriting | 410205 |
-| 363 | 提供在线以消遣、休闲、娱乐为目的的交互式虚拟社交游戏 | providing online interactive virtual social games for recreation, leisure and entertainment |  |
-| 364 | 提供剧院演出目录 | providing theatre listings |  |
-| 365 | 配音 | dubbing | 410079 |
-| 366 | 除广告片外的影片制作 | film production, other than advertising films | 410020 |
-| 367 | 同声传译服务 | simultaneous interpretation services |  |
-| 368 | 健身训练服务 | fitness training services |  |
-| 369 | 举重比赛（娱乐） | weightlifting competitions (entertainment) |  |
-| 370 | 排球训练 | volleyball training |  |
-| 371 | 网球比赛（娱乐） | tennis competitions (entertainment) |  |
-| 372 | 戏剧制作 | theatre productions | 410029 |
-| 373 | 录音服务 | sound recording services |  |
-| 374 | 人像摄影服务 | portrait photography services |  |
-| 375 | 视频制作 | video production |  |
-| 376 | 夜总会娱乐服务 | nightclub services [entertainment] | 410098 |
-| 377 | 为娱乐目的在虚拟环境中提供模拟旅行服务 | simulated travel services provided in virtual environments for entertainment purposes | 410255 |
-| 378 | 供人娱乐用具有交流和学习功能的拟人机器人的出租 | rental of humanoid robots having communication and learning functions for entertaining people | 410259 |
-| 379 | 电影道具出租 | rental of movie props | 410250 |
-| 380 | 向公众开放的洞穴 | caves open to the public |  |
-| 381 | 微缩摄影 | microfilming | 410182 |
-| 382 | 唱片出租 | rental of phonograph records | 410018 |
-| 383 | 提供主题公园服务 | theme park services |  |
-| 384 | 田径比赛（娱乐） | track and field competitions (entertainment) |  |
-| 385 | 录像服务 | video recording services |  |
-| 386 | 体育解说服务 | sports commentary services | 410265 |
-| 387 | 掌上型电子词典出租 | rental of hand-held electronic dictionaries | 410268 |
-| 388 | 袖珍电子翻译器出租 | rental of electronic pocket translators | 410269 |
-| 389 | 为娱乐目的提供情绪发泄屋 | providing smash rooms for entertainment purposes | 410264 |
-| 390 | 体育活动器械出租 | rental of machines for physical exercises | 410266 |
-| 391 | 桨式冲浪板出租 | rental of paddleboards | 410270 |
-| 392 | 无人机灯光秀表演 | presentation of drone light shows | 410271 |
-| 393 | 无人机灯光秀娱乐 | drone light show entertainment |  |
-| 394 | 提供音乐排练专用设施 | provision of dedicated facilities for music rehearsals |  |
-| 395 | 通过流媒体传输服务提供不可下载的电影 | provision of non-downloadable movies via streaming media services |  |
-| 396 | 舞蹈比赛 | dance competition |  |
-| 397 | 便携式电子翻译器出租 | rental of portable electronic translators |  |
-| 398 | 手持式电子词典出租 | rental of handheld electronic dictionaries |  |
-| 399 | 中国皮影戏表演 | Chinese shadow puppetry performance |  |
-| 400 | 板式网球场出租 | rental of padel courts |  |
-| 401 | 便携式舞台出租 | portable stage rental |  |
-| 402 | 摄影导览服务 | guided photography tours |  |
-| 403 | 提供板球场地设施 | provision of cricket field facilities |  |
-| 404 | 马术训练 | equestrian training |  |
-| 405 | 办理演出和其他娱乐活动门票预订 | booking tickets for performances and other entertainment events |  |
-| 406 | 冲浪板出租 | surfboard rental |  |
-| 407 | 戏剧制作（娱乐） | theatrical production (entertainment) |  |
-| 408 | 乒乓球训练 | table tennis training |  |
-| 409 | 跳水训练 | diving training |  |
-| 410 | 京剧表演 | Peking opera performances |  |
-| 411 | 把杆健身训练 | barre fitness training |  |
-| 412 | 风帆冲浪板出租 | windsurfing board rental |  |
-| 413 | 为他人提供文学创作 | writing literary works for others |  |
-| 414 | 马戏团表演 | circus performances |  |
-| 415 | 录音棚服务 | recording studio services | 410063 |
-| 416 | 电视节目的发行服务 | TV program distribution services |  |
-| 417 | 正片出租 | rental of positive film prints |  |
-| 418 | 电视节目制作 | TV program production |  |
-| 419 | 录像带编辑 | videotape editing |  |
-| 420 | 视频设备出租 | video equipment rental |  |
-| 421 | 羽毛球场出租 | badminton court rental |  |
-| 422 | 配字幕 | subtitling services |  |
-| 423 | 录像带录制 | videotaping | 410106 |
-| 424 | 舞台布景出租 | rental of stage scenery | 410032 |
-| 425 | 游戏厅 | arcade game halls |  |
-| 426 | 通过网站提供娱乐信息 | providing entertainment information through websites |  |
-| 427 | 游戏器具出租 | games equipment rental | 410198 |
-| 428 | 乐器出租 | rental of musical instruments |  |
-| 429 | 画肖像画 | portrait painting | 410274 |
-| 430 | 非广告用多媒体内容的创作 | creation of multimedia content for non-advertising purposes | 410275 |
-| 431 | 提供在线不可下载的播客 | providing online non-downloadable podcasts | 410277 |
-| 432 | 文学作品撰写 | writing of literary works | 410184 |
-| 433 | 通过流媒体平台提供的娱乐服务 | entertainment services provided via streaming platforms | 410278 |
+| 211 | 筹划聚会 | planning of parties |  |
+| 212 | 提供室内滑雪设施 | provision of indoor skiing facilities |  |
+| 213 | 诙谐诗创作 | writing humorous verse | C410006 |
+| 214 | 美术馆展览服务 | art gallery exhibition services |  |
+| 215 | 出租家用电视游戏机 | rental of home video game consoles |  |
+| 216 | 电视片制作 | production of television films |  |
+| 217 | 提供台球室 | provision of a billiard room |  |
+| 218 | 足球训练营 | soccer training camps |  |
+| 219 | 摄影 | photography | 410101 |
+| 220 | 公园 | parks | C410009 |
+| 221 | 芭蕾舞表演（娱乐） | ballet performance (entertainment) |  |
+| 222 | 摔跤比赛（娱乐） | wrestling competition (entertainment) |  |
+| 223 | 绘画和书法作品出租 | rental of paintings and works of calligraphy |  |
+| 224 | 飞行表演（娱乐） | air show (entertainment) |  |
+| 225 | 交响乐团表演（娱乐） | symphony orchestra performance (entertainment) |  |
+| 226 | 竞赛体育场馆设施的出租 | rental of competition stadium facilities |  |
+| 227 | 选美大赛（娱乐） | beauty pageant (entertainment) |  |
+| 228 | 制作隐藏式字幕电视节目 | production of closed-captioned television programmes |  |
+| 229 | 冰球训练 | ice hockey training |  |
+| 230 | 口琴表演（娱乐） | harmonica performance (entertainment) |  |
+| 231 | 盲文翻译 | Braille translation |  |
+| 232 | 艺术展览服务 | art exhibition services |  |
+| 233 | 电影院 | cinema |  |
+| 234 | 夜总会的娱乐服务 | entertainment services in nightclubs |  |
+| 235 | 放映电影 | screening of films |  |
+| 236 | 广播电视节目制作 | radio and television programme production |  |
+| 237 | 现场音乐表演 | live music performance |  |
+| 238 | 提供关于消遣活动的信息 | providing information relating to recreational activities | 410064 |
+| 239 | 为娱乐或文化目的提供用户评价 | providing user reviews for entertainment or cultural purposes | 410226 |
+| 240 | 为娱乐或文化目的提供用户排名 | providing user rankings for entertainment or cultural purposes | 410227 |
+| 241 | 剧院或电视演播室用灯光设备出租 | rental of lighting apparatus for theatrical sets or television studios | 410086 |
+| 242 | 演出厅出租 | rental of performance halls |  |
+| 243 | 录像磁带出租 | rental of video tapes |  |
+| 244 | 提供舞厅 | provision of a ballroom |  |
+| 245 | 植物园 | botanical gardens | C410010 |
+| 246 | 通过计算机网络在线提供的游戏服务 | game services provided online from a computer network | 410094 |
+| 247 | 舞蹈表演（娱乐） | dance performance (entertainment) |  |
+| 248 | 羽毛球训练 | badminton training |  |
+| 249 | 单板滑雪训练 | snowboarding training |  |
+| 250 | 滑雪训练 | ski training |  |
+| 251 | 收音机出租 | radio rental |  |
+| 252 | 假日野营娱乐服务 | holiday camp services [entertainment] | 410055 |
+| 253 | 提供娱乐设施 | providing recreation facilities | 410014 |
+| 254 | 通过互联网提供不可下载的数字音乐 | provision of non-downloadable digital music via the Internet |  |
+| 255 | 提供体育信息 | provision of sports information |  |
+| 256 | 提供高尔夫球设施 | providing golf facilities | 410053 |
+| 257 | 语言翻译 | language translation |  |
+| 258 | 电影特效制作 | film special effects production |  |
+| 259 | 筹划聚会（娱乐） | party planning [entertainment] | 410060 |
+| 260 | 画展 | exhibitions of paintings |  |
+| 261 | 翻译 | translation | 410104 |
+| 262 | 摄影服务 | photography services |  |
+| 263 | 提供彩弹游戏设施 | provision of paintball game facilities |  |
+| 264 | 提供滑雪场 | providing ski slopes |  |
+| 265 | 反转片出租 | reversal film rental |  |
+| 266 | 演出制作 | production of shows | 410030 |
+| 267 | 提供骑马设施 | provision of horse riding facilities |  |
+| 268 | 通过视频点播传输提供电影（不可下载） | provision of movies via video-on-demand transmission (non-downloadable) |  |
+| 269 | 合气道训练 | aikido instruction | 410211 |
+| 270 | 滑雪设备出租 | ski equipment rental |  |
+| 271 | 娱乐 | entertainment |  |
+| 272 | 有线电视节目制作 | cable TV program production |  |
+| 273 | 音乐表演 | music performance |  |
+| 274 | 无线电文娱节目 | radio entertainment | 410015 |
+| 275 | 虚拟体能训练服务 | virtual physical training services |  |
+| 276 | 钓鱼指导 | fishing instruction |  |
+| 277 | 电视新闻娱乐节目 | television news and entertainment programs |  |
+| 278 | 游乐园表演（娱乐服务） | amusement park performances (entertainment services) |  |
+| 279 | 为听力障碍观众提供电视直播节目的字幕 | provision of subtitles for live television programmes for viewers with hearing impairments |  |
+| 280 | 马戏表演 | presentation of circus performances | 410009 |
+| 281 | 视频编辑 | video editing |  |
+| 282 | 现场音乐剧表演 | live performances of musicals |  |
+| 283 | 游艇比赛（娱乐） | yacht racing (entertainment) |  |
+| 284 | 轮滑训练 | roller skating training |  |
+| 285 | 高尔夫训练 | golf training |  |
+| 286 | 柔术训练 | jujitsu training |  |
+| 287 | 体能训练 | physical fitness training |  |
+| 288 | 电影放映 | cinema presentations | 410057 |
+| 289 | 沙滩排球训练 | beach volleyball training |  |
+| 290 | 口译服务 | interpreting services |  |
+| 291 | 体育比赛计时 | timing of sports events | 410073 |
+| 292 | 在计算机网络上提供在线虚拟现实游戏 | providing online virtual reality games on computer networks |  |
+| 293 | 电子游戏厅服务 | arcade game services |  |
+| 294 | 电影放映设备出租 | rental of movie projection equipment |  |
+| 295 | 视频游戏机出租 | rental of video game consoles |  |
+| 296 | 演出设施出租 | rental of performance facilities |  |
+| 297 | 提供网球场 | providing tennis courts |  |
+| 298 | 沙滩排球场出租 | rental of beach volleyball courts |  |
+| 299 | 投币启动的投篮机出租 | rental of coin-operated basketball arcade machines |  |
+| 300 | 游戏机器和设备出租 | rental of gaming machines and equipment |  |
+| 301 | 提供在线计算机游戏 | provision of online computer games |  |
+| 302 | 导演节目 | directing of shows | 410232 |
+| 303 | 提供卡拉OK设施服务 | provision of karaoke facilities and services |  |
+| 304 | 拳击训练 | boxing training |  |
+| 305 | 提供音频或视频录制室 | provision of audio or video recording rooms |  |
+| 306 | 网球场出租 | rental of tennis courts | 410087 |
+| 307 | 提供轮滑设施 | provision of roller skating facilities |  |
+| 308 | 空中摄像服务 | aerial videography services |  |
+| 309 | 提供网球场设施 | provision of tennis court facilities |  |
+| 310 | 提供棒球场地 | providing baseball fields |  |
+| 311 | 手语翻译 | sign language interpretation | 410105 |
+| 312 | 无人机婚礼摄影服务 | drone wedding photography services |  |
+| 313 | 私人健身教练服务 | personal trainer services [fitness training] | 410193 |
+| 314 | 网球训练 | tennis training |  |
+| 315 | 植物展览 | plant exhibition | C410011 |
+| 316 | 录像带剪辑 | videotape editing | 410090 |
+| 317 | 视频显示屏出租 | rental of video displays |  |
+| 318 | 娱乐信息 | entertainment information |  |
+| 319 | 音乐视频制作 | music video production |  |
+| 320 | 摄像机出租 | rental of video cameras | 410088 |
+| 321 | 照相机出租 | camera rental |  |
+| 322 | 为体育比赛提供设施 | providing facilities for sports competitions |  |
+| 323 | 提供保龄球馆 | providing bowling alleys |  |
+| 324 | 票务代理服务（娱乐） | ticket agency services [entertainment] | 410183 |
+| 325 | 航空摄影 | aerial photography |  |
+| 326 | 管弦乐团 | orchestra services | 410028 |
+| 327 | 电影外语配音 | foreign language dubbing for movies | C410005 |
+| 328 | 选美比赛（娱乐） | beauty pageants (entertainment) |  |
+| 329 | 提供实境角色扮演游戏设施 | providing facilities for playing Live Action Role Playing [LARP] games | 410254 |
+| 330 | 提供在线虚拟导游 | providing online virtual guided tours | 410253 |
+| 331 | 虚拟现实游戏厅服务 | virtual reality arcade services |  |
+| 332 | 提供在线翻译服务 | online translation services |  |
+| 333 | 广播娱乐节目制作 | production of radio entertainment programmes |  |
+| 334 | 体育训练服务 | sports training services |  |
+| 335 | 游戏厅服务 | providing amusement arcade services | 410084 |
+| 336 | 提供溜冰场服务 | providing ice rink services |  |
+| 337 | 玩具出租 | toy rental | 410197 |
+| 338 | 轮滑鞋出租 | rental of roller skates |  |
+| 339 | （冰刀）冰鞋出租 | rental of ice skates |  |
+| 340 | 电影发行 | film distribution | 410217 |
+| 341 | 运动场出租 | rental of sports grounds | 410190 |
+| 342 | 游泳训练 | swimming training |  |
+| 343 | 视频制作服务 | video production services |  |
+| 344 | 体育裁判 | sports refereeing | 410272 |
+| 345 | 电视剧本编写 | TV scriptwriting |  |
+| 346 | 电影制作 | film production |  |
+| 347 | 录像机出租 | rental of video recorders | 410068 |
+| 348 | 电视文娱节目发行 | distribution of television entertainment programs |  |
+| 349 | 艺术展览 | art exhibition | C410014 |
+| 350 | 现场表演 | presentation of live performances | 410056 |
+| 351 | 油画出租 | oil painting rental |  |
+| 352 | 微距摄影服务 | macro photography services |  |
+| 353 | 提供游泳池服务 | swimming pool services |  |
+| 354 | 提供桌面游戏设施 | providing facilities for tabletop games |  |
+| 355 | 口译 | language interpretation | 410192 |
+| 356 | 电视演播室用灯光设备出租 | rental of lighting equipment for TV studios |  |
+| 357 | 迪斯科舞厅 | discotheque services | 410047 |
+| 358 | 电影放映机出租 | rental of movie projectors |  |
+| 359 | 音乐主持服务 | disc jockey services | 410191 |
+| 360 | 剧本编写 | scriptwriting | 410205 |
+| 361 | 提供在线以消遣、休闲、娱乐为目的的交互式虚拟社交游戏 | providing online interactive virtual social games for recreation, leisure and entertainment |  |
+| 362 | 提供剧院演出目录 | providing theatre listings |  |
+| 363 | 配音 | dubbing | 410079 |
+| 364 | 除广告片外的影片制作 | film production, other than advertising films | 410020 |
+| 365 | 同声传译服务 | simultaneous interpretation services |  |
+| 366 | 健身训练服务 | fitness training services |  |
+| 367 | 举重比赛（娱乐） | weightlifting competitions (entertainment) |  |
+| 368 | 排球训练 | volleyball training |  |
+| 369 | 网球比赛（娱乐） | tennis competitions (entertainment) |  |
+| 370 | 戏剧制作 | theatre productions | 410029 |
+| 371 | 录音服务 | sound recording services |  |
+| 372 | 人像摄影服务 | portrait photography services |  |
+| 373 | 视频制作 | video production |  |
+| 374 | 夜总会娱乐服务 | nightclub services [entertainment] | 410098 |
+| 375 | 为娱乐目的在虚拟环境中提供模拟旅行服务 | simulated travel services provided in virtual environments for entertainment purposes | 410255 |
+| 376 | 供人娱乐用具有交流和学习功能的拟人机器人的出租 | rental of humanoid robots having communication and learning functions for entertaining people | 410259 |
+| 377 | 电影道具出租 | rental of movie props | 410250 |
+| 378 | 向公众开放的洞穴 | caves open to the public |  |
+| 379 | 微缩摄影 | microfilming | 410182 |
+| 380 | 唱片出租 | rental of phonograph records | 410018 |
+| 381 | 提供主题公园服务 | theme park services |  |
+| 382 | 田径比赛（娱乐） | track and field competitions (entertainment) |  |
+| 383 | 录像服务 | video recording services |  |
+| 384 | 体育解说服务 | sports commentary services | 410265 |
+| 385 | 掌上型电子词典出租 | rental of hand-held electronic dictionaries | 410268 |
+| 386 | 袖珍电子翻译器出租 | rental of electronic pocket translators | 410269 |
+| 387 | 为娱乐目的提供情绪发泄屋 | providing smash rooms for entertainment purposes | 410264 |
+| 388 | 体育活动器械出租 | rental of machines for physical exercises | 410266 |
+| 389 | 桨式冲浪板出租 | rental of paddleboards | 410270 |
+| 390 | 无人机灯光秀表演 | presentation of drone light shows | 410271 |
+| 391 | 无人机灯光秀娱乐 | drone light show entertainment |  |
+| 392 | 提供音乐排练专用设施 | provision of dedicated facilities for music rehearsals |  |
+| 393 | 通过流媒体传输服务提供不可下载的电影 | provision of non-downloadable movies via streaming media services |  |
+| 394 | 舞蹈比赛 | dance competition |  |
+| 395 | 便携式电子翻译器出租 | rental of portable electronic translators |  |
+| 396 | 手持式电子词典出租 | rental of handheld electronic dictionaries |  |
+| 397 | 中国皮影戏表演 | Chinese shadow puppetry performance |  |
+| 398 | 板式网球场出租 | rental of padel courts |  |
+| 399 | 便携式舞台出租 | portable stage rental |  |
+| 400 | 摄影导览服务 | guided photography tours |  |
+| 401 | 提供板球场地设施 | provision of cricket field facilities |  |
+| 402 | 马术训练 | equestrian training |  |
+| 403 | 办理演出和其他娱乐活动门票预订 | booking tickets for performances and other entertainment events |  |
+| 404 | 冲浪板出租 | surfboard rental |  |
+| 405 | 戏剧制作（娱乐） | theatrical production (entertainment) |  |
+| 406 | 乒乓球训练 | table tennis training |  |
+| 407 | 跳水训练 | diving training |  |
+| 408 | 京剧表演 | Peking opera performances |  |
+| 409 | 把杆健身训练 | barre fitness training |  |
+| 410 | 风帆冲浪板出租 | windsurfing board rental |  |
+| 411 | 为他人提供文学创作 | writing literary works for others |  |
+| 412 | 马戏团表演 | circus performances |  |
+| 413 | 录音棚服务 | recording studio services | 410063 |
+| 414 | 电视节目的发行服务 | TV program distribution services |  |
+| 415 | 正片出租 | rental of positive film prints |  |
+| 416 | 电视节目制作 | TV program production |  |
+| 417 | 录像带编辑 | videotape editing |  |
+| 418 | 视频设备出租 | video equipment rental |  |
+| 419 | 羽毛球场出租 | badminton court rental |  |
+| 420 | 配字幕 | subtitling services |  |
+| 421 | 录像带录制 | videotaping | 410106 |
+| 422 | 舞台布景出租 | rental of stage scenery | 410032 |
+| 423 | 游戏厅 | arcade game halls |  |
+| 424 | 通过网站提供娱乐信息 | providing entertainment information through websites |  |
+| 425 | 游戏器具出租 | games equipment rental | 410198 |
+| 426 | 乐器出租 | rental of musical instruments |  |
+| 427 | 画肖像画 | portrait painting | 410274 |
+| 428 | 非广告用多媒体内容的创作 | creation of multimedia content for non-advertising purposes | 410275 |
+| 429 | 提供在线不可下载的播客 | providing online non-downloadable podcasts | 410277 |
+| 430 | 文学作品撰写 | writing of literary works | 410184 |
+| 431 | 通过流媒体平台提供的娱乐服务 | entertainment services provided via streaming platforms | 410278 |
 
 ### 4106 — 驯兽
 
@@ -837,4 +836,4 @@ Education; providing of training; entertainment; sporting and cultural activitie
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 1 January 2027. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

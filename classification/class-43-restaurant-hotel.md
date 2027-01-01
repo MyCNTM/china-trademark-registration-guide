@@ -2,7 +2,7 @@
 
 [← Class 42](class-42-computer-software.md) · [All 45 classes](README.md) · [Class 44 →](class-44-medical-beauty-agricultural.md) · [Search in Class 43](search.md?class=43)
 
-> **Nice Classification, Class 43** — 6 similar groups (类似群) and **243 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 43** — 6 similar groups (类似群) and **244 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
@@ -27,7 +27,7 @@ Services for providing food and drink; temporary accommodation.
 | 4303 | 养老院 | 1 |
 | 4304 | 托儿服务 | 3 |
 | 4305 | 为动物提供食宿 | 10 |
-| 4306 | 单一服务 | 68 |
+| 4306 | 单一服务 | 69 |
 
 ## Goods and services (中英对照)
 
@@ -315,6 +315,7 @@ Services for providing food and drink; temporary accommodation.
 | 66 | 家用厨房洗涤槽的出租 | rental of household kitchen sinks |  |
 | 67 | 可重复使用的外卖食品和饮料容器的出租 | rental of reusable takeaway food and beverage containers | 430218 |
 | 68 | 调制饮料用的人工智能人形机器人的出租 | rental of AI-powered humanoid robots for preparing beverages | 430220 |
+| 69 | 庭院伞的出租 | rental of patio umbrellas | 430219 |
 
 ---
 
@@ -322,4 +323,4 @@ Services for providing food and drink; temporary accommodation.
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 1 January 2027. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

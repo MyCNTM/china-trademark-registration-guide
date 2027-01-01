@@ -31,7 +31,7 @@ SITE = "https://china-trademark.net"
 
 QUOTE = "https://portal.mycntm.com/support?intent=quote&service=registration"
 ENQUIRY = "https://portal.mycntm.com/enquiry"
-REVIEWED = "30 December 2026"
+REVIEWED = "1 January 2027"
 
 STOPWORDS = {"and", "or", "of", "for", "the", "to", "by", "in", "with", "not", "other", "than"}
 DROP_PREFIX = {"preparations", "services", "products", "apparatus", "machines"}

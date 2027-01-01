@@ -2,7 +2,7 @@
 
 [← Class 08](class-08-hand-tools.md) · [All 45 classes](README.md) · [Class 10 →](class-10-medical.md) · [Search in Class 09](search.md?class=09)
 
-> **Nice Classification, Class 09** — 22 similar groups (类似群) and **3,061 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
+> **Nice Classification, Class 09** — 22 similar groups (类似群) and **3,059 goods/services items**, Chinese wording with English reference translations. Confirm current acceptance before filing. Part of the [45-class bilingual classification dataset](README.md) from [china-trademark.net](https://china-trademark.net/).
 
 | 中文名称 | English heading |
 |---|---|
@@ -10,7 +10,7 @@
 
 **Class heading (中文)**
 
-科学、航海、测量、摄影、电影、光学、衡具、量具、信号、检验（监督）、救护（营救）和教学用装置及仪器；处理、开关、传送、积累、调节或控制电的装置和仪器；录制、传送、重放声音或影像的装置；磁性数据载体，录音盘；光盘，DVD盘和其他数字存储媒介；投币启动装置的机械结构；收银机，计算机器，数据处理装置，计算机；计算机软件；灭火设备。
+科学、航海、测量、摄影、电影、光学、衡具、量具、信号、检验（监督）、救护（营救）和教学用装置及仪器；处理、开关、传送、积累、调节或控制电的装置和仪器；录制、传送、重放声音或影像的装置；磁性数据载体，录音盘；光盘，DVD盘和其他数字存储媒介；投币启动装置的机械结构；收银机，计算机器，数据处理装置，计算机；计算机软件；潜水用鼻夹，潜水手套；灭火设备。
 
 **Class heading (English)**
 
@@ -22,7 +22,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 
 | 群组 | 类似群名称 | 商品项数 |
 |---|---|---|
-| 0901 | 电子计算机及其外部设备 | 608 |
+| 0901 | 电子计算机及其外部设备 | 607 |
 | 0902 | 记录、记数检测器 | 71 |
 | 0903 | 其他办公用机械（不包括打字机、誉写机、油印机） | 33 |
 | 0904 | 衡器 | 29 |
@@ -42,7 +42,7 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 0919 | 安全救护器具 | 148 |
 | 0920 | 警报装置，电铃 | 43 |
 | 0922 | 电池，充电器 | 101 |
-| 0923 | 电影片，已曝光材料 | 12 |
+| 0923 | 电影片，已曝光材料 | 11 |
 | 0924 | 其他 | 20 |
 
 ## Goods and services (中英对照)
@@ -443,224 +443,223 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 388 | 虚拟现实游戏用计算机软件 | computer software for virtual reality games |  |
 | 389 | 可下载的益智游戏软件 | downloadable puzzle game software |  |
 | 390 | 活页式CD包 | loose-leaf CD binders |  |
-| 391 | 计算机器 | calculating machines |  |
-| 392 | 袖珍电子计算器 | pocket-sized electronic calculator |  |
-| 393 | 可通过电子传输下载的打印字体 | printing fonts downloadable by electronic transmission |  |
-| 394 | 计算机监视器 | computer monitors |  |
-| 395 | 用于电视,计算机以及其他电子和虚拟游戏的软件 | software for television, computer and other electronic and virtual games |  |
-| 396 | 电脑专用包 | computer bags |  |
-| 397 | 计算机并行端口 | computer parallel ports |  |
-| 398 | 计算机软件（已录制） | computer software, recorded | 090591 |
-| 399 | 虚拟空间游戏软件 | virtual space game software |  |
-| 400 | 数据库管理用计算机软件 | computer database management software |  |
-| 401 | 内存模块 | memory modules |  |
-| 402 | 电脑打印机 | computer printers |  |
-| 403 | 闪存卡适配器 | flash card adapters |  |
-| 404 | 菊轮打印机 | daisy wheel printer |  |
-| 405 | 已录制的或可下载的数据集 | data sets, recorded or downloadable | 090847 |
-| 406 | 非医用触觉反馈服 | haptic suits, other than for medical purposes | 090860 |
-| 407 | LCD显示器 | LCD displays |  |
-| 408 | 互联网服务器 | Internet servers |  |
-| 409 | DVD光驱 | DVD drives |  |
-| 410 | 大屏幕液晶显示器 | large-screen LCD displays |  |
-| 411 | 连接器（数据处理设备） | couplers [data processing equipment] | 090594 |
-| 412 | 液晶显示器用保护膜 | LCD display protective films |  |
-| 413 | 光盘盒 | optical disc cases |  |
-| 414 | 磁编码礼品卡 | magnetically encoded gift cards |  |
-| 415 | 模拟数字转换器 | analog-to-digital converters |  |
-| 416 | 掌上型电子词典 | handheld electronic dictionaries |  |
-| 417 | 音频和视频设备操作控制用计算机软件 | computer software for controlling audio and video devices |  |
-| 418 | 空白集成电路卡（空白智能卡） | blank integrated circuit cards (blank smart cards) |  |
-| 419 | 触屏设备用电容式手指套 | capacitive finger sleeves for touchscreen devices | 090939 |
-| 420 | 提供对虚拟机械进行在线访问的计算机软件 | computer software for providing online access to virtual machines |  |
-| 421 | 复印机用未填充的墨盒 | unfilled ink cartridges for copiers |  |
-| 422 | 激光彩色文件打印机 | colour laser document printers |  |
-| 423 | 安全数字（SD）卡读卡器 | SD card readers |  |
-| 424 | 计算机硬件 | computer hardware | 090732 |
-| 425 | 可编程逻辑控制器 | programmable logic controller |  |
-| 426 | 电子出版物（可下载） | electronic publications, downloadable | 090657 |
-| 427 | 可下载的公路交通图 | downloadable road traffic map |  |
-| 428 | 模拟对话用聊天机器人软件 | chatbot software for simulating conversations |  |
-| 429 | 电脑棒 | stick PCs |  |
-| 430 | 虚拟键盘驱动软件(已录制) | virtual keyboard driver software (recorded) |  |
-| 431 | 数字模拟转换器 | digital-to-analog converters |  |
-| 432 | 可下载的海报 | downloadable posters |  |
-| 433 | 家庭网络系统用服务器 | servers for home network systems |  |
-| 434 | 用于建立和维护防火墙的虚拟私人网络计算机硬件 | virtual private network hardware for establishing and maintaining firewalls |  |
-| 435 | 磁性身份识别卡 | identity cards, magnetic | 090529 |
-| 436 | 电子记事本 | electronic notepads |  |
-| 437 | 电子加密装置 | electronic encryption devices |  |
-| 438 | 计算机服务器 | computer servers |  |
-| 439 | 计算机键盘 | computer keyboards | 090537 |
-| 440 | 虚拟现实电脑游戏软件 | virtual reality computer game software |  |
-| 441 | 笔记本电脑专用支架 | stands adapted for laptops | 090831 |
-| 442 | 用于创建虚拟私人网络的计算机软件 | computer software for creating virtual private networks |  |
-| 443 | 可下载的疫苗接种记录表 | downloadable vaccination record forms |  |
-| 444 | 可下载的连环漫画 | downloadable comic strips |  |
-| 445 | 计算机用无线鼠标 | wireless mice for computers |  |
-| 446 | 条形码扫描器 | barcode scanners |  |
-| 447 | 头戴式显示器 | head-mounted displays | 090883 |
-| 448 | 平板电脑外壳 | tablet PC cases |  |
-| 449 | CD刻录机 | CD burners |  |
-| 450 | 磁盘盒 | disk cases |  |
-| 451 | DVD驱动器 | DVD drives |  |
-| 452 | 喷墨打印机 | inkjet printers |  |
-| 453 | 鼠标（计算机外围设备） | mouse (computer peripheral device) |  |
-| 454 | 动态随机存取存储器 | dynamic random access memory |  |
-| 455 | 内存扩展模块 | memory expansion module |  |
-| 456 | 用于建立和管理一个可以通过多种实体服务器、虚拟化平台及其他云服务器来部署和管理应用程序的作为基础设施服务的混合云服务器的计算机软件 | computer software for establishing and managing hybrid cloud servers as an infrastructure service for deploying and managing applications across multiple physical servers, virtualisation platforms and other cloud servers |  |
-| 457 | 虚拟专用网络操作软件 | virtual private network (VPN) operating software |  |
-| 458 | 计算机游戏程序 | computer game programs |  |
-| 459 | 汽车导航用计算机 | computer for car navigation |  |
-| 460 | 台式电脑 | desktop computer |  |
-| 461 | 提供虚拟用户/设备接口设备的计算机操作程序(已录制) | recorded computer operating programs for providing virtual user/device interfaces |  |
-| 462 | 空白USB闪存驱动器 | blank USB flash drive |  |
-| 463 | 计算机无线外围设备 | wireless computer peripherals |  |
-| 464 | 光学字符识别器 | optical character readers | 090615 |
-| 465 | 计算机用接口 | interfaces for computers | 090603 |
-| 466 | 电子存储器 | electronic memory |  |
-| 467 | 电脑程序 | computer program |  |
-| 468 | 可下载的计算机程序 | computer programs, downloadable | 090658 |
-| 469 | 便携式计算机 | portable computers | 090707 |
-| 470 | 集成电路卡 | integrated circuit cards [smart cards] | 090640 |
-| 471 | 可从互联网下载的数字音乐 | digital music downloadable from the Internet |  |
-| 472 | 虚拟现实游戏软件 | virtual reality game software |  |
-| 473 | 计算机输入装置 | computer input device |  |
-| 474 | 三维立体扫描仪 | 3D scanners |  |
-| 475 | 可下载的平面设计模板 | downloadable graphic design templates |  |
-| 476 | 计算机硬件用装配支架 | mounting brackets for computer hardware |  |
-| 477 | 软盘盒 | floppy disk case | C090004 |
-| 478 | 可下载的音乐文件 | downloadable music files | 090695 |
-| 479 | 手持式扫描仪 | handheld scanners |  |
-| 480 | 用于在虚拟游戏环境中提供实时数据的计算机软件 | computer software for providing real-time data in virtual gaming environments |  |
-| 481 | 计算器袋（套） | calculator case | C090001 |
-| 482 | 电话铃音（可下载） | downloadable phone ringtones | C090127 |
-| 483 | 硬盘驱动器 | hard disk drives |  |
-| 484 | 视频游戏卡 | video game cards | 090651 |
-| 485 | 可编程控制器 | programmable controllers |  |
-| 486 | 虚拟现实系统用计算机软件(已录制) | computer software for virtual reality systems (recorded) |  |
-| 487 | 光学读取器 | optical readers |  |
-| 488 | 通信计算机 | communications computers |  |
-| 489 | 射频识别阅读器 | radio frequency identification readers |  |
-| 490 | 计算机接口板 | computer interface boards |  |
-| 491 | 视频游戏程序 | video game programs |  |
-| 492 | 电子日记本 | electronic diaries |  |
-| 493 | 计算机操纵杆 | computer joysticks |  |
-| 494 | 平板电脑用屏幕保护膜 | screen protectors for tablets |  |
-| 495 | 虚拟现实游戏的计算机软件(已录制) | computer software for virtual reality games (recorded) |  |
-| 496 | 电信用计算机硬件 | telecommunications computer hardware |  |
-| 497 | 平板电脑用套 | covers for tablet computers | 090762 |
-| 498 | 网络访问服务器硬件 | network access server hardware |  |
-| 499 | 液晶监视器专用屏幕保护膜 | LCD monitor-specific screen protectors |  |
-| 500 | 笔记本电脑专用表面保护膜 | surface protectors for laptops |  |
-| 501 | 用于机器自动化控制的虚拟软件程序 | virtual software programs for machine automation control |  |
-| 502 | 磁盘驱动器 | disk drives |  |
-| 503 | 可下载的计算机应用软件 | computer software applications, downloadable | 090717 |
-| 504 | 计算机存储装置 | computer memory devices | 090342 |
-| 505 | 用于建立和链接虚拟计算机基础结构和网络以及存储空间的计算机软件 | computer software for establishing and linking virtual computer infrastructures and networks, as well as storage spaces |  |
-| 506 | 用户可编程的未配置的拟人机器人 | user-programmable humanoid robots, not configured | 090917 |
-| 507 | 计算机程序（可下载软件） | computer programs (downloadable software) |  |
-| 508 | 已编码磁卡 | encoded magnetic cards | 090599 |
-| 509 | 上网本电脑 | netbooks |  |
-| 510 | 计算机网络硬件 | computer network hardware |  |
-| 511 | 可下载的地图 | downloadable maps |  |
-| 512 | 用于虚拟现实游戏的计算机软件(已录制) | computer software for virtual reality games (recorded) |  |
-| 513 | 可下载的影像文件 | downloadable image files | 090696 |
-| 514 | 便携式计算器套 | portable calculator cases |  |
-| 515 | 射频识别标签 | radio frequency identification tags |  |
-| 516 | 计算机白板 | computer whiteboards |  |
-| 517 | 可下载的电子地图 | downloadable electronic maps |  |
-| 518 | 磁条读取器 | magnetic stripe readers |  |
-| 519 | 计算机用打印机 | computer printers |  |
-| 520 | 用于操作和管理虚拟化计算机环境的可移动的介质载体存储计算机软件 | computer software recorded on removable media for operating and managing virtualised computer environments |  |
-| 521 | 虚拟化计算机软件 | virtualization computer software |  |
-| 522 | 计算机游戏卡 | computer game cards |  |
-| 523 | 计算机用光盘驱动器 | optical disc drives for computers | C090136 |
-| 524 | 已录制的计算机程序（程序） | recorded computer programs |  |
-| 525 | 虚拟专用网络（虚拟专用网络）的操作软件 | virtual private network (VPN) operating software |  |
-| 526 | 液晶监视器 | LCD monitors |  |
-| 527 | 数字化视频光盘机的只读存储器解码的虚拟现实游戏软件(已录制) | recorded virtual reality game software for decoding DVD-ROMs |  |
-| 528 | 有关有形和虚拟空间、电子网络以及电子数据文档的进入控制软件 | software for controlling access to physical and virtual spaces, electronic networks, and electronic data documents |  |
-| 529 | 虚拟现实软件(已录制) | virtual reality software (recorded) |  |
-| 530 | 提供虚拟机和虚拟机映像数据库的计算机软件 | computer software for providing virtual machines and virtual machine image databases |  |
-| 531 | 指纹成像仪 | fingerprint imagers |  |
-| 532 | 软盘 | floppy disks | 090534 |
-| 533 | 用于建立、促进及管理远距电脑、区域网络、虚拟私人网络、广域网络及全球电脑网络安全远距存取及通信的计算机硬件 | computer hardware for establishing, facilitating and managing secure remote access to and communications with remote computers, local area networks, virtual private networks, wide area networks and global computer networks |  |
-| 534 | IC卡 | IC cards |  |
-| 535 | 已编码的身份识别卡 | encoded identification cards |  |
-| 536 | 可下载的手机铃音 | downloadable ring tones for mobile telephones | 090694 |
-| 537 | 虚拟专用网操作软件(已录制) | virtual private network operating software (recorded) |  |
-| 538 | 便携式电脑专用表面保护膜 | special protective films for portable computers |  |
-| 539 | 水下用计算机 | underwater computers |  |
-| 540 | 闪存卡读卡器 | flash memory card readers |  |
-| 541 | 与计算机连用的存储器 | memory for use with computers |  |
-| 542 | 用于远程检索计算机和计算机网络内容的计算机程序 | computer programs for remotely retrieving content from computers and computer networks |  |
-| 543 | 数字化输入输出扫描仪 | digital input-output scanners |  |
-| 544 | 数据处理设备 | data processing apparatus | 090306 |
-| 545 | 固态硬盘 | solid-state drives |  |
-| 546 | 空白磁性数据载体 | blank magnetic data carriers |  |
-| 547 | 模数转换器 | analog-to-digital converters |  |
-| 548 | 芯片卡 | chip cards |  |
-| 549 | 可通过全球计算机网络和无线设备下载的计算机游戏软件 | computer game software downloadable via global computer networks and wireless devices |  |
-| 550 | 用于提供多种用户对在线三维虚拟环境访问的软件 | software for providing multiple users with access to online three-dimensional virtual environments |  |
-| 551 | 数码照片打印机 | digital photo printers |  |
-| 552 | 已录制的计算机游戏程序 | recorded computer game programs |  |
-| 553 | 个人数字助理（PDA） | personal digital assistants [PDAs] | 090790 |
-| 554 | 内存扩展卡 | memory expansion cards |  |
-| 555 | 用于体验学习、商业、管理以及领导能力训练的虚拟现实的游戏软件 | virtual reality gaming software for experiential learning, business, management, and leadership training |  |
-| 556 | 空白光盘 | blank optical discs |  |
-| 557 | 照片打印机 | photo printers |  |
-| 558 | 提供在三维虚拟环境中对多重对象的描述以便利数字内容导航的计算机软件(录制好的计算机程序) | computer software (recorded) for providing descriptions of multiple objects in three-dimensional virtual environments to facilitate digital content navigation |  |
-| 559 | 编码和解码装置 | encoding and decoding devices |  |
-| 560 | 虚拟现实系统用计算机硬件 | computer hardware for virtual reality systems |  |
-| 561 | 用于建立虚拟专用网络的计算机软件 | computer software for establishing virtual private networks |  |
-| 562 | 计算机用曲面监视器 | curved monitors for computers |  |
-| 563 | 用于虚拟现实游戏的计算机软件 | computer software for virtual reality games |  |
-| 564 | 收据打印机 | receipt printer |  |
-| 565 | 电视电脑一体机 | all-in-one TV and computer device |  |
-| 566 | 机器视觉深度学习软件 | deep learning software for machine vision |  |
-| 567 | 光学阅读机 | optical reader |  |
-| 568 | 动态随机存取存储器（DRAM） | dynamic random access memory (DRAM) |  |
-| 569 | 人工智能眼镜 | AI-powered glasses |  |
-| 570 | 超导量子计算原型机 | superconducting quantum computing prototypes |  |
-| 571 | 可下载的电子游戏程序 | downloadable electronic game programs |  |
-| 572 | 计算机外围设备 | computer peripheral devices | 090590 |
-| 573 | 用于通过全球卫星系统对虚拟环境中对二维和三维的移动物体进行实时综合处理的计算机软件 | computer software for real-time comprehensive processing of two- and three-dimensional moving objects in virtual environments via global satellite systems |  |
-| 574 | 可下载的打印字体 | downloadable print fonts |  |
-| 575 | 可刻录的空白DVD盘 | blank recordable DVDs |  |
-| 576 | 通讯设备用虚拟现实电子游戏软件 | virtual reality electronic game software for communication devices |  |
-| 577 | 便携式打印机 | portable printers |  |
-| 578 | 中央处理器用散热器 | heat sinks for central processing units |  |
-| 579 | 计算机屏保软件 | computer screensaver software |  |
-| 580 | 无线内容传送用计算机软件 | computer software for wireless content transmission |  |
-| 581 | 加法器 | adding machines | 090019 |
-| 582 | 可下载的视频文件 | downloadable video files | 090950 |
-| 583 | 便携式计算机用套 | sleeves for laptops | 090710 |
-| 584 | 编辑图像、声音和视频用计算机程序 | computer programs for editing images, sounds, and videos |  |
-| 585 | 计算机的备份驱动器 | backup drives for computers |  |
-| 586 | 空白CD盘 | blank CDs |  |
-| 587 | 空白计算机光盘 | blank computer optical discs |  |
-| 588 | 虚拟现实模拟器用软件 | software for virtual reality simulators |  |
-| 589 | 空白磁盘 | blank magnetic disks |  |
-| 590 | 用于计算机网络虚拟基础结构管理的计算机软件,即对配置性能的变化,配置的变化,重要事件以及性能数据进行检验,分析以及报告的软件 | computer software for managing virtual computer network infrastructures, namely software for testing, analyzing, and reporting on changes in configuration performance, configuration changes, important events, and performance data |  |
-| 591 | 用于开发虚拟个人网络的计算机软件 | computer software for developing virtual personal networks |  |
-| 592 | 数据压缩软件 | data compression software |  |
-| 593 | 已录制的计算机操作程序 | computer operating programs, recorded | 090589 |
-| 594 | 文件管理用计算机软件 | file management computer software |  |
-| 595 | USB读卡器 | USB card readers |  |
-| 596 | 半导体存储单元 | semiconductor storage units |  |
-| 597 | 用于电子商务和电子贸易,对电子商务系统进行管理和开发,并能创建及支持虚拟企业的软件(已录制) | software for e-commerce and e-trade, managing and developing e-commerce systems, and creating and supporting virtual enterprises (recorded) |  |
-| 598 | 可从全球计算机网络下载的计算机游戏软件 | computer game software downloadable from global computer networks |  |
-| 599 | 图形加速器 | graphics accelerators |  |
-| 600 | 提供虚拟化技术的计算机软件(已录制) | computer software for providing virtualization technology (recorded) |  |
-| 601 | 加密用计算机软件 | encryption software |  |
-| 602 | 可下载的视频游戏软件 | downloadable video game software |  |
-| 603 | 用户认证用硬件形式安全令牌 | hardware security tokens for user authentication | 090755 |
-| 604 | 光栅图像处理器 | raster image processors |  |
-| 605 | 电子个人记事本 | electronic personal notebooks |  |
-| 606 | 电子计算器 | electronic calculators |  |
-| 607 | 平板电脑 | tablet computers | 090724 |
-| 608 | 可下载的播客文件 | downloadable podcast files | 090966 |
+| 391 | 袖珍电子计算器 | pocket-sized electronic calculator |  |
+| 392 | 可通过电子传输下载的打印字体 | printing fonts downloadable by electronic transmission |  |
+| 393 | 计算机监视器 | computer monitors |  |
+| 394 | 用于电视,计算机以及其他电子和虚拟游戏的软件 | software for television, computer and other electronic and virtual games |  |
+| 395 | 电脑专用包 | computer bags |  |
+| 396 | 计算机并行端口 | computer parallel ports |  |
+| 397 | 计算机软件（已录制） | computer software, recorded | 090591 |
+| 398 | 虚拟空间游戏软件 | virtual space game software |  |
+| 399 | 数据库管理用计算机软件 | computer database management software |  |
+| 400 | 内存模块 | memory modules |  |
+| 401 | 电脑打印机 | computer printers |  |
+| 402 | 闪存卡适配器 | flash card adapters |  |
+| 403 | 菊轮打印机 | daisy wheel printer |  |
+| 404 | 已录制的或可下载的数据集 | data sets, recorded or downloadable | 090847 |
+| 405 | 非医用触觉反馈服 | haptic suits, other than for medical purposes | 090860 |
+| 406 | LCD显示器 | LCD displays |  |
+| 407 | 互联网服务器 | Internet servers |  |
+| 408 | DVD光驱 | DVD drives |  |
+| 409 | 大屏幕液晶显示器 | large-screen LCD displays |  |
+| 410 | 连接器（数据处理设备） | couplers [data processing equipment] | 090594 |
+| 411 | 液晶显示器用保护膜 | LCD display protective films |  |
+| 412 | 光盘盒 | optical disc cases |  |
+| 413 | 磁编码礼品卡 | magnetically encoded gift cards |  |
+| 414 | 模拟数字转换器 | analog-to-digital converters |  |
+| 415 | 掌上型电子词典 | handheld electronic dictionaries |  |
+| 416 | 音频和视频设备操作控制用计算机软件 | computer software for controlling audio and video devices |  |
+| 417 | 空白集成电路卡（空白智能卡） | blank integrated circuit cards (blank smart cards) |  |
+| 418 | 触屏设备用电容式手指套 | capacitive finger sleeves for touchscreen devices | 090939 |
+| 419 | 提供对虚拟机械进行在线访问的计算机软件 | computer software for providing online access to virtual machines |  |
+| 420 | 复印机用未填充的墨盒 | unfilled ink cartridges for copiers |  |
+| 421 | 激光彩色文件打印机 | colour laser document printers |  |
+| 422 | 安全数字（SD）卡读卡器 | SD card readers |  |
+| 423 | 计算机硬件 | computer hardware | 090732 |
+| 424 | 可编程逻辑控制器 | programmable logic controller |  |
+| 425 | 电子出版物（可下载） | electronic publications, downloadable | 090657 |
+| 426 | 可下载的公路交通图 | downloadable road traffic map |  |
+| 427 | 模拟对话用聊天机器人软件 | chatbot software for simulating conversations |  |
+| 428 | 电脑棒 | stick PCs |  |
+| 429 | 虚拟键盘驱动软件(已录制) | virtual keyboard driver software (recorded) |  |
+| 430 | 数字模拟转换器 | digital-to-analog converters |  |
+| 431 | 可下载的海报 | downloadable posters |  |
+| 432 | 家庭网络系统用服务器 | servers for home network systems |  |
+| 433 | 用于建立和维护防火墙的虚拟私人网络计算机硬件 | virtual private network hardware for establishing and maintaining firewalls |  |
+| 434 | 磁性身份识别卡 | identity cards, magnetic | 090529 |
+| 435 | 电子记事本 | electronic notepads |  |
+| 436 | 电子加密装置 | electronic encryption devices |  |
+| 437 | 计算机服务器 | computer servers |  |
+| 438 | 计算机键盘 | computer keyboards | 090537 |
+| 439 | 虚拟现实电脑游戏软件 | virtual reality computer game software |  |
+| 440 | 笔记本电脑专用支架 | stands adapted for laptops | 090831 |
+| 441 | 用于创建虚拟私人网络的计算机软件 | computer software for creating virtual private networks |  |
+| 442 | 可下载的疫苗接种记录表 | downloadable vaccination record forms |  |
+| 443 | 可下载的连环漫画 | downloadable comic strips |  |
+| 444 | 计算机用无线鼠标 | wireless mice for computers |  |
+| 445 | 条形码扫描器 | barcode scanners |  |
+| 446 | 头戴式显示器 | head-mounted displays | 090883 |
+| 447 | 平板电脑外壳 | tablet PC cases |  |
+| 448 | CD刻录机 | CD burners |  |
+| 449 | 磁盘盒 | disk cases |  |
+| 450 | DVD驱动器 | DVD drives |  |
+| 451 | 喷墨打印机 | inkjet printers |  |
+| 452 | 鼠标（计算机外围设备） | mouse (computer peripheral device) |  |
+| 453 | 动态随机存取存储器 | dynamic random access memory |  |
+| 454 | 内存扩展模块 | memory expansion module |  |
+| 455 | 用于建立和管理一个可以通过多种实体服务器、虚拟化平台及其他云服务器来部署和管理应用程序的作为基础设施服务的混合云服务器的计算机软件 | computer software for establishing and managing hybrid cloud servers as an infrastructure service for deploying and managing applications across multiple physical servers, virtualisation platforms and other cloud servers |  |
+| 456 | 虚拟专用网络操作软件 | virtual private network (VPN) operating software |  |
+| 457 | 计算机游戏程序 | computer game programs |  |
+| 458 | 汽车导航用计算机 | computer for car navigation |  |
+| 459 | 台式电脑 | desktop computer |  |
+| 460 | 提供虚拟用户/设备接口设备的计算机操作程序(已录制) | recorded computer operating programs for providing virtual user/device interfaces |  |
+| 461 | 空白USB闪存驱动器 | blank USB flash drive |  |
+| 462 | 计算机无线外围设备 | wireless computer peripherals |  |
+| 463 | 光学字符识别器 | optical character readers | 090615 |
+| 464 | 计算机用接口 | interfaces for computers | 090603 |
+| 465 | 电子存储器 | electronic memory |  |
+| 466 | 电脑程序 | computer program |  |
+| 467 | 可下载的计算机程序 | computer programs, downloadable | 090658 |
+| 468 | 便携式计算机 | portable computers | 090707 |
+| 469 | 集成电路卡 | integrated circuit cards [smart cards] | 090640 |
+| 470 | 可从互联网下载的数字音乐 | digital music downloadable from the Internet |  |
+| 471 | 虚拟现实游戏软件 | virtual reality game software |  |
+| 472 | 计算机输入装置 | computer input device |  |
+| 473 | 三维立体扫描仪 | 3D scanners |  |
+| 474 | 可下载的平面设计模板 | downloadable graphic design templates |  |
+| 475 | 计算机硬件用装配支架 | mounting brackets for computer hardware |  |
+| 476 | 软盘盒 | floppy disk case | C090004 |
+| 477 | 可下载的音乐文件 | downloadable music files | 090695 |
+| 478 | 手持式扫描仪 | handheld scanners |  |
+| 479 | 用于在虚拟游戏环境中提供实时数据的计算机软件 | computer software for providing real-time data in virtual gaming environments |  |
+| 480 | 计算器袋（套） | calculator case | C090001 |
+| 481 | 电话铃音（可下载） | downloadable phone ringtones | C090127 |
+| 482 | 硬盘驱动器 | hard disk drives |  |
+| 483 | 视频游戏卡 | video game cards | 090651 |
+| 484 | 可编程控制器 | programmable controllers |  |
+| 485 | 虚拟现实系统用计算机软件(已录制) | computer software for virtual reality systems (recorded) |  |
+| 486 | 光学读取器 | optical readers |  |
+| 487 | 通信计算机 | communications computers |  |
+| 488 | 射频识别阅读器 | radio frequency identification readers |  |
+| 489 | 计算机接口板 | computer interface boards |  |
+| 490 | 视频游戏程序 | video game programs |  |
+| 491 | 电子日记本 | electronic diaries |  |
+| 492 | 计算机操纵杆 | computer joysticks |  |
+| 493 | 平板电脑用屏幕保护膜 | screen protectors for tablets |  |
+| 494 | 虚拟现实游戏的计算机软件(已录制) | computer software for virtual reality games (recorded) |  |
+| 495 | 电信用计算机硬件 | telecommunications computer hardware |  |
+| 496 | 平板电脑用套 | covers for tablet computers | 090762 |
+| 497 | 网络访问服务器硬件 | network access server hardware |  |
+| 498 | 液晶监视器专用屏幕保护膜 | LCD monitor-specific screen protectors |  |
+| 499 | 笔记本电脑专用表面保护膜 | surface protectors for laptops |  |
+| 500 | 用于机器自动化控制的虚拟软件程序 | virtual software programs for machine automation control |  |
+| 501 | 磁盘驱动器 | disk drives |  |
+| 502 | 可下载的计算机应用软件 | computer software applications, downloadable | 090717 |
+| 503 | 计算机存储装置 | computer memory devices | 090342 |
+| 504 | 用于建立和链接虚拟计算机基础结构和网络以及存储空间的计算机软件 | computer software for establishing and linking virtual computer infrastructures and networks, as well as storage spaces |  |
+| 505 | 用户可编程的未配置的拟人机器人 | user-programmable humanoid robots, not configured | 090917 |
+| 506 | 计算机程序（可下载软件） | computer programs (downloadable software) |  |
+| 507 | 已编码磁卡 | encoded magnetic cards | 090599 |
+| 508 | 上网本电脑 | netbooks |  |
+| 509 | 计算机网络硬件 | computer network hardware |  |
+| 510 | 可下载的地图 | downloadable maps |  |
+| 511 | 用于虚拟现实游戏的计算机软件(已录制) | computer software for virtual reality games (recorded) |  |
+| 512 | 可下载的影像文件 | downloadable image files | 090696 |
+| 513 | 便携式计算器套 | portable calculator cases |  |
+| 514 | 射频识别标签 | radio frequency identification tags |  |
+| 515 | 计算机白板 | computer whiteboards |  |
+| 516 | 可下载的电子地图 | downloadable electronic maps |  |
+| 517 | 磁条读取器 | magnetic stripe readers |  |
+| 518 | 计算机用打印机 | computer printers |  |
+| 519 | 用于操作和管理虚拟化计算机环境的可移动的介质载体存储计算机软件 | computer software recorded on removable media for operating and managing virtualised computer environments |  |
+| 520 | 虚拟化计算机软件 | virtualization computer software |  |
+| 521 | 计算机游戏卡 | computer game cards |  |
+| 522 | 计算机用光盘驱动器 | optical disc drives for computers | C090136 |
+| 523 | 已录制的计算机程序（程序） | recorded computer programs |  |
+| 524 | 虚拟专用网络（虚拟专用网络）的操作软件 | virtual private network (VPN) operating software |  |
+| 525 | 液晶监视器 | LCD monitors |  |
+| 526 | 数字化视频光盘机的只读存储器解码的虚拟现实游戏软件(已录制) | recorded virtual reality game software for decoding DVD-ROMs |  |
+| 527 | 有关有形和虚拟空间、电子网络以及电子数据文档的进入控制软件 | software for controlling access to physical and virtual spaces, electronic networks, and electronic data documents |  |
+| 528 | 虚拟现实软件(已录制) | virtual reality software (recorded) |  |
+| 529 | 提供虚拟机和虚拟机映像数据库的计算机软件 | computer software for providing virtual machines and virtual machine image databases |  |
+| 530 | 指纹成像仪 | fingerprint imagers |  |
+| 531 | 软盘 | floppy disks | 090534 |
+| 532 | 用于建立、促进及管理远距电脑、区域网络、虚拟私人网络、广域网络及全球电脑网络安全远距存取及通信的计算机硬件 | computer hardware for establishing, facilitating and managing secure remote access to and communications with remote computers, local area networks, virtual private networks, wide area networks and global computer networks |  |
+| 533 | IC卡 | IC cards |  |
+| 534 | 已编码的身份识别卡 | encoded identification cards |  |
+| 535 | 可下载的手机铃音 | downloadable ring tones for mobile telephones | 090694 |
+| 536 | 虚拟专用网操作软件(已录制) | virtual private network operating software (recorded) |  |
+| 537 | 便携式电脑专用表面保护膜 | special protective films for portable computers |  |
+| 538 | 水下用计算机 | underwater computers |  |
+| 539 | 闪存卡读卡器 | flash memory card readers |  |
+| 540 | 与计算机连用的存储器 | memory for use with computers |  |
+| 541 | 用于远程检索计算机和计算机网络内容的计算机程序 | computer programs for remotely retrieving content from computers and computer networks |  |
+| 542 | 数字化输入输出扫描仪 | digital input-output scanners |  |
+| 543 | 数据处理设备 | data processing apparatus | 090306 |
+| 544 | 固态硬盘 | solid-state drives |  |
+| 545 | 空白磁性数据载体 | blank magnetic data carriers |  |
+| 546 | 模数转换器 | analog-to-digital converters |  |
+| 547 | 芯片卡 | chip cards |  |
+| 548 | 可通过全球计算机网络和无线设备下载的计算机游戏软件 | computer game software downloadable via global computer networks and wireless devices |  |
+| 549 | 用于提供多种用户对在线三维虚拟环境访问的软件 | software for providing multiple users with access to online three-dimensional virtual environments |  |
+| 550 | 数码照片打印机 | digital photo printers |  |
+| 551 | 已录制的计算机游戏程序 | recorded computer game programs |  |
+| 552 | 个人数字助理（PDA） | personal digital assistants [PDAs] | 090790 |
+| 553 | 内存扩展卡 | memory expansion cards |  |
+| 554 | 用于体验学习、商业、管理以及领导能力训练的虚拟现实的游戏软件 | virtual reality gaming software for experiential learning, business, management, and leadership training |  |
+| 555 | 空白光盘 | blank optical discs |  |
+| 556 | 照片打印机 | photo printers |  |
+| 557 | 提供在三维虚拟环境中对多重对象的描述以便利数字内容导航的计算机软件(录制好的计算机程序) | computer software (recorded) for providing descriptions of multiple objects in three-dimensional virtual environments to facilitate digital content navigation |  |
+| 558 | 编码和解码装置 | encoding and decoding devices |  |
+| 559 | 虚拟现实系统用计算机硬件 | computer hardware for virtual reality systems |  |
+| 560 | 用于建立虚拟专用网络的计算机软件 | computer software for establishing virtual private networks |  |
+| 561 | 计算机用曲面监视器 | curved monitors for computers |  |
+| 562 | 用于虚拟现实游戏的计算机软件 | computer software for virtual reality games |  |
+| 563 | 收据打印机 | receipt printer |  |
+| 564 | 电视电脑一体机 | all-in-one TV and computer device |  |
+| 565 | 机器视觉深度学习软件 | deep learning software for machine vision |  |
+| 566 | 光学阅读机 | optical reader |  |
+| 567 | 动态随机存取存储器（DRAM） | dynamic random access memory (DRAM) |  |
+| 568 | 人工智能眼镜 | AI-powered glasses |  |
+| 569 | 超导量子计算原型机 | superconducting quantum computing prototypes |  |
+| 570 | 可下载的电子游戏程序 | downloadable electronic game programs |  |
+| 571 | 计算机外围设备 | computer peripheral devices | 090590 |
+| 572 | 用于通过全球卫星系统对虚拟环境中对二维和三维的移动物体进行实时综合处理的计算机软件 | computer software for real-time comprehensive processing of two- and three-dimensional moving objects in virtual environments via global satellite systems |  |
+| 573 | 可下载的打印字体 | downloadable print fonts |  |
+| 574 | 可刻录的空白DVD盘 | blank recordable DVDs |  |
+| 575 | 通讯设备用虚拟现实电子游戏软件 | virtual reality electronic game software for communication devices |  |
+| 576 | 便携式打印机 | portable printers |  |
+| 577 | 中央处理器用散热器 | heat sinks for central processing units |  |
+| 578 | 计算机屏保软件 | computer screensaver software |  |
+| 579 | 无线内容传送用计算机软件 | computer software for wireless content transmission |  |
+| 580 | 加法器 | adding machines | 090019 |
+| 581 | 可下载的视频文件 | downloadable video files | 090950 |
+| 582 | 便携式计算机用套 | sleeves for laptops | 090710 |
+| 583 | 编辑图像、声音和视频用计算机程序 | computer programs for editing images, sounds, and videos |  |
+| 584 | 计算机的备份驱动器 | backup drives for computers |  |
+| 585 | 空白CD盘 | blank CDs |  |
+| 586 | 空白计算机光盘 | blank computer optical discs |  |
+| 587 | 虚拟现实模拟器用软件 | software for virtual reality simulators |  |
+| 588 | 空白磁盘 | blank magnetic disks |  |
+| 589 | 用于计算机网络虚拟基础结构管理的计算机软件,即对配置性能的变化,配置的变化,重要事件以及性能数据进行检验,分析以及报告的软件 | computer software for managing virtual computer network infrastructures, namely software for testing, analyzing, and reporting on changes in configuration performance, configuration changes, important events, and performance data |  |
+| 590 | 用于开发虚拟个人网络的计算机软件 | computer software for developing virtual personal networks |  |
+| 591 | 数据压缩软件 | data compression software |  |
+| 592 | 已录制的计算机操作程序 | computer operating programs, recorded | 090589 |
+| 593 | 文件管理用计算机软件 | file management computer software |  |
+| 594 | USB读卡器 | USB card readers |  |
+| 595 | 半导体存储单元 | semiconductor storage units |  |
+| 596 | 用于电子商务和电子贸易,对电子商务系统进行管理和开发,并能创建及支持虚拟企业的软件(已录制) | software for e-commerce and e-trade, managing and developing e-commerce systems, and creating and supporting virtual enterprises (recorded) |  |
+| 597 | 可从全球计算机网络下载的计算机游戏软件 | computer game software downloadable from global computer networks |  |
+| 598 | 图形加速器 | graphics accelerators |  |
+| 599 | 提供虚拟化技术的计算机软件(已录制) | computer software for providing virtualization technology (recorded) |  |
+| 600 | 加密用计算机软件 | encryption software |  |
+| 601 | 可下载的视频游戏软件 | downloadable video game software |  |
+| 602 | 用户认证用硬件形式安全令牌 | hardware security tokens for user authentication | 090755 |
+| 603 | 光栅图像处理器 | raster image processors |  |
+| 604 | 电子个人记事本 | electronic personal notebooks |  |
+| 605 | 电子计算器 | electronic calculators |  |
+| 606 | 平板电脑 | tablet computers | 090724 |
+| 607 | 可下载的播客文件 | downloadable podcast files | 090966 |
 
 ### 0902 — 记录、记数检测器
 
@@ -3227,13 +3226,12 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 | 3 | 已曝光的感光微缩胶片 | exposed photosensitive microfilm |  |
 | 4 | 已曝光的幻灯片胶片 | exposed slide film |  |
 | 5 | 非医用X光照片 | X-ray photographs, other than for medical purposes | 090625 |
-| 6 | 动画片 | animated cartoons |  |
-| 7 | 已曝光的X光胶片 | X-ray films, exposed | 090573 |
-| 8 | 已曝光的照相机胶片 | exposed camera film |  |
-| 9 | 幻灯片（照相） | photographic slides | 090185 |
-| 10 | 已曝光的电影胶片 | cinematographic film, exposed | 090550 |
-| 11 | 曝光胶卷 | films, exposed | 090515 |
-| 12 | 胶片动画片 | animated films on film stock | 090176 |
+| 6 | 已曝光的X光胶片 | X-ray films, exposed | 090573 |
+| 7 | 已曝光的照相机胶片 | exposed camera film |  |
+| 8 | 幻灯片（照相） | photographic slides | 090185 |
+| 9 | 已曝光的电影胶片 | cinematographic film, exposed | 090550 |
+| 10 | 曝光胶卷 | films, exposed | 090515 |
+| 11 | 胶片动画片 | animated films on film stock | 090176 |
 
 ### 0924 — 其他
 
@@ -3268,4 +3266,4 @@ Scientific, nautical, surveying, photographic, cinematographic, optical, weighin
 
 [All 45 classes](README.md) · [Class selection guide](../guides/05-nice-classification-guide-china.md) · [Cost and fees](../guides/02-china-trademark-cost-and-official-fees.md) · [Home](https://china-trademark.net/)
 
-*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 30 December 2026. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*
+*NCL(13-2027) · Effective 1 January 2027 · Catalogue updated 1 January 2027. Official classification is published by CNIPA / WIPO; this copy is provided for reference and may lag the latest edition.*

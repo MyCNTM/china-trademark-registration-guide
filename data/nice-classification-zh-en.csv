@@ -6097,6 +6097,7 @@
 07,机械设备,Machinery,0709,食品业用机械及部件,070267,混合机（机器）,mixers [machines],standard
 07,机械设备,Machinery,0709,食品业用机械及部件,C070100,压面机,dough sheeters,china_specific
 07,机械设备,Machinery,0709,食品业用机械及部件,,肉加工机器,meat processing machine,acceptable_name
+07,机械设备,Machinery,0709,食品业用机械及部件,070632,食品用3D打印机,3D printers for food,standard
 07,机械设备,Machinery,0710,酿造、饮料工业用机械,070565,电动榨果汁机,"juice extractors, electric",standard
 07,机械设备,Machinery,0710,酿造、饮料工业用机械,070611,制备饮料用机械臂,robotic arms for preparing beverages,standard
 07,机械设备,Machinery,0710,酿造、饮料工业用机械,070065,瓶子冲洗机,bottle washing machines,standard
@@ -6826,7 +6827,6 @@
 07,机械设备,Machinery,0742,金属切削机床， 切削工具和其他金属加工机械,,金属加工用珩磨机,honing machines for metalworking,acceptable_name
 07,机械设备,Machinery,0742,金属切削机床， 切削工具和其他金属加工机械,,金属加工用镗床,boring machines for metalworking,acceptable_name
 07,机械设备,Machinery,0742,金属切削机床， 切削工具和其他金属加工机械,,切割设备（机器部件）,cutting equipment (machine parts),acceptable_name
-07,机械设备,Machinery,0742,金属切削机床， 切削工具和其他金属加工机械,,工业机器人,industrial robots,acceptable_name
 07,机械设备,Machinery,0742,金属切削机床， 切削工具和其他金属加工机械,,铣床（金属加工用）,milling machines (for metalworking),acceptable_name
 07,机械设备,Machinery,0742,金属切削机床， 切削工具和其他金属加工机械,,拉床（机器）,broaching machine,acceptable_name
 07,机械设备,Machinery,0742,金属切削机床， 切削工具和其他金属加工机械,070484,链锯,chain saws,standard
@@ -8709,7 +8709,6 @@
 09,科学仪器,Scientific and electronic apparatus,0901,电子计算机及其外部设备,,虚拟现实游戏用计算机软件,computer software for virtual reality games,acceptable_name
 09,科学仪器,Scientific and electronic apparatus,0901,电子计算机及其外部设备,,可下载的益智游戏软件,downloadable puzzle game software,acceptable_name
 09,科学仪器,Scientific and electronic apparatus,0901,电子计算机及其外部设备,,活页式CD包,loose-leaf CD binders,acceptable_name
-09,科学仪器,Scientific and electronic apparatus,0901,电子计算机及其外部设备,,计算机器,calculating machines,acceptable_name
 09,科学仪器,Scientific and electronic apparatus,0901,电子计算机及其外部设备,,袖珍电子计算器,pocket-sized electronic calculator,acceptable_name
 09,科学仪器,Scientific and electronic apparatus,0901,电子计算机及其外部设备,,可通过电子传输下载的打印字体,printing fonts downloadable by electronic transmission,acceptable_name
 09,科学仪器,Scientific and electronic apparatus,0901,电子计算机及其外部设备,,计算机监视器,computer monitors,acceptable_name
@@ -11353,7 +11352,6 @@
 09,科学仪器,Scientific and electronic apparatus,0923,电影片，已曝光材料,,已曝光的感光微缩胶片,exposed photosensitive microfilm,acceptable_name
 09,科学仪器,Scientific and electronic apparatus,0923,电影片，已曝光材料,,已曝光的幻灯片胶片,exposed slide film,acceptable_name
 09,科学仪器,Scientific and electronic apparatus,0923,电影片，已曝光材料,090625,非医用X光照片,"X-ray photographs, other than for medical purposes",standard
-09,科学仪器,Scientific and electronic apparatus,0923,电影片，已曝光材料,,动画片,animated cartoons,acceptable_name
 09,科学仪器,Scientific and electronic apparatus,0923,电影片，已曝光材料,090573,已曝光的X光胶片,"X-ray films, exposed",standard
 09,科学仪器,Scientific and electronic apparatus,0923,电影片，已曝光材料,,已曝光的照相机胶片,exposed camera film,acceptable_name
 09,科学仪器,Scientific and electronic apparatus,0923,电影片，已曝光材料,090185,幻灯片（照相）,photographic slides,standard
@@ -12285,10 +12283,10 @@
 10,医疗器械,Medical and surgical apparatus,1009,缝合用材料,,可吸收缝合线,absorbable suture,acceptable_name
 10,医疗器械,Medical and surgical apparatus,1009,缝合用材料,,外科用缝合材料,surgical suture material,acceptable_name
 10,医疗器械,Medical and surgical apparatus,1009,缝合用材料,100149,缝合材料,suture materials,standard
-10,医疗器械,Medical and surgical apparatus,1010,类似群 1010,,宠物用助听器,hearing aids for pets,acceptable_name
-10,医疗器械,Medical and surgical apparatus,1010,类似群 1010,,宠物助行器,mobility aids for pets,acceptable_name
-10,医疗器械,Medical and surgical apparatus,1010,类似群 1010,100340,宠物用太阳镜,sunglasses for pets,standard
-10,医疗器械,Medical and surgical apparatus,1010,类似群 1010,100327,行动不便宠物用助行器,walking aids for pets with impaired mobility,standard
+10,医疗器械,Medical and surgical apparatus,1010,宠物用医疗辅助器具,,宠物用助听器,hearing aids for pets,acceptable_name
+10,医疗器械,Medical and surgical apparatus,1010,宠物用医疗辅助器具,,宠物助行器,mobility aids for pets,acceptable_name
+10,医疗器械,Medical and surgical apparatus,1010,宠物用医疗辅助器具,100340,宠物用太阳镜,sunglasses for pets,standard
+10,医疗器械,Medical and surgical apparatus,1010,宠物用医疗辅助器具,100327,行动不便宠物用助行器,walking aids for pets with impaired mobility,standard
 10,医疗器械,Medical and surgical apparatus,1011,类似群 1011,,眼镜用防滑耳钩,anti-slip ear hooks for spectacles,acceptable_name
 10,医疗器械,Medical and surgical apparatus,1011,类似群 1011,,眼镜和太阳镜镜架,frames for spectacles and sunglasses,acceptable_name
 10,医疗器械,Medical and surgical apparatus,1011,类似群 1011,,眼镜侧挡片,side shields for spectacles,acceptable_name
@@ -12322,6 +12320,8 @@
 10,医疗器械,Medical and surgical apparatus,1011,类似群 1011,,隐形眼镜用吸棒,suction holders for contact lenses,acceptable_name
 10,医疗器械,Medical and surgical apparatus,1011,类似群 1011,,眼镜用硅胶鼻托,silicone nose pads for spectacles,acceptable_name
 10,医疗器械,Medical and surgical apparatus,1011,类似群 1011,100358,辅助人眼调焦功能的电子眼镜,electronic eyeglasses to assist the eyes in focusing,standard
+10,医疗器械,Medical and surgical apparatus,1011,类似群 1011,,太阳镜用眼镜链,chains for sunglasses,acceptable_name
+10,医疗器械,Medical and surgical apparatus,1011,类似群 1011,,眼镜和太阳镜用盒,cases for eyeglasses and sunglasses,acceptable_name
 11,灯具空调,"Lighting, heating and cooling equipment",1101,照明用设备、器具（不包括汽灯、油灯）,,书灯,book light,acceptable_name
 11,灯具空调,"Lighting, heating and cooling equipment",1101,照明用设备、器具（不包括汽灯、油灯）,,战术手电筒,tactical flashlight,acceptable_name
 11,灯具空调,"Lighting, heating and cooling equipment",1101,照明用设备、器具（不包括汽灯、油灯）,,便携式探照灯,portable searchlight,acceptable_name
@@ -13069,6 +13069,7 @@
 11,灯具空调,"Lighting, heating and cooling equipment",1107,加温、蒸汽设备（包括工业用炉、锅炉，不包括机车锅炉、锅驼机锅炉、蒸汽机锅炉）,110003,乙炔燃烧器,acetylene burners,standard
 11,灯具空调,"Lighting, heating and cooling equipment",1107,加温、蒸汽设备（包括工业用炉、锅炉，不包括机车锅炉、锅驼机锅炉、蒸汽机锅炉）,110154,炉灰箱,furnace ash boxes,standard
 11,灯具空调,"Lighting, heating and cooling equipment",1107,加温、蒸汽设备（包括工业用炉、锅炉，不包括机车锅炉、锅驼机锅炉、蒸汽机锅炉）,110080,固体、液体、气体燃料加热器,"heating apparatus for solid, liquid or gaseous fuels",standard
+11,灯具空调,"Lighting, heating and cooling equipment",1107,加温、蒸汽设备（包括工业用炉、锅炉，不包括机车锅炉、锅驼机锅炉、蒸汽机锅炉）,110428,养蜂喷烟器,bee smokers,standard
 11,灯具空调,"Lighting, heating and cooling equipment",1108,水暖管件,110076,水供暖装置,heating installations [water],standard
 11,灯具空调,"Lighting, heating and cooling equipment",1108,水暖管件,110323,滴灌喷射器（灌溉设备配件）,drip irrigation emitters [irrigation fittings],standard
 11,灯具空调,"Lighting, heating and cooling equipment",1108,水暖管件,C110039,水暖装置用管子水门,water valves for plumbing pipes,china_specific
@@ -13799,6 +13800,7 @@
 12,运输工具,Vehicles,1202,汽车、电车、摩托车及其零部件（不包括轮胎）,,车辆油箱盖,vehicle fuel tank cap,acceptable_name
 12,运输工具,Vehicles,1202,汽车、电车、摩托车及其零部件（不包括轮胎）,120362,陆地车辆用推进器,propellers for land vehicles,standard
 12,运输工具,Vehicles,1202,汽车、电车、摩托车及其零部件（不包括轮胎）,120335,送货机器人,delivery robots,standard
+12,运输工具,Vehicles,1202,汽车、电车、摩托车及其零部件（不包括轮胎）,C120025,电动四轮车,electric quadricycles,china_specific
 12,运输工具,Vehicles,1204,自行车、三轮车及其零部件（不包括轮胎）,,自行车座弧形背靠,curved backrests for bicycle seats,acceptable_name
 12,运输工具,Vehicles,1204,自行车、三轮车及其零部件（不包括轮胎）,,自行车车身结构件,bicycle structural parts,acceptable_name
 12,运输工具,Vehicles,1204,自行车、三轮车及其零部件（不包括轮胎）,120061,自行车链条,bicycle chains,standard
@@ -14141,7 +14143,6 @@
 12,运输工具,Vehicles,1210,水用运载工具,,充气船,inflatable boat,acceptable_name
 12,运输工具,Vehicles,1210,水用运载工具,120348,皮艇,kayaks,standard
 12,运输工具,Vehicles,1210,水用运载工具,,帆船,sailing boat,acceptable_name
-12,运输工具,Vehicles,1210,水用运载工具,,螺旋桨,screw-propellers,acceptable_name
 12,运输工具,Vehicles,1210,水用运载工具,,油轮,oil tankers,acceptable_name
 12,运输工具,Vehicles,1210,水用运载工具,120073,船舶烟囱,funnels for ships,standard
 12,运输工具,Vehicles,1210,水用运载工具,,水上摩托,water scooters,acceptable_name
@@ -18085,7 +18086,7 @@
 20,家具,Furniture,2006,未加工或半加工的骨、角、牙、介及不属别类的工艺品,,动物牙（未加工或半加工材料）,animal teeth (unprocessed or semi-processed materials),acceptable_name
 20,家具,Furniture,2006,未加工或半加工的骨、角、牙、介及不属别类的工艺品,,塑料制艺术品,plastic artworks,acceptable_name
 20,家具,Furniture,2006,未加工或半加工的骨、角、牙、介及不属别类的工艺品,,海螺壳,conch shell,acceptable_name
-20,家具,Furniture,2006,未加工或半加工的骨、角、牙、介及不属别类的工艺品,‌200388,蜡、塑料或树脂制仿真食品模型,"imitation food models made of wax, plastic or resin",standard
+20,家具,Furniture,2006,未加工或半加工的骨、角、牙、介及不属别类的工艺品,200388,蜡、塑料或树脂制仿真食品模型,"imitation food models made of wax, plastic or resin",standard
 20,家具,Furniture,2007,非金属牌照,200130,非金属车牌,"registration plates, not of metal",standard
 20,家具,Furniture,2007,非金属牌照,200096,木制或塑料制招牌,placards of wood or plastics,standard
 20,家具,Furniture,2007,非金属牌照,200260,塑料钥匙卡（未编码、非磁性）,"plastic key cards, not encoded and not magnetic",standard
@@ -18129,8 +18130,6 @@
 20,家具,Furniture,2009,禽、畜等动物用制品,200371,猫爬架,cat trees,standard
 20,家具,Furniture,2009,禽、畜等动物用制品,200117,饲料架,fodder racks,standard
 20,家具,Furniture,2009,禽、畜等动物用制品,200007,家养宠物用床,beds for household pets,standard
-20,家具,Furniture,2009,禽、畜等动物用制品,,家养宠物窝,kennels for household pets,acceptable_name
-20,家具,Furniture,2009,禽、畜等动物用制品,,狗窝,dog kennels,acceptable_name
 20,家具,Furniture,2009,禽、畜等动物用制品,,猫用床,bed for cats,acceptable_name
 20,家具,Furniture,2009,禽、畜等动物用制品,200009,宠物笼（家具）,pet cages [furniture],standard
 20,家具,Furniture,2009,禽、畜等动物用制品,200009,宠物窝（家具）,pet beds [furniture],standard
@@ -18169,7 +18168,6 @@
 20,家具,Furniture,2012,非金属家具附件,,家具用防撞条,anti-collision strips for furniture,acceptable_name
 20,家具,Furniture,2012,非金属家具附件,200318,家具腿,legs for furniture,standard
 20,家具,Furniture,2012,非金属家具附件,200170,家具门,doors for furniture,standard
-20,家具,Furniture,2012,非金属家具附件,,木制家具隔板,furniture partitions of wood,acceptable_name
 20,家具,Furniture,2012,非金属家具附件,,瓷制球形把手,spherical porcelain knobs,acceptable_name
 20,家具,Furniture,2012,非金属家具附件,200124,床用非金属附件,"bed fittings, not of metal",standard
 20,家具,Furniture,2013,垫，枕,,午睡垫,nap mat,acceptable_name
@@ -18186,7 +18184,6 @@
 20,家具,Furniture,2013,垫，枕,200384,瑜伽垫枕,yoga bolsters,standard
 20,家具,Furniture,2013,垫，枕,200195,垫枕,bolsters,standard
 20,家具,Furniture,2013,垫，枕,,蚕丝枕,silk pillow,acceptable_name
-20,家具,Furniture,2013,垫，枕,,草垫,straw mattresses,acceptable_name
 20,家具,Furniture,2013,垫，枕,,颈枕,neck pillow,acceptable_name
 20,家具,Furniture,2013,垫，枕,,孕妇用枕,pillow for pregnant women,acceptable_name
 20,家具,Furniture,2013,垫，枕,200279,可重复使用的婴儿更换尿布用垫,reusable baby changing mats,standard
@@ -18766,6 +18763,7 @@
 21,厨房洁具,Household and kitchen utensils,2101,厨房炊事用具及容器（包括不属别类的餐具）,210371,非纸制、非纺织品制杯盘垫,"tablemats, not of paper or textile",standard
 21,厨房洁具,Household and kitchen utensils,2101,厨房炊事用具及容器（包括不属别类的餐具）,210390,盛葡萄酒用长柄勺,ladles for serving wine,standard
 21,厨房洁具,Household and kitchen utensils,2101,厨房炊事用具及容器（包括不属别类的餐具）,210383,上菜勺,serving ladles,standard
+21,厨房洁具,Household and kitchen utensils,2101,厨房炊事用具及容器（包括不属别类的餐具）,210487,可重复使用的家用瓶塞,reusable bottle stoppers for household purposes,standard
 21,厨房洁具,Household and kitchen utensils,2102,不属别类的玻璃器皿,210279,陶瓷或玻璃标志牌,signboards of porcelain or glass,standard
 21,厨房洁具,Household and kitchen utensils,2102,不属别类的玻璃器皿,,玻璃水瓶,glass water bottle,acceptable_name
 21,厨房洁具,Household and kitchen utensils,2102,不属别类的玻璃器皿,C210059,玻璃碗,glass bowl,china_specific
@@ -19315,7 +19313,6 @@
 21,厨房洁具,Household and kitchen utensils,2111,隔热用具,210099,冰块模,ice cube moulds,standard
 21,厨房洁具,Household and kitchen utensils,2111,隔热用具,210261,非电便携式冷藏箱,"portable cool boxes, non-electric",standard
 21,厨房洁具,Household and kitchen utensils,2111,隔热用具,,鱼用非电动冷藏箱,non-electric coolers for fish,acceptable_name
-21,厨房洁具,Household and kitchen utensils,2111,隔热用具,,冷却食物和饮料用冷却包,cold packs for chilling food and beverages,acceptable_name
 21,厨房洁具,Household and kitchen utensils,2111,隔热用具,210370,可重复使用的冰块,reusable ice cubes,standard
 21,厨房洁具,Household and kitchen utensils,2111,隔热用具,,冰镇葡萄酒用小桶,wine chilling buckets,acceptable_name
 21,厨房洁具,Household and kitchen utensils,2111,隔热用具,210323,保温袋,isothermic bags,standard
@@ -19332,7 +19329,6 @@
 21,厨房洁具,Household and kitchen utensils,2111,隔热用具,210466,保温午餐袋,thermally insulated lunch bags,standard
 21,厨房洁具,Household and kitchen utensils,2111,隔热用具,,热水瓶,thermos flask,acceptable_name
 21,厨房洁具,Household and kitchen utensils,2111,隔热用具,,非电冷酒器,non-electric wine coolers,acceptable_name
-21,厨房洁具,Household and kitchen utensils,2111,隔热用具,,隔热容器,heat-insulated containers,acceptable_name
 21,厨房洁具,Household and kitchen utensils,2111,隔热用具,,制冰和冷饮的金属容器,metal containers for making ice and serving cold drinks,acceptable_name
 21,厨房洁具,Household and kitchen utensils,2111,隔热用具,210211,非电动制冰块和冰淇淋器,"vessels for making ices and ice cream, non-electric",standard
 21,厨房洁具,Household and kitchen utensils,2111,隔热用具,,冰桶专用衬,liner specifically designed for ice buckets,acceptable_name
@@ -19507,7 +19503,6 @@
 21,厨房洁具,Household and kitchen utensils,2114,不属别类的动植物器具,,水缸（室内水族池）,indoor aquaria,acceptable_name
 21,厨房洁具,Household and kitchen utensils,2114,不属别类的动植物器具,210305,室内植物培养箱,indoor terrariums [plant cultivation],standard
 21,厨房洁具,Household and kitchen utensils,2114,不属别类的动植物器具,,宠物自动喂食器,automatic pet feeders,acceptable_name
-21,厨房洁具,Household and kitchen utensils,2114,不属别类的动植物器具,,家养宠物用笼子,cages for household pets,acceptable_name
 21,厨房洁具,Household and kitchen utensils,2114,不属别类的动植物器具,210414,宠物喂食碗,pet feeding bowls,standard
 21,厨房洁具,Household and kitchen utensils,2114,不属别类的动植物器具,,宠物饮水碗,pet drinking bowls,acceptable_name
 21,厨房洁具,Household and kitchen utensils,2114,不属别类的动植物器具,,动物饲料槽（牲畜食槽）,animal feeding trough (livestock trough),acceptable_name
@@ -20266,7 +20261,6 @@
 24,布料床单,Textiles and bed linen,2406,床上用品,,户外用毯,outdoor blanket,acceptable_name
 24,布料床单,Textiles and bed linen,2406,床上用品,240122,婴儿用睡袋,sleeping bags for babies,standard
 24,布料床单,Textiles and bed linen,2407,室内遮盖物,,布制小型装饰桌垫,small decorative table mats of cloth,acceptable_name
-24,布料床单,Textiles and bed linen,2407,室内遮盖物,,家具罩（宽大的）,covers [loose] for furniture,acceptable_name
 24,布料床单,Textiles and bed linen,2407,室内遮盖物,,亚麻布制杯垫,linen coasters,acceptable_name
 24,布料床单,Textiles and bed linen,2407,室内遮盖物,,软垫套,cushion cover,acceptable_name
 24,布料床单,Textiles and bed linen,2407,室内遮盖物,C240047,浴罩,bath covers,china_specific
@@ -20276,7 +20270,6 @@
 24,布料床单,Textiles and bed linen,2407,室内遮盖物,240097,纺织品制杯盘垫,tablemats of textile,standard
 24,布料床单,Textiles and bed linen,2407,室内遮盖物,C240046,台毯,decorative table covers,china_specific
 24,布料床单,Textiles and bed linen,2407,室内遮盖物,240044,粗毛台毯,drugget,standard
-24,布料床单,Textiles and bed linen,2407,室内遮盖物,,家具遮盖物,furniture covers,acceptable_name
 24,布料床单,Textiles and bed linen,2407,室内遮盖物,240070,餐桌用布（非纸制）,"table linen, not of paper",standard
 24,布料床单,Textiles and bed linen,2407,室内遮盖物,240129,野餐垫,picnic blankets,standard
 24,布料床单,Textiles and bed linen,2407,室内遮盖物,,纺织品挂帘,textile curtain,acceptable_name
@@ -21822,6 +21815,7 @@
 28,健身器材,"Games, toys and sporting goods",2802,玩具,280089,演戏面具,theatrical masks,standard
 28,健身器材,"Games, toys and sporting goods",2802,玩具,,含猫薄荷的宠物玩具,pet toy containing catnip,acceptable_name
 28,健身器材,"Games, toys and sporting goods",2802,玩具,280297,玩具时钟,toy clocks,standard
+28,健身器材,"Games, toys and sporting goods",2802,玩具,280302,造型独特的荧光棒,novelty glow sticks,standard
 28,健身器材,"Games, toys and sporting goods",2803,棋，牌及辅助器材,C280030,动物棋,animal chess,china_specific
 28,健身器材,"Games, toys and sporting goods",2803,棋，牌及辅助器材,280050,骰子,dice,standard
 28,健身器材,"Games, toys and sporting goods",2803,棋，牌及辅助器材,,成套销售的纸牌游戏设备,card game equipment sold as a set,acceptable_name
@@ -23410,7 +23404,6 @@
 29,食品,Meats and processed foods,2907,奶及乳制品,290253,乡村奶酪,cottage cheese,standard
 29,食品,Meats and processed foods,2907,奶及乳制品,,牛奶替代品,milk substitutes,acceptable_name
 29,食品,Meats and processed foods,2907,奶及乳制品,,牛奶制成的饮料,milk-based beverages,acceptable_name
-29,食品,Meats and processed foods,2907,奶及乳制品,,酸牛奶,soured milk,acceptable_name
 29,食品,Meats and processed foods,2907,奶及乳制品,290070,克非尔奶酒（奶饮料）,kephir,standard
 29,食品,Meats and processed foods,2907,奶及乳制品,,豆奶（牛奶替代品）,soy milk (milk substitute),acceptable_name
 29,食品,Meats and processed foods,2907,奶及乳制品,290192,奶粉,powdered milk,standard
@@ -24249,7 +24242,6 @@
 30,方便食品,Staple foods,3007,方便食品,,肉夹馍,meat-stuffed bun,acceptable_name
 30,方便食品,Staple foods,3007,方便食品,,荷叶饭（用荷叶包裹的加馅料的米饭）,lotus leaf rice (rice wrapped in lotus leaves with fillings),acceptable_name
 30,方便食品,Staple foods,3007,方便食品,,冷冻比萨饼,frozen pizza,acceptable_name
-30,方便食品,Staple foods,3007,方便食品,,意大利汤团,gnocchi,acceptable_name
 30,方便食品,Staple foods,3007,方便食品,,大米粥,rice porridge,acceptable_name
 30,方便食品,Staple foods,3007,方便食品,,馕,naan,acceptable_name
 30,方便食品,Staple foods,3007,方便食品,,（墨西哥）炸玉米卷,taco (from Mexico),acceptable_name
@@ -24899,6 +24891,7 @@
 30,方便食品,Staple foods,3016,芥末，味精，沙司，酱等调味品,,丁香粉（调味品）,ground cloves [seasoning],acceptable_name
 30,方便食品,Staple foods,3016,芥末，味精，沙司，酱等调味品,300172,蛋黄酱,mayonnaise,standard
 30,方便食品,Staple foods,3016,芥末，味精，沙司，酱等调味品,,腌制调料,marinades,acceptable_name
+30,方便食品,Staple foods,3016,芥末，味精，沙司，酱等调味品,,火锅底料（调味料）,hot pot soup bases [seasonings],acceptable_name
 30,方便食品,Staple foods,3017,酵母,,食用碱,edible alkali,acceptable_name
 30,方便食品,Staple foods,3017,酵母,,酵母粉,yeast powder,acceptable_name
 30,方便食品,Staple foods,3017,酵母,C300135,烹饪用酶,enzymes for culinary purposes,china_specific
@@ -25119,7 +25112,6 @@
 31,饲料种籽,"Agricultural products, seeds and animal feed",3104,活动物,,活明虾,live prawns,acceptable_name
 31,饲料种籽,"Agricultural products, seeds and animal feed",3104,活动物,,海兔（活的）,live sea hares,acceptable_name
 31,饲料种籽,"Agricultural products, seeds and animal feed",3104,活动物,310167,锦鲤（活的）,live koi carp,standard
-31,饲料种籽,"Agricultural products, seeds and animal feed",3104,活动物,,供展览用动物,menagerie animals,acceptable_name
 31,饲料种籽,"Agricultural products, seeds and animal feed",3104,活动物,,蝲蛄（活的）,live crayfish,acceptable_name
 31,饲料种籽,"Agricultural products, seeds and animal feed",3104,活动物,,鲅鱼（活的）,Spanish mackerel (live),acceptable_name
 31,饲料种籽,"Agricultural products, seeds and animal feed",3104,活动物,,多春鱼（活的）,live capelin,acceptable_name
@@ -25495,7 +25487,6 @@
 31,饲料种籽,"Agricultural products, seeds and animal feed",3108,可食用海藻，动物饲料,,冻干猫粮,freeze-dried cat food,acceptable_name
 31,饲料种籽,"Agricultural products, seeds and animal feed",3108,可食用海藻，动物饲料,,冻干狗粮,freeze-dried dog food,acceptable_name
 31,饲料种籽,"Agricultural products, seeds and animal feed",3108,可食用海藻，动物饲料,310083,牲畜食用玉米饼,maize cake for cattle,standard
-31,饲料种籽,"Agricultural products, seeds and animal feed",3108,可食用海藻，动物饲料,,动物催肥剂,animal fattening preparations,acceptable_name
 31,饲料种籽,"Agricultural products, seeds and animal feed",3108,可食用海藻，动物饲料,310026,油渣饼,oil cake,standard
 31,饲料种籽,"Agricultural products, seeds and animal feed",3108,可食用海藻，动物饲料,310035,鸟食,bird food,standard
 31,饲料种籽,"Agricultural products, seeds and animal feed",3108,可食用海藻，动物饲料,,可食用的非活鱼饵,edible non-live fish bait,acceptable_name
@@ -25914,7 +25905,6 @@
 33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,,烈性干酒,strong dry alcoholic beverages,acceptable_name
 33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,,烧酒（烈酒）,shaojiu [distilled spirits],acceptable_name
 33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,,含酒精的潘趣酒,alcoholic punch,acceptable_name
-33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,,含水果酒精饮料,alcoholic beverages containing fruit,acceptable_name
 33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,330001,薄荷酒,peppermint liqueurs,standard
 33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,,蒸馏米酒（泡盛酒）,awamori [distilled rice spirit],acceptable_name
 33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,330043,米酒,rice wine,standard
@@ -25960,7 +25950,6 @@
 33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,330013,葡萄酒,wine,standard
 33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,330014,杜松子酒,gin,standard
 33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,,桑格利亚汽酒,sangria,acceptable_name
-33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,,蒸馏饮料,distilled beverages,acceptable_name
 33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,,樱桃白兰地,cherry brandy,acceptable_name
 33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,,茴芹酒（利口酒）,anise [liqueur],acceptable_name
 33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,330017,樱桃酒,kirsch,standard
@@ -25979,7 +25968,6 @@
 33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,,尼瓦（以甘蔗为主的酒精饮料）,sugarcane-based alcoholic beverages,acceptable_name
 33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,,高粱酒,sorghum liquor (gaoliang),acceptable_name
 33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,,烈酒,spirits [alcoholic beverages],acceptable_name
-33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,,清酒（日本米酒）,sake [Japanese rice wine],acceptable_name
 33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,,白葡萄酒,white wine,acceptable_name
 33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,330010,鸡尾酒,cocktails,standard
 33,酒,Alcoholic beverages except beer,3301,含酒精的饮料（啤酒除外）,,葡萄汽酒,sparkling grape wine,acceptable_name
@@ -28229,7 +28217,6 @@
 37,建筑修理,"Construction, installation and repair",3718,单一服务,370127,乐器修复,restoration of musical instruments,standard
 37,建筑修理,"Construction, installation and repair",3718,单一服务,,珠宝首饰保养,jewelry maintenance,acceptable_name
 37,建筑修理,"Construction, installation and repair",3718,单一服务,370187,玻璃纤维表面的翻新,refinishing of fibreglass surfaces,standard
-38,通讯服务,Telecommunications,3801,进行播放无线电或电视节目的服务,,新闻社服务,news agency services,acceptable_name
 38,通讯服务,Telecommunications,3801,进行播放无线电或电视节目的服务,,通过全球计算机网络播放节目,program broadcasting via global computer networks,acceptable_name
 38,通讯服务,Telecommunications,3801,进行播放无线电或电视节目的服务,,有线电视播放服务,cable TV broadcasting services,acceptable_name
 38,通讯服务,Telecommunications,3801,进行播放无线电或电视节目的服务,,广播设备出租,rental of broadcasting equipment,acceptable_name
@@ -29596,6 +29583,7 @@
 41,教育娱乐,"Education, entertainment and sports",4101,教育,,商业管理培训,business management training,acceptable_name
 41,教育娱乐,"Education, entertainment and sports",4101,教育,,簿记培训,bookkeeping training,acceptable_name
 41,教育娱乐,"Education, entertainment and sports",4101,教育,410247,为娱乐目的提供逃脱游戏,providing escape games for entertainment purposes,standard
+41,教育娱乐,"Education, entertainment and sports",4101,教育,410194,健身指导课程,conducting fitness classes,standard
 41,教育娱乐,"Education, entertainment and sports",4102,组织和安排教育、文化、娱乐等活动,,安排和组织教育会议,arranging and organizing educational conferences,acceptable_name
 41,教育娱乐,"Education, entertainment and sports",4102,组织和安排教育、文化、娱乐等活动,410076,安排和组织培训班,arranging and conducting of workshops [training],standard
 41,教育娱乐,"Education, entertainment and sports",4102,组织和安排教育、文化、娱乐等活动,,组织、安排和举办自行车赛,"organizing, arranging and conducting cycling competitions",acceptable_name
@@ -29975,7 +29963,6 @@
 41,教育娱乐,"Education, entertainment and sports",4105,文娱、体育活动的服务,,旱冰鞋出租,rental of roller skates,acceptable_name
 41,教育娱乐,"Education, entertainment and sports",4105,文娱、体育活动的服务,,录像带、盒式录像带和录像片出租,"rental of videotapes, videocassettes and video films",acceptable_name
 41,教育娱乐,"Education, entertainment and sports",4105,文娱、体育活动的服务,,电影DVD盘出租,rental of movies on DVD,acceptable_name
-41,教育娱乐,"Education, entertainment and sports",4105,文娱、体育活动的服务,,健身指导课程,conducting fitness classes,acceptable_name
 41,教育娱乐,"Education, entertainment and sports",4105,文娱、体育活动的服务,,筹划聚会,planning of parties,acceptable_name
 41,教育娱乐,"Education, entertainment and sports",4105,文娱、体育活动的服务,,提供室内滑雪设施,provision of indoor skiing facilities,acceptable_name
 41,教育娱乐,"Education, entertainment and sports",4105,文娱、体育活动的服务,C410006,诙谐诗创作,writing humorous verse,china_specific
@@ -30103,7 +30090,6 @@
 41,教育娱乐,"Education, entertainment and sports",4105,文娱、体育活动的服务,410084,游戏厅服务,providing amusement arcade services,standard
 41,教育娱乐,"Education, entertainment and sports",4105,文娱、体育活动的服务,,提供溜冰场服务,providing ice rink services,acceptable_name
 41,教育娱乐,"Education, entertainment and sports",4105,文娱、体育活动的服务,410197,玩具出租,toy rental,standard
-41,教育娱乐,"Education, entertainment and sports",4105,文娱、体育活动的服务,,文稿撰写,writing of texts,acceptable_name
 41,教育娱乐,"Education, entertainment and sports",4105,文娱、体育活动的服务,,轮滑鞋出租,rental of roller skates,acceptable_name
 41,教育娱乐,"Education, entertainment and sports",4105,文娱、体育活动的服务,,（冰刀）冰鞋出租,rental of ice skates,acceptable_name
 41,教育娱乐,"Education, entertainment and sports",4105,文娱、体育活动的服务,410217,电影发行,film distribution,standard
@@ -31345,6 +31331,7 @@
 43,餐饮住宿,"Food, drink and accommodation services",4306,单一服务,,家用厨房洗涤槽的出租,rental of household kitchen sinks,acceptable_name
 43,餐饮住宿,"Food, drink and accommodation services",4306,单一服务,430218,可重复使用的外卖食品和饮料容器的出租,rental of reusable takeaway food and beverage containers,standard
 43,餐饮住宿,"Food, drink and accommodation services",4306,单一服务,430220,调制饮料用的人工智能人形机器人的出租,rental of AI-powered humanoid robots for preparing beverages,standard
+43,餐饮住宿,"Food, drink and accommodation services",4306,单一服务,430219,庭院伞的出租,rental of patio umbrellas,standard
 44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4401,医疗服务,,流动医疗诊所服务,mobile medical clinic services,acceptable_name
 44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4401,医疗服务,,为慢性病患者提供脊椎按摩服务,chiropractic services for patients with chronic diseases,acceptable_name
 44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4401,医疗服务,,向病人提供个人医疗咨询服务,individual medical consultation services for patients,acceptable_name
@@ -31883,107 +31870,107 @@
 44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4403,为动物提供服务,,马养殖服务,horse breeding services,acceptable_name
 44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4403,为动物提供服务,,牲畜牧放,livestock grazing,acceptable_name
 44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4403,为动物提供服务,440287,提供自助洗狗设施,provision of self-service dog washing facilities,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,树木栽培,arboriculture,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,植物养护服务,plant care services,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440222,为园艺维护出租动物,rental of animals for garden maintenance,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,农业设备出租,agricultural equipment rental,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,防治虫害服务（为农业、园艺和林业目的）,"pest control services (for agricultural, horticultural, and forestry purposes)",acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,园艺咨询,horticultural consulting,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,割草机器人出租,rental of lawn mowing robots,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440072,园艺学,horticulture,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440166,树木修补,tree surgery,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440094,植物养护,plant care,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,灌木修剪,shrub pruning,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440012,庭院风景布置,landscape gardening,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,水培养殖服务,hydroponic cultivation services,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,为园艺目的喷洒杀虫剂,spraying pesticides for gardening purposes,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,飞机撒肥,aerial application of fertilizer by airplane,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,灭害虫（为农业、园艺和林业目的）,"vermin extermination for agriculture, horticulture and forestry",acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,植物育种,plant breeding,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,水果和蔬菜种植,fruit and vegetable cultivation,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440276,虫害防治熏蒸（为农业、园艺或林业目的）,"fumigation for pest control for agricultural, horticultural or forestry purposes",standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,园林设计服务,garden design services,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,园林景观设计咨询,garden landscape design consulting,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440037,花环制作,wreath making,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,树木种植,tree planting,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440148,草坪修整,lawn care,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440243,树木修剪,pruning of trees,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,草皮种植服务,turf planting service,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,施肥领域的农业咨询,agricultural consulting in the field of fertilization,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,土壤改良剂撒布,spreading of soil conditioners,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,为环境保护目的植树,tree planting for environmental protection purposes,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440231,植物栽培,cultivation of plants,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,树苗种植,planting of tree seedlings,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440284,商业捕鱼服务,commercial fishing services,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440206,为碳抵消目的植树,tree planting for carbon offsetting purposes,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440077,园艺,gardening,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,地面化肥喷洒,ground spraying of chemical fertilizers,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,为他人种植植物,growing plants for others,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,提供有关为农业、园艺或林业目的灭害虫的信息,"providing information on pest control for agricultural, horticultural, or forestry purposes",acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,提供与园艺植树相关的信息,providing information related to horticultural tree planting,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,植物繁殖（为他人）,plant propagation (for others),acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,树桩移除服务,stump removal services,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,食用菌栽培咨询,edible mushroom cultivation consultation,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440084,农场设备出租,farming equipment rental,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,园林景观规划服务,landscape planning services,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440199,园林景观设计,landscape design,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440115,空中和地面化肥及其他农用化学品的喷洒,aerial and surface spreading of fertilizers and other agricultural chemicals,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,剪草机出租,lawn mower rental,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,农业喷洒机械出租,agricultural spraying machinery rental,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,喷洒农业杀虫剂,agricultural insecticide spraying,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,农业灭虫,extermination of insect pests in agriculture,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,园艺虫害防治服务,horticultural pest control services,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,林业用杀虫剂喷洒,insecticide spraying for forestry purposes,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,农业机械出租,agricultural machinery rental,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,提供园艺信息,providing horticultural information,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,林业虫害防治服务,forest pest control services,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,水产养殖业虫害防治服务,aquaculture pest control services,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,草坪培育,lawn cultivation,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,树木修剪服务,tree trimming services,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,农具出租,rental of farm tools,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,C440004,灭鼠（为农业、园艺或林业目的）,"rodent extermination for agricultural, horticultural or forestry purposes",china_specific
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,插花出租,rental of flower arrangements,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,花园或花圃的护理,care of a garden or flower bed,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,园艺树木种植,garden tree planting,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,修复森林,forest restoration,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,提供园艺用植物和花的鉴别信息,provision of identification information for garden plants and flowers,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,为他人设计庭园风景,designing garden landscapes for others,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,香蕉栽培咨询,banana cultivation consultation,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,盆栽出租,rental of potted plants,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,草坪修剪设备出租,rental of lawn mowing equipment,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,农业虫害防治,agricultural pest control,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440244,树木移植,transplanting of trees,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440245,园林景观规划,landscape architecture,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440248,提供社区园艺设施,providing community gardening facilities,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440261,园艺器具出租,rental of gardening implements,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,有关树木种植的咨询,consultation on tree planting,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,为他人播种农业作物,sowing of agricultural crops for others,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,为他人耕种农业作物,cultivating agricultural crops for others,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,为他人收割农作物,harvesting crops for others,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440171,除草,weed killing,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440143,花卉摆放,flower arranging,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440227,葡萄栽培服务,viticulture services,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440228,葡萄栽培咨询,consultancy in the field of viticulture,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,农业用化学品的空中喷洒,aerial spraying of agricultural chemicals,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,除草服务,weed removal services,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,农作物保护产品的喷洒服务（为农业目的）,spraying of crop protection products for agricultural purposes,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440220,虫害防治服务（为农业、水产养殖业、园艺或林业目的）,"pest control services for agriculture, aquaculture, horticulture and forestry",standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440168,灭害虫（为农业、水产养殖业、园艺或林业目的）,"vermin exterminating for agriculture, aquaculture, horticulture and forestry",standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440279,飞机播种,aerial seeding,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,提供有关农场设备出租的信息,provision of information relating to the rental of farm equipment,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440217,再造林服务,reforestation services,standard
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,肥料喷洒,fertilizer spraying,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,草坪修剪服务,lawn mowing service,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,苗木培育,nursery stock cultivation,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,柑橘栽培服务,citrus cultivation services,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,柑橘栽培咨询,citrus cultivation consultation,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,果树栽培服务,fruit tree cultivation services,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,果树栽培咨询,fruit tree cultivation consultation,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,樱桃栽培服务,cherry cultivation services,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,樱桃栽培咨询,cherry cultivation consultation,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,藜麦种植领域的咨询,consulting in the field of quinoa cultivation,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,,花卉种植领域的咨询,consulting in the field of flower cultivation,acceptable_name
-44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、园艺服务,440288,商业捕鱼设备出租,rental of commercial fishing equipment,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,树木栽培,arboriculture,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,植物养护服务,plant care services,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440222,为园艺维护出租动物,rental of animals for garden maintenance,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,农业设备出租,agricultural equipment rental,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,防治虫害服务（为农业、园艺和林业目的）,"pest control services (for agricultural, horticultural, and forestry purposes)",acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,园艺咨询,horticultural consulting,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,割草机器人出租,rental of lawn mowing robots,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440072,园艺学,horticulture,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440166,树木修补,tree surgery,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440094,植物养护,plant care,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,灌木修剪,shrub pruning,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440012,庭院风景布置,landscape gardening,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,水培养殖服务,hydroponic cultivation services,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,为园艺目的喷洒杀虫剂,spraying pesticides for gardening purposes,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,飞机撒肥,aerial application of fertilizer by airplane,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,灭害虫（为农业、园艺和林业目的）,"vermin extermination for agriculture, horticulture and forestry",acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,植物育种,plant breeding,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,水果和蔬菜种植,fruit and vegetable cultivation,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440276,虫害防治熏蒸（为农业、园艺或林业目的）,"fumigation for pest control for agricultural, horticultural or forestry purposes",standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,园林设计服务,garden design services,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,园林景观设计咨询,garden landscape design consulting,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440037,花环制作,wreath making,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,树木种植,tree planting,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440148,草坪修整,lawn care,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440243,树木修剪,pruning of trees,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,草皮种植服务,turf planting service,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,施肥领域的农业咨询,agricultural consulting in the field of fertilization,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,土壤改良剂撒布,spreading of soil conditioners,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,为环境保护目的植树,tree planting for environmental protection purposes,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440231,植物栽培,cultivation of plants,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,树苗种植,planting of tree seedlings,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440284,商业捕鱼服务,commercial fishing services,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440206,为碳抵消目的植树,tree planting for carbon offsetting purposes,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440077,园艺,gardening,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,地面化肥喷洒,ground spraying of chemical fertilizers,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,为他人种植植物,growing plants for others,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,提供有关为农业、园艺或林业目的灭害虫的信息,"providing information on pest control for agricultural, horticultural, or forestry purposes",acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,提供与园艺植树相关的信息,providing information related to horticultural tree planting,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,植物繁殖（为他人）,plant propagation (for others),acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,树桩移除服务,stump removal services,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,食用菌栽培咨询,edible mushroom cultivation consultation,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440084,农场设备出租,farming equipment rental,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,园林景观规划服务,landscape planning services,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440199,园林景观设计,landscape design,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440115,空中和地面化肥及其他农用化学品的喷洒,aerial and surface spreading of fertilizers and other agricultural chemicals,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,剪草机出租,lawn mower rental,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,农业喷洒机械出租,agricultural spraying machinery rental,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,喷洒农业杀虫剂,agricultural insecticide spraying,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,农业灭虫,extermination of insect pests in agriculture,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,园艺虫害防治服务,horticultural pest control services,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,林业用杀虫剂喷洒,insecticide spraying for forestry purposes,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,农业机械出租,agricultural machinery rental,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,提供园艺信息,providing horticultural information,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,林业虫害防治服务,forest pest control services,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,水产养殖业虫害防治服务,aquaculture pest control services,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,草坪培育,lawn cultivation,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,树木修剪服务,tree trimming services,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,农具出租,rental of farm tools,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,C440004,灭鼠（为农业、园艺或林业目的）,"rodent extermination for agricultural, horticultural or forestry purposes",china_specific
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,插花出租,rental of flower arrangements,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,花园或花圃的护理,care of a garden or flower bed,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,园艺树木种植,garden tree planting,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,修复森林,forest restoration,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,提供园艺用植物和花的鉴别信息,provision of identification information for garden plants and flowers,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,为他人设计庭园风景,designing garden landscapes for others,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,香蕉栽培咨询,banana cultivation consultation,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,盆栽出租,rental of potted plants,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,草坪修剪设备出租,rental of lawn mowing equipment,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,农业虫害防治,agricultural pest control,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440244,树木移植,transplanting of trees,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440245,园林景观规划,landscape architecture,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440248,提供社区园艺设施,providing community gardening facilities,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440261,园艺器具出租,rental of gardening implements,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,有关树木种植的咨询,consultation on tree planting,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,为他人播种农业作物,sowing of agricultural crops for others,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,为他人耕种农业作物,cultivating agricultural crops for others,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,为他人收割农作物,harvesting crops for others,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440171,除草,weed killing,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440143,花卉摆放,flower arranging,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440227,葡萄栽培服务,viticulture services,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440228,葡萄栽培咨询,consultancy in the field of viticulture,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,农业用化学品的空中喷洒,aerial spraying of agricultural chemicals,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,除草服务,weed removal services,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,农作物保护产品的喷洒服务（为农业目的）,spraying of crop protection products for agricultural purposes,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440220,虫害防治服务（为农业、水产养殖业、园艺或林业目的）,"pest control services for agriculture, aquaculture, horticulture and forestry",standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440168,灭害虫（为农业、水产养殖业、园艺或林业目的）,"vermin exterminating for agriculture, aquaculture, horticulture and forestry",standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440279,飞机播种,aerial seeding,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,提供有关农场设备出租的信息,provision of information relating to the rental of farm equipment,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440217,再造林服务,reforestation services,standard
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,肥料喷洒,fertilizer spraying,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,草坪修剪服务,lawn mowing service,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,苗木培育,nursery stock cultivation,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,柑橘栽培服务,citrus cultivation services,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,柑橘栽培咨询,citrus cultivation consultation,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,果树栽培服务,fruit tree cultivation services,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,果树栽培咨询,fruit tree cultivation consultation,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,樱桃栽培服务,cherry cultivation services,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,樱桃栽培咨询,cherry cultivation consultation,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,藜麦种植领域的咨询,consulting in the field of quinoa cultivation,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,,花卉种植领域的咨询,consulting in the field of flower cultivation,acceptable_name
+44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4404,农业、水产、园艺和林业服务,440288,商业捕鱼设备出租,rental of commercial fishing equipment,standard
 44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4405,单一服务,,助听器验配服务,hearing aid fitting services,acceptable_name
 44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4405,单一服务,,上门验光服务,optometry services at home,acceptable_name
 44,医疗园艺,"Medical, veterinary, beauty and horticultural services",4405,单一服务,,通过计算机网络在线提供的配镜服务,online eyewear fitting services via computer networks,acceptable_name
@@ -32188,6 +32175,7 @@
 45,社会法律,"Legal, security and personal services",4505,单一服务,450217,计划和安排婚礼服务,planning and arranging of wedding ceremonies,standard
 45,社会法律,"Legal, security and personal services",4505,单一服务,,消防服务,firefighting services,acceptable_name
 45,社会法律,"Legal, security and personal services",4505,单一服务,450266,互联网聊天室内容审核,content moderation for internet chatrooms,standard
+45,社会法律,"Legal, security and personal services",4505,单一服务,450281,伞出租,rental of umbrellas,standard
 45,社会法律,"Legal, security and personal services",4506,法律服务,,税收领域的法律咨询,legal advice on taxation,acceptable_name
 45,社会法律,"Legal, security and personal services",4506,法律服务,,专利许可咨询,consultancy on patent licensing,acceptable_name
 45,社会法律,"Legal, security and personal services",4506,法律服务,450207,版权管理,copyright management,standard
